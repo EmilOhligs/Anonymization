@@ -4,6 +4,8 @@ A research project by [ThinkBeyondAI](https://thinkbeyondai.com/projects/). Stat
 
 Anonymization explores how sensitive documents can be used with large language models (LLMs) without personal data leaving the local machine. Personal data is detected locally and replaced by placeholders. A person reviews the text before it goes to an LLM, and the answer is restored with the real values locally.
 
+This repo is a clone of the working repo at 08.12.2026. This is why all files have been pushed at once.
+
 ## Research question
 
 Can personal data in German-language documents be detected and replaced locally, reliably enough that a person only has to review the text instead of rewriting it, while the LLM still gets enough context to give a useful answer?
