@@ -1,0 +1,6 @@
+{
+  "cases": 60,
+  "mismatches": 0,
+  "generated_by": "scripts/demo_parity.py",
+  "rules": "find_all without a model"
+}

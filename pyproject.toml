@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "placeholder-bridge"
+version = "0.0.1"
+description = "Local detection and placeholder replacement of personal data before text goes to a large language model"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+# Pinned versions for reproducibility.
+ner = [
+    "gliner2[local]==2.1.0",
+    "huggingface_hub==2.4.0",
+    "numpy==2.5.4",
+    "peft==0.21.2",
+    "safetensors==0.8.0",
+    "tokenizers==0.23.3",
+    "torch==2.15.0",
+    "transformers==5.22.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

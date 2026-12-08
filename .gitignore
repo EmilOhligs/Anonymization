@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Project: real data, models, logs, local configuration
+data/
+models/
+datasets/
+logs/
+*.gguf
+*.safetensors
+config/local.yaml
+.env
+.env.*

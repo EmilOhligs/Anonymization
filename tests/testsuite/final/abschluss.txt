@@ -1,0 +1,717 @@
+### fin_01_bescheid_wohnbeihilfe
+⟦org|Amt der Steiermärkischen Landesregierung⟧
+Abteilung 15, ⟦street|Trauttmansdorffgasse 2⟧
+⟦postal_city|8010 Graz⟧
+
+Bescheid vom ⟦date|14.10.2026⟧
+
+Frau ⟦name|Selma Dedić⟧
+⟦street|Lendkai 41/7⟧
+⟦postal_city|8020 Graz⟧
+
+Betreff: Wohnbeihilfe für die Wohnung in Graz
+
+Sehr geehrte Frau ⟦name|Dedić⟧,
+
+Ihr Antrag vom ⟦date|2. September 2026⟧ wird bewilligt. Die monatliche Beihilfe beträgt 184 Euro und wird ab dem ⟦date|1. November 2026⟧ auf Ihr Konto bei der ⟦org|Sparkasse Murtal⟧ überwiesen, IBAN ⟦iban|AT61 1904 3002 3457 3201⟧.
+
+Die Berechnung stützt sich auf den Mietvertrag mit der ⟦org|Wohnbau Kaltenegger GmbH⟧ sowie auf die Einkommensnachweise Ihres Ehemannes ⟦name|Armin Dedić⟧. Rückfragen beantwortet Frau ⟦name|Hannelore Pichler⟧ unter ⟦phone|0316/877 4521⟧. Gegen diesen Bescheid ist die Beschwerde möglich, siehe Seite 2.
+
+Mit freundlichen Grüßen
+Für die Landesregierung
+⟦name|Hannelore Pichler⟧
+
+Begründung:
+
+Die Beihilfe richtet sich nach dem Haushaltseinkommen. Berücksichtigt wurden die Gehaltszettel von Herrn ⟦name|Dedić⟧ vom Arbeitgeber ⟦org|Spedition Glatz & Co KG⟧ sowie die Familienbeihilfe für die Tochter ⟦name|Emina Dedić⟧. Nicht berücksichtigt wurde das Taschengeld des Sohnes ⟦name|Dino Dedić⟧.
+
+Die Wohnung an der Adresse ⟦street|Lendkai 41/7⟧ erfüllt die Größenvorgabe von 70 Quadratmetern. Die Gemeindeverwaltung, die ⟦org|Grazer Vermögensverwaltung GmbH⟧, hat die Miethöhe am ⟦date|22. September 2026⟧ schriftlich bestätigt. Ansprechpartner dort ist Herr ⟦name|Valentin Krenn⟧.
+
+Sollte sich Ihr Einkommen ändern, müssen Sie dies binnen zwei Wochen mitteilen. Änderungen können Sie auch per E-Mail an ⟦email|wohnbeihilfe@stmk-land.example.org⟧ senden. Eine Verletzung der Meldepflicht kann zur Rückforderung führen, siehe Paragraph 12 der Verordnung.
+
+Rechtsmittelbelehrung:
+
+Gegen diesen Bescheid kann binnen vier Wochen nach Zustellung Beschwerde erhoben werden. Sie ist bei der Behörde einzubringen, die den Bescheid erlassen hat, oder beim ⟦org|Landesverwaltungsgericht Steiermark⟧, ⟦street|Salzburger Straße 5⟧, ⟦postal_city|8010 Graz⟧.
+
+Hinweis zur Auszahlung: Die erste Zahlung kann sich um einige Tage verzögern, wenn die Bank ⟦org|Sparkasse Murtal⟧ am Monatsende mit Buchungen im Rückstand ist. Falls Sie persönlich vorsprechen wollen, finden Sie uns in Zimmer 3 im ersten Stock; die Nachbarbehörde, das ⟦org|Bezirksgericht Graz-Ost⟧, hat einen eigenen Eingang. Ihre Bekannte Frau ⟦name|Marija Horvat⟧, die Sie als Begleitung genannt haben, darf gerne mitkommen. Bitte bringen Sie den Bescheid und einen Lichtbildausweis mit.
+
+### fin_02_mail_gemeindeverwaltung_heizung
+Von: ⟦email|office@kaltenegger-wohnbau.example.com⟧
+An: ⟦email|selma.dedic@mail.invalid⟧
+
+Guten Tag Frau ⟦name|Dedić⟧,
+
+die Heizung in Ihrem Haus wird am Donnerstag gewartet. Unser Techniker, Herr ⟦name|Josef Rauch⟧, kommt zwischen 8 und 12 Uhr. Bitte lassen Sie ihn in Zimmer 3 und in die Küche. Sollten Sie nicht da sein, geben Sie den Schlüssel bei Frau ⟦name|Ilse Kogler⟧ in Stiege 2 ab.
+
+Beste Grüße
+⟦name|Dominik Kaltenegger⟧
+⟦org|Wohnbau Kaltenegger GmbH⟧
+
+### fin_03_chat_wg
+[19:42] ⟦name|lukas⟧: hat jemand den schlüssel für den keller? ich steh vor der tür
+[19:43] mia: bei frau ⟦name|winter⟧ im ersten stock, die hat gestern bei ⟦name|ferdi⟧ geklingelt
+[19:43] ⟦name|lukas⟧: ok danke
+[19:45] ⟦name|ferdi⟧: ich bin bei ⟦name|Tomasz⟧ in der ⟦street|Gartenstraße 12⟧, komm später
+[19:46] mia: ⟦name|lukas⟧ bring bitte Milch mit, die ist alle
+[19:47] ⟦name|lukas⟧: jaja
+
+### fin_04_arztbrief
+⟦org|Ordination Dr. Fiedler⟧
+Fachärztin für Innere Medizin
+⟦street|Hauptplatz 4, Top 5⟧, ⟦postal_city|4600 Wels⟧
+Tel. ⟦phone|+43 7242 55 66 77⟧
+
+Wels, ⟦date|9. November 2026⟧
+
+Befund zu Herrn ⟦name|Oleksandr Bondar⟧
+
+Sehr geehrter Herr Kollege ⟦name|Brandstätter⟧,
+
+Ihr Patient Herr ⟦name|Bondar⟧ stellte sich wegen anhaltender Müdigkeit vor. Die Laborwerte sind unauffällig, das Blutbild ist normal. Ich empfehle eine Kontrolle in drei Monaten. Der Termin im ⟦org|Klinikum Wels-Grieskirchen⟧ am ⟦date|2. Dezember 2026⟧ bleibt bestehen.
+
+Mit kollegialen Grüßen
+Dr. ⟦name|Katharina Fiedler⟧
+
+### fin_05_kuendigung_fitness
+Einschreiben
+⟦org|Fitnessclub Aquila⟧
+⟦street|Postfach 112⟧
+⟦postal_city|6020 Innsbruck⟧
+
+Kündigung meiner Mitgliedschaft, Kundennummer 40-882
+
+Hiermit kündige ich fristgerecht zum nächstmöglichen Termin.
+
+Name: ⟦name|Beatrice Zeller⟧
+Adresse: ⟦street|Anichstraße 9/2⟧, ⟦postal_city|6020 Innsbruck⟧
+E-Mail: ⟦email|b.zeller@mail.invalid⟧
+Mobil: ⟦phone|+43 650 9988776⟧
+
+Bitte bestätigen Sie mir die Kündigung schriftlich.
+
+Innsbruck, ⟦date|3. November 2026⟧
+B. ⟦name|Zeller⟧
+
+### fin_06_schule_elternbrief
+⟦org|Mittelschule Knittelfeld⟧
+⟦street|Schulgasse 6⟧, ⟦postal_city|8720 Knittelfeld⟧
+
+Liebe Eltern der 2b,
+
+am ⟦date|20.11.2026⟧ findet der Elternsprechtag statt. Frau Mag. ⟦name|Renate Gruber⟧ ist von 15 bis 19 Uhr in Raum 14 erreichbar, Herr ⟦name|Walter Gruber⟧ (kein Verwandter, aber oft verwechselt) im Turnsaal. Parkplatz 7 ist für Besucher reserviert.
+
+Die Schülerin ⟦name|Amira Yilmaz⟧ vertritt die Klasse im Schulgemeinschaftsausschuss, die Anmeldung läuft über ⟦email|sekretariat@ms-knittelfeld.example.org⟧.
+
+Mit besten Grüßen
+Direktor ⟦name|Hubert Moser⟧
+
+### fin_07_bewerbung
+⟦name|Janne Virtanen⟧
+⟦street|Rosenheimer Straße 118⟧
+⟦postal_city|D-81669 München⟧
+⟦phone|+49 89 4455 6677⟧
+
+An die
+⟦org|Brauerei Hallertau AG⟧
+Personalabteilung
+⟦street|Hopfenweg 1⟧
+⟦postal_city|D-85283 Wolnzach⟧
+
+Bewerbung als Qualitätsprüferin
+
+Sehr geehrte Damen und Herren,
+
+nach meinem Studium an der ⟦org|Hochschule Weihenstephan-Triesdorf⟧ und drei Jahren bei der ⟦org|Lindner Getränke KG⟧ suche ich eine neue Aufgabe. Ihre Anzeige habe ich auf der Seite der ⟦org|Agentur für Arbeit München⟧ gefunden. Frau ⟦name|Petra Auer⟧ aus Ihrem Haus hat mir beim Telefonat am ⟦date|28. Oktober 2026⟧ Mut gemacht.
+
+Über eine Einladung freue ich mich.
+
+Freundliche Grüße
+⟦name|Janne Virtanen⟧
+
+Anlagen:
+
+- Lebenslauf
+- Zeugnis der ⟦org|Hochschule Weihenstephan-Triesdorf⟧ vom ⟦date|14. Juli 2020⟧
+- Dienstzeugnis der ⟦org|Lindner Getränke KG⟧, ausgestellt von Frau ⟦name|Susanne Lindner⟧
+
+Zu meinem Werdegang: Aufgewachsen bin ich in Tampere und später nach Bayern gezogen. Mein Betreuer in der Abschlussarbeit, Herr Prof. Dr. ⟦name|Helmut Zinsmeister⟧, kann mich gern empfehlen. Auch der Braumeister ⟦name|Georg Eisenreich⟧ aus meiner Zeit bei der ⟦org|Privatbrauerei Eisenreich⟧ in ⟦postal_city|D-93047 Regensburg⟧ steht als Referenz bereit.
+
+In meiner Freizeit engagiere ich mich im ⟦org|Ruderclub Isar München⟧ und betreue dort die Jugendgruppe. Mein Kollege ⟦name|Samuel Okonkwo⟧ aus dem Verein hat mir geraten, mich bei Ihnen zu melden. Ich bin zeitlich flexibel und könnte zum ⟦date|1. April 2027⟧ anfangen. Für Rückfragen erreichen Sie mich auch unter ⟦email|janne.virtanen@mail.invalid⟧.
+
+Ich habe in den letzten Jahren auch eine Weiterbildung beim ⟦org|WIFI Bayern⟧ besucht und dort mit dem Dozenten ⟦name|Ralf Stiegler⟧ ein Projekt zur Rückverfolgbarkeit von Chargen umgesetzt. Mein früherer Teamleiter, Herr ⟦name|Matthias Lindner⟧, ist nicht mit der Inhaberin der Firma verwandt, obwohl der Name es nahelegt. Sie finden meine Unterlagen auch auf Seite 3 der beigefügten Mappe, Zimmer 3 des Prüflabors war mein Arbeitsplatz.
+
+Noch ein Wort zu meiner Motivation: Die Arbeit in einer Brauerei verbindet für mich Handwerk und Analytik. Bei der ⟦org|Lindner Getränke KG⟧ habe ich Rückstellproben ausgewertet, Sensorikrunden geleitet und gemeinsam mit meiner Kollegin ⟦name|Hatice Demir⟧ ein neues Prüfverfahren eingeführt. Meine Wohnung in der ⟦street|Rosenheimer Straße 118⟧ liegt nur eine Stunde von Wolnzach entfernt, ein Umzug wäre aber kein Problem. Falls Sie vorab Referenzen wünschen, nenne ich gern weitere Ansprechpartner.
+
+### fin_08_versicherung_schaden
+⟦org|Alpenland Versicherung AG⟧
+Schadenabteilung
+⟦street|Ringstraße 20⟧, ⟦postal_city|9020 Klagenfurt⟧
+
+Schadenmeldung zu Polizze 5-77120
+
+Ich, ⟦name|Gerhard Winter⟧, melde einen Wasserschaden in meiner Wohnung in der ⟦street|Villacher Straße 55/3⟧, ⟦postal_city|9500 Villach⟧. Der Schaden trat am ⟦date|17. Oktober 2026⟧ auf. Die Nachbarin Frau ⟦name|Zorić⟧ hat als Erste das Wasser bemerkt. Die Gemeindeverwaltung ⟦org|Immo Pirker OG⟧ wurde informiert.
+
+Bitte überweisen Sie auf ⟦iban|DE89 3704 0044 0532 0130 00⟧.
+
+Erreichbar bin ich unter ⟦phone|0699 1122 3344⟧.
+
+### fin_09_verein_einladung
+Einladung zur Jahreshauptversammlung
+
+Der ⟦org|Schachverein Dornbirn⟧ lädt alle Mitglieder zur Jahreshauptversammlung am ⟦date|12. Dezember 2026⟧ ein. Ort ist das Vereinsheim, ⟦street|Marktplatz 3⟧, ⟦postal_city|6850 Dornbirn⟧.
+
+Tagesordnung:
+1. Bericht des Obmanns ⟦name|Matthias Fink⟧
+2. Kassabericht von ⟦name|Elfriede Rhomberg⟧
+3. Neuwahl, Kandidat ist ⟦name|Ahmet Kaya⟧
+4. Allfälliges
+
+Entschuldigungen bitte an ⟦email|schriftfuehrer@svd.example.org⟧ oder an ⟦name|Fink⟧ persönlich.
+
+### fin_10_finanzamt_ersuchen
+⟦org|Finanzamt Österreich⟧
+Dienststelle ⟦org|Salzburg-Land⟧
+⟦street|Aignerstraße 10⟧
+⟦postal_city|5026 Salzburg⟧
+
+Ersuchen um Ergänzung vom ⟦date|5.11.2026⟧
+
+Sehr geehrter Herr ⟦name|Reiter⟧,
+
+zu Ihrer Arbeitnehmerveranlagung fehlen uns Belege für die Kosten, die Sie für Ihre Tochter ⟦name|Lina Reiter⟧ geltend machen. Bitte senden Sie diese innerhalb von vier Wochen. Auskünfte erteilt Mag. ⟦name|Sabine Ortner⟧ unter ⟦phone|+43 662 8888 123⟧.
+
+Hochachtungsvoll
+i. A. ⟦name|S. Ortner⟧
+
+### fin_11_chat_kollegen
+[08:15] ⟦name|Birgit⟧: morgen jour fixe bei ⟦org|Kraus & Partner Beratung⟧, kommst du?
+[08:16] ⟦name|Emre⟧: ja, aber erst 10:30, ich hab davor noch den termin bei der ⟦org|Wiener Gebietskrankenkasse⟧, ach nein, ÖGK heißt das jetzt
+[08:17] ⟦name|Birgit⟧: ⟦name|kraus⟧ hat gesagt, wir brauchen die unterlagen von ⟦name|Petrović⟧
+[08:18] ⟦name|Emre⟧: ich schick sie an ⟦email|b.kraus@kraus-partner.example.com⟧
+[08:19] ⟦name|Birgit⟧: top
+
+### fin_12_hausordnung
+Hausordnung für das Haus ⟦street|Neubaugasse 27⟧, ⟦postal_city|1070 Wien⟧
+
+Die Gemeindeverwaltung ⟦org|Dr. Helbig Service GmbH⟧ weist darauf hin:
+- Ruhezeiten von 22 bis 6 Uhr, laut Paragraph 5 der Hausordnung
+- Der Müllraum ist im Hof, Tür 3
+- Fahrräder nur im Fahrradraum
+- Ansprechpartnerin vor Ort ist Frau ⟦name|Daniela Helbig⟧ (Tel. ⟦phone|01/523 11 22⟧)
+
+Schäden melden Sie bitte an ⟦email|schaden@helbig-immo.example.com⟧.
+
+### fin_13_mahnung
+⟦org|Elektro Bachmann e.U.⟧
+⟦street|Industriestraße 14⟧
+⟦postal_city|A-3100 St. Pölten⟧
+
+Zahlungserinnerung zur Rechnung Nr. 2026-0881
+
+Sehr geehrter Herr ⟦name|Küçük⟧,
+
+wir haben noch keinen Zahlungseingang für unsere Rechnung vom ⟦date|30.09.2026⟧ festgestellt. Der Betrag von 412,60 Euro ist auf unser Konto bei der ⟦org|Raiffeisenbank Traisental⟧ zu überweisen: ⟦iban|AT61 1904 3002 3457 3201⟧.
+
+Sollten Sie bereits gezahlt haben, sehen Sie dieses Schreiben als gegenstandslos an.
+
+Freundliche Grüße
+⟦name|Wolfgang Bachmann⟧
+
+### fin_14_mail_privat_urlaub
+Hallo Tante ⟦name|Resi⟧,
+
+wir haben für den ⟦date|24. Dezember 2026⟧ einen Tisch im Gasthof ⟦org|Zum Goldenen Hirschen⟧ in ⟦postal_city|5400 Hallein⟧ reserviert. Papa kommt mit Onkel ⟦name|Franz⟧ nach. ⟦name|Clara⟧ und ich holen dich um 17 Uhr ab, du wohnst ja in der ⟦street|Kornsteinplatz 2⟧.
+
+Schreib mir kurz zurück: ⟦email|nora.hasler@mail.invalid⟧
+
+Bussi
+⟦name|Nora⟧
+
+### fin_15_patientenaufklaerung
+⟦org|Privatklinik Sonnenhof⟧
+⟦street|Kurallee 3⟧, ⟦postal_city|D-83435 Bad Reichenhall⟧
+
+Patientenaufklärung
+
+Patientin: ⟦name|Gisela Neumeier⟧, geboren am ⟦date|4. Mai 1961⟧
+
+Der Eingriff findet am ⟦date|18. November 2026⟧ statt. Operateur ist Herr Prof. Dr. ⟦name|Stefan Albrecht⟧. Ihre Begleitperson, Herr ⟦name|Neumeier⟧, kann ab 14 Uhr auf Station 3 warten. Bei Fragen wenden Sie sich an die Station unter ⟦phone|08651 77 00⟧.
+
+Ich habe die Aufklärung gelesen.
+⟦name|Gisela Neumeier⟧
+
+### fin_16_mietvertrag_auszug
+Mietvertrag, Auszug
+
+Vermieter: ⟦name|Konrad Aigner⟧, ⟦street|Pfarrgasse 8⟧, ⟦postal_city|4020 Linz⟧
+Mieterin: ⟦name|Yasemin Öztürk⟧
+
+Mietbeginn ist der ⟦date|1. Dezember 2026⟧. Die Miete beträgt monatlich 640 Euro und ist auf das Konto ⟦iban|AT61 1904 3002 3457 3201⟧ zu überweisen. Die Kaution wird bei der ⟦org|Oberbank Linz⟧ hinterlegt. Die Parteien nennen als Zeugen ⟦name|Sandra Aigner⟧ und ⟦name|Marko Aigner⟧.
+
+### fin_17_ams_einladung
+⟦org|AMS Wien Esteplatz⟧
+⟦street|Esteplatz 2⟧, ⟦postal_city|1030 Wien⟧
+
+Einladung zum Beratungsgespräch
+
+Herr ⟦name|Emil Brunner⟧,
+⟦street|Schlachthausgasse 14/12⟧
+⟦postal_city|1030 Wien⟧
+
+Sie werden am ⟦date|16.11.2026⟧ um 9:30 Uhr in Zimmer 3 erwartet. Ihre Betreuerin ist Frau ⟦name|Lucia Moretti⟧. Bitte bringen Sie das Zeugnis der ⟦org|Berufsschule für Gastgewerbe⟧ mit.
+
+### fin_18_chat_eltern
+⟦name|Sandra⟧: Hat jemand von euch die Nummer der Klassenlehrerin? Frau ⟦name|Hofer⟧ antwortet nicht auf Mails.
+⟦name|Patrick⟧: Ich hab ⟦phone|0664 5566778⟧, die geht aber selten ran.
+⟦name|Sandra⟧: Danke! Mein ⟦name|Ben⟧ hat morgen Schwimmen, bitte nicht vergessen.
+⟦name|Yvonne Fuchs⟧: Der Bus fährt von der Haltestelle ⟦street|Bahnhofstraße 30⟧ um 7:10.
+⟦name|Patrick⟧: ⟦name|Fuchs⟧, passt, danke.
+
+### fin_19_kreditvertrag
+⟦org|Volksbank Rheintal eG⟧
+⟦street|Bahnhofplatz 1⟧
+⟦postal_city|CH-9430 St. Margrethen⟧
+
+Kreditzusage
+
+Sehr geehrte Frau ⟦name|Annelies Frei-Brunner⟧,
+
+wir freuen uns, Ihnen den Konsumkredit über 12.000 Franken zusagen zu können. Die Auszahlung erfolgt am ⟦date|7. Dezember 2026⟧. Mitantragsteller ist Ihr Gatte, Herr ⟦name|Reto Frei⟧.
+
+Ihr Kundenberater ⟦name|Marcel Bischof⟧ erreichen Sie unter ⟦phone|+41 71 744 22 33⟧.
+
+### fin_20_mail_lieferung
+Betreff: Ihre Bestellung 88-1204 ist unterwegs
+
+Hallo ⟦name|Rosa Winkler⟧,
+
+dein Paket von ⟦org|Wollwerk Versand GmbH⟧ wird heute von ⟦org|Post AG⟧ zugestellt. Lieferadresse: ⟦street|Schubertstraße 45⟧, ⟦postal_city|8010 Graz⟧. Wenn niemand öffnet, geben wir es bei Herrn ⟦name|Karl Jäger⟧ im Parterre ab.
+
+Dein Team von Wollwerk
+
+### fin_21_arbeitszeugnis
+⟦org|Tischlerei Ebner & Söhne OG⟧
+⟦street|Werkstättenstraße 5⟧, ⟦postal_city|5020 Salzburg⟧
+
+Dienstzeugnis
+
+Herr ⟦name|Davit Beridze⟧, geboren am ⟦date|11. Februar 1998⟧, war vom ⟦date|1. September 2021⟧ bis zum ⟦date|31. Oktober 2026⟧ in unserem Betrieb als Tischler beschäftigt. Er arbeitete selbstständig und zuverlässig. Sein Vorgesetzter, ⟦name|Markus Ebner⟧, schätzte besonders seine Arbeit an den Küchen für die ⟦org|Genossenschaft Gemeinnütziges Wohnen⟧.
+
+Wir danken Herrn ⟦name|Beridze⟧ und wünschen ihm alles Gute.
+
+Salzburg, ⟦date|31. Oktober 2026⟧
+⟦name|Markus Ebner⟧, Geschäftsführer
+
+### fin_22_chat_arzttermin
+[10:02] oma ⟦name|helga⟧: ich war beim doktor, der hat gesagt ich soll nächste woche wieder kommen
+[10:03] ⟦name|julia⟧: bei dr. ⟦name|neuhold⟧ oder in der ambulanz?
+[10:03] oma ⟦name|helga⟧: bei dem ⟦name|neuhold⟧, in der ⟦street|Mozartgasse 4⟧
+[10:04] ⟦name|julia⟧: ok ich fahr dich hin, opa ist ja bei ⟦name|Tobias⟧
+
+### fin_23_gemeinde_bescheid
+⟦org|Marktgemeinde Zwettl⟧
+Bauamt
+⟦street|Gartenstraße 3⟧, ⟦postal_city|3910 Zwettl⟧
+
+Bescheid zur Bauanzeige
+
+Antragsteller: ⟦name|Helmut Pfeffer⟧ und ⟦name|Christa Pfeffer⟧, ⟦street|Am Anger 3a⟧, ⟦postal_city|3910 Zwettl⟧
+
+Das Vorhaben, ein Carport mit 18 Quadratmetern, wird zur Kenntnis genommen. Der Nachbar ⟦name|Rudolf Weinberger⟧ hat keine Einwendungen erhoben. Der Sachverständige DI ⟦name|Peter Strasser⟧ vom ⟦org|Ziviltechnikerbüro Strasser⟧ hat das Gutachten am ⟦date|8. Oktober 2026⟧ erstellt.
+
+Der Bürgermeister
+⟦name|Anton Lehner⟧
+
+Begründung:
+
+Das Carport soll auf dem Grundstück an der Adresse ⟦street|Am Anger 3a⟧ errichtet werden. Der Abstand zur Grundgrenze beträgt drei Meter. Die Bauwerber, vertreten durch ihren Planer Ing. ⟦name|Tobias Zeilinger⟧ von der ⟦org|Planungsbüro Zeilinger e.U.⟧, haben alle Unterlagen vollständig eingereicht.
+
+Die Bezirkshauptmannschaft ⟦org|Bezirkshauptmannschaft Zwettl⟧ wurde angehört und hat keine Bedenken geäußert. Der zuständige Referent, Herr ⟦name|Gerhard Haider⟧, hat das am ⟦date|12. Oktober 2026⟧ telefonisch bestätigt. Die Nachbarin ⟦name|Elfriede Weinberger⟧, die Frau des genannten Nachbarn, hat der Anzeige ebenfalls zugestimmt.
+
+Hinweise:
+
+Mit dem Bau darf begonnen werden. Der Fertigstellungsbericht ist der Gemeinde vorzulegen. Wir ersuchen, die Gebühr von 85 Euro auf das Konto der Gemeinde bei der ⟦org|Raiffeisenbank Zwettl⟧ zu überweisen, IBAN ⟦iban|AT61 1904 3002 3457 3201⟧. Auskünfte erteilt das Bauamt unter ⟦phone|02822 503 0⟧ oder per E-Mail an ⟦email|bauamt@zwettl.example.org⟧.
+
+Zur Information der Bauwerber: Die Gemeinde hat im Zuge des Verfahrens auch die ⟦org|Feuerwehr Zwettl⟧ gehört, deren Kommandant ⟦name|Josef Bruckner⟧ keine Einwände hatte. Der frühere Eigentümer des Grundstücks, Herr ⟦name|Karl Pfeffer⟧, ein entfernter Verwandter, hat die Dienstbarkeit für die Zufahrt bereits im Jahr 1998 eingeräumt; sie ist im Grundbuch des ⟦org|Bezirksgericht Zwettl⟧ eingetragen. Parkplatz 7 der Gemeinde darf während der Bauarbeiten nicht benutzt werden.
+
+Abschließend weisen wir darauf hin, dass die Gemeinde die Bauausführung stichprobenartig kontrolliert. Der Bauausschuss unter dem Vorsitz von Frau ⟦name|Margarete Hofbauer⟧ trifft sich am ⟦date|19. November 2026⟧ im Sitzungssaal des Gemeindeamts, ⟦street|Gartenstraße 3⟧, und kann bei Bedarf Fragen der Bauwerber beantworten. Ein Termin ist vorab mit der Beratungsstelle zu vereinbaren. Die Beilagen finden Sie ab Seite 4 dieses Bescheids.
+
+### fin_24_mail_bewerbung_antwort
+Von: ⟦email|jobs@digitalschmiede.example.com⟧
+
+Sehr geehrter Herr ⟦name|Okafor⟧,
+
+vielen Dank für Ihre Bewerbung. Wir laden Sie zu einem Gespräch am ⟦date|24.11.2026⟧ in unser Büro ⟦street|Mariahilfer Straße 101/4⟧, ⟦postal_city|1060 Wien⟧, ein. Ihre Ansprechpartnerin ist ⟦name|Doris Eder⟧, Teamleitung Entwicklung bei der ⟦org|Digitalschmiede GmbH⟧. Sie sind schon die dritte Bewerbung dieser Woche, ⟦name|Chidi Okafor⟧ steht aber ganz oben.
+
+Beste Grüße
+⟦name|Doris Eder⟧
+Tel. ⟦phone|+43 1 890 12 34⟧
+
+### fin_25_rezeptanforderung
+Rezeptwunsch
+
+Name: ⟦name|Eva-Maria Stadler⟧
+Geburtsdatum: ⟦date|23.07.1979⟧
+Praxis: ⟦org|Gemeinschaftspraxis Dr. Wolf und Kollegen⟧
+
+Bitte um Folgerezept für Blutdrucktabletten. Abholung in der ⟦org|Apotheke Zum Mohren⟧ in ⟦postal_city|6900 Bregenz⟧. Rückruf unter ⟦phone|05574 41 22 3⟧.
+
+Danke, ⟦name|E. Stadler⟧
+
+### fin_26_vereinssatzung_kassa
+Kassabericht des ⟦org|Turnverein Eintracht Steyr⟧
+
+Kassier ⟦name|Georg Höllwarter⟧ legt zum ⟦date|30. Juni 2026⟧ folgende Zahlen vor: Einnahmen aus Beiträgen 4.210 Euro, Ausgaben für die Halle 2.980 Euro. Die Prüfer ⟦name|Ines Mayrhofer⟧ und ⟦name|Hans Mayrhofer⟧ haben die Belege kontrolliert. Die Überweisung an den ⟦org|Landesverband Oberösterreich⟧ ging von Konto ⟦iban|AT611904300234573201⟧ ab.
+
+Die Sitzung fand im Saal der ⟦org|Gasthof Zur Post OG⟧, ⟦street|Stadtplatz 18⟧, ⟦postal_city|4400 Steyr⟧ statt.
+
+### fin_27_chat_umzug
+[Sa 14:20] ⟦name|Dennis⟧: wir sind in der ⟦street|Lerchenfelder Gürtel 12⟧, 3. Stock, kein Lift
+[Sa 14:21] ⟦name|Moritz⟧: Mist, ich dachte ⟦name|Ana⟧ hat gesagt es gibt einen
+[Sa 14:22] ⟦name|Ana⟧: ich hab nur gesagt es gibt einen Parkplatz
+[Sa 14:23] ⟦name|Dennis⟧: Leute, ⟦name|Sophie⟧ bringt Pizza von ⟦org|Pizzeria Da Marco⟧, dann gehts
+
+### fin_28_versicherung_kfz
+⟦org|Donau Versicherung Direkt AG⟧
+⟦street|Postfach 77⟧
+⟦postal_city|1011 Wien⟧
+
+Ihre Kfz-Versicherung, Polizzennummer 3-4410-8
+
+Sehr geehrter Herr ⟦name|Hasanović⟧,
+
+zum ⟦date|1. Jänner 2027⟧ ändert sich Ihre Prämie auf 58,20 Euro im Monat. Fahrer sind weiterhin Sie und Ihre Partnerin ⟦name|Milena Jovanović⟧. Die Abbuchung erfolgt von ⟦iban|AT61 1904 3002 3457 3201⟧.
+
+Bei Fragen erreichen Sie ⟦name|Franz-Josef Kainz⟧ unter ⟦phone|0800 22 33 44⟧.
+
+### fin_29_mail_chef_urlaub
+Betreff: Urlaub 14. bis 18. Dezember
+
+Hallo Herr ⟦name|Schuster⟧,
+
+ich möchte gern von ⟦date|14.12.2026⟧ bis ⟦date|18.12.2026⟧ Urlaub nehmen. ⟦name|Berger⟧ übernimmt meine Kunden, ⟦name|Cem⟧ schaut nach der Post. Die Kollegin von ⟦org|Stadtwerke Bruck⟧ weiß Bescheid.
+
+Danke und Gruß
+⟦name|Lara Hofmeister⟧
+
+### fin_30_krankenkasse_bescheid
+⟦org|ÖGK⟧
+Landesstelle Tirol
+⟦street|Klara-Pölt-Weg 2⟧, ⟦postal_city|6020 Innsbruck⟧
+
+Bewilligung Heilbehelf
+
+Für Frau ⟦name|Bernadette Tschurtschenthaler⟧ wird der beantragte Heilbehelf bewilligt. Die Lieferung erfolgt durch das ⟦org|Sanitätshaus Kreuzer⟧. Bitte beachten Sie die Zuzahlung von 32 Euro.
+
+Ausgestellt am ⟦date|12.11.2026⟧
+Sachbearbeiter: ⟦name|Thomas Mair⟧, Tel. ⟦phone|+43 5 0766 1234⟧
+
+### fin_31_schule_entschuldigung
+Liebe Frau ⟦name|Kern⟧,
+
+unsere Tochter ⟦name|Pauline⟧ konnte am Montag nicht zur Schule kommen, sie hatte Fieber. Bitte entschuldigen Sie sie für den ⟦date|2. November 2026⟧.
+
+Danke und freundliche Grüße
+⟦name|Katrin Albers-Schmid⟧ und ⟦name|Jens Schmid⟧
+⟦street|Eichenweg 11⟧, ⟦postal_city|D-72070 Tübingen⟧
+
+### fin_32_rechnung_installateur
+⟦org|Haustechnik Nowak⟧
+Inhaber ⟦name|Piotr Nowak⟧
+⟦street|Lindenallee 6⟧, ⟦postal_city|D-99084 Erfurt⟧
+Telefon ⟦phone|0361 55 44 33⟧
+
+Rechnung 2026/317
+
+Kunde: ⟦name|Ulrike Brandt⟧, ⟦street|Johannesstraße 27⟧, ⟦postal_city|D-99084 Erfurt⟧
+
+Austausch Mischbatterie, Arbeitszeit 2 Stunden, Material 64 Euro. Gesamt 188 Euro. Zahlbar bis ⟦date|20.11.2026⟧ auf ⟦iban|DE89 3704 0044 0532 0130 00⟧ bei der ⟦org|Sparkasse Mittelthüringen⟧.
+
+### fin_33_mail_nachbarn
+Liebe Nachbarn,
+
+am Samstag feiern wir bei uns im Garten, ⟦street|Rosengasse 9⟧. Falls es laut wird, sagt bitte vorher Bescheid. Frau ⟦name|Meier⟧ von gegenüber ist informiert.
+
+Alle Fragen an ⟦email|hanna.lorenz@mail.invalid⟧.
+
+Liebe Grüße
+⟦name|Hanna⟧ und ⟦name|Felix Lorenz⟧
+
+### fin_34_gutachten_lang
+⟦org|Sachverständigenbüro Rainer Haslinger⟧
+⟦street|Gewerbepark 7⟧
+⟦postal_city|4600 Wels⟧
+
+Gutachten zum Schaden am Dach
+
+Auftraggeber: ⟦org|Alpenland Versicherung AG⟧
+Versicherungsnehmerin: ⟦name|Margit Schöberl⟧, ⟦street|Wiesenweg 14⟧, ⟦postal_city|4650 Lambach⟧
+Datum der Besichtigung: ⟦date|27. Oktober 2026⟧
+
+Auftrag
+
+Mit Schreiben vom ⟦date|20. Oktober 2026⟧ wurde ich von Herrn ⟦name|Dieter Hackl⟧, Sachbearbeiter bei der ⟦org|Alpenland Versicherung AG⟧, beauftragt, die Ursache des Schadens am Dach des Wohnhauses von Frau ⟦name|Schöberl⟧ zu klären.
+
+Befund
+
+Bei der Besichtigung waren anwesend: die Versicherungsnehmerin, deren Sohn ⟦name|Lukas Schöberl⟧ und der Dachdecker ⟦name|Ivan Petkov⟧ von der ⟦org|Dachdeckerei Petkov KG⟧. Das Dach wurde 2009 von der ⟦org|Zimmerei Altendorfer GmbH⟧ errichtet. Auf Seite 12 der Bauakte findet sich der Hinweis, dass die Unterspannbahn nachgerüstet wurde.
+
+Es zeigten sich drei Ziegelbrüche im nördlichen Bereich. Die Ränder sind frisch, ein Altschaden ist daher unwahrscheinlich. Der Sturm vom ⟦date|15. Oktober 2026⟧ ist laut Wetterdienst ausreichend stark gewesen. Nachbar ⟦name|Hubert Hackl⟧ (nicht verwandt mit dem Sachbearbeiter) bestätigte, dass Ziegel in seinen Garten gefallen sind.
+
+Bewertung
+
+Der Schaden ist dem Sturm zuzuordnen. Die Reparaturkosten schätze ich auf 3.400 Euro. Die Firma ⟦org|Dachdeckerei Petkov KG⟧ hat ein Angebot vorgelegt, das ich für angemessen halte. Die Zahlung kann an ⟦iban|AT61 1904 3002 3457 3201⟧ erfolgen.
+
+Rückfragen richten Sie bitte an ⟦email|gutachten@haslinger-sv.example.com⟧ oder an ⟦phone|+43 7242 33 55 77⟧.
+
+Wels, ⟦date|3. November 2026⟧
+Ing. ⟦name|Rainer Haslinger⟧
+
+Anlage: Ergänzende Feststellungen
+
+Ergänzend halte ich fest, dass die ⟦org|Zimmerei Altendorfer GmbH⟧ auf Anfrage von ⟦name|Gottfried Altendorfer⟧ die Montageprotokolle übermittelt hat. Aus diesen geht hervor, dass die Latten im Jahr 2009 mit dem vorgeschriebenen Abstand verlegt wurden. Die Hausbank der Versicherungsnehmerin, die ⟦org|Sparkasse Wels-Lambach⟧, hat bestätigt, dass für das Gebäude keine weitere Belastung eingetragen ist.
+
+Die Nachbarin ⟦name|Brunhilde Kaiser⟧, wohnhaft ⟦street|Wiesenweg 16⟧, ⟦postal_city|4650 Lambach⟧, gab an, den Sturm am Abend des ⟦date|15. Oktober 2026⟧ gegen 21 Uhr bemerkt zu haben. Ihr Mann ⟦name|Ferdinand Kaiser⟧ hat am nächsten Morgen die heruntergefallenen Ziegel eingesammelt und bei der Gemeinde ⟦org|Marktgemeinde Lambach⟧ gemeldet. Frau ⟦name|Kaiser⟧ stellte mir Fotos zur Verfügung, die mit dem Befund übereinstimmen.
+
+Mit der Reparatur sollte nicht länger als vier Wochen gewartet werden, da sonst Folgeschäden durch Feuchtigkeit zu erwarten sind. Die Kosten für ein Gerüst von etwa 600 Euro sind in der Schätzung enthalten. Ich empfehle, den Schaden zeitnah abzuschließen und die Versicherungsnehmerin schriftlich zu verständigen.
+
+### fin_35_fahrschule
+⟦org|Fahrschule Blitz⟧ lädt zum Theoriekurs ein.
+
+Beginn: ⟦date|30.11.2026⟧, Ort: ⟦street|Wiener Straße 88⟧, ⟦postal_city|3100 St. Pölten⟧.
+
+Fahrlehrer ⟦name|Ömer Aksoy⟧ und ⟦name|Brigitte Leitner⟧ unterrichten. Die Anmeldung läuft über ⟦email|kurs@fahrschule-blitz.example.com⟧ oder telefonisch bei ⟦phone|02742 99 88 77⟧.
+
+### fin_36_chat_fussball
+⟦name|Jonas⟧: training fällt aus, coach ⟦name|bauer⟧ ist krank
+⟦name|Leo⟧: wieder? letzte woche war doch ⟦name|Hartmann⟧ eingesprungen
+⟦name|Jonas⟧: der hat selber spiel mit den ⟦org|SV Rot-Weiß Ybbs⟧ am Samstag
+⟦name|Leo⟧: ok, dann treffen wir uns halt am ⟦street|Sportplatzweg 1⟧ zum kicken
+
+### fin_37_scheidung_kurz
+⟦org|Bezirksgericht Hallein⟧
+⟦street|Unterer Markt 5⟧
+⟦postal_city|5400 Hallein⟧
+
+Ladung zur Verhandlung am ⟦date|10. Dezember 2026⟧, 9 Uhr, Saal 2
+
+In der Rechtssache der klagenden Partei ⟦name|Petra Wolf⟧ gegen den Beklagten ⟦name|Thorsten Wolf⟧, vertreten durch die ⟦org|Beratungsstelle Dr. Lackner⟧.
+
+Die Richterin Dr. ⟦name|Irene Schwarzenbacher⟧ ersucht um pünktliches Erscheinen.
+
+### fin_38_mail_buchhaltung
+Betreff: Belege Oktober
+
+Hallo ⟦name|Marlene⟧,
+
+anbei die Belege für die ⟦org|Reisebüro Sonnenschein GmbH⟧. Die Tankrechnung von Herrn ⟦name|Eisner⟧ fehlt noch, ich frage nach. Die Konten bei der ⟦org|Bank Austria⟧ sind abgestimmt.
+
+Gruß
+⟦name|Daniel Pfister⟧
+⟦phone|+43 676 7766554⟧
+
+### fin_39_sozialamt
+⟦org|Sozialamt der Stadt Chemnitz⟧
+⟦street|Markt 1⟧, ⟦postal_city|D-09111 Chemnitz⟧
+
+Bescheid vom ⟦date|6. November 2026⟧
+
+Herr ⟦name|Dmitri Sokolow⟧ erhält ab sofort Hilfe zum Lebensunterhalt. Die Auszahlung erfolgt auf das Konto ⟦iban|DE89 3704 0044 0532 0130 00⟧. Zuständig ist Frau ⟦name|Annett Richter⟧, Zimmer 3, Tel. ⟦phone|0371 488 0000⟧.
+
+Gegen diesen Bescheid kann innerhalb eines Monats beim ⟦org|Sozialgericht Chemnitz⟧ Klage erhoben werden.
+
+### fin_40_mail_ehrenamt
+Hallo zusammen,
+
+die ⟦org|Tafel Villach⟧ sucht für Samstag noch zwei Helfer. Treffpunkt ist beim ⟦org|Pfarramt St. Jakob⟧, ⟦street|Pfarrplatz 2⟧, ⟦postal_city|9500 Villach⟧. Sr. ⟦name|Agnes⟧ hat Kaffee zugesagt, ⟦name|Vinzenz⟧ bringt den Transporter.
+
+Meldet euch bei ⟦name|Karin Tauber⟧: ⟦email|karin.tauber@mail.invalid⟧
+
+Danke!
+
+### fin_41_ruecktritt_vertrag
+Sehr geehrte Damen und Herren der ⟦org|Telekom Alpin GmbH⟧,
+
+hiermit trete ich vom Vertrag über den Internetanschluss zurück. Der Vertrag wurde am ⟦date|19. Oktober 2026⟧ an der Haustür von Ihrem Mitarbeiter ⟦name|Roman Zach⟧ abgeschlossen.
+
+Absender: ⟦name|Ludmilla Kovalenko⟧, ⟦street|Bürgerstraße 31⟧, ⟦postal_city|4020 Linz⟧
+
+Bitte bestätigen Sie den Eingang. Ich bin per E-Mail unter ⟦email|l.kovalenko@mail.invalid⟧ erreichbar.
+
+### fin_42_gemeindeverwaltung_abrechnung
+⟦org|Gemeindeverwaltung Lang & Lang OG⟧
+⟦street|Dr.-Karl-Renner-Ring 3⟧
+⟦postal_city|1010 Wien⟧
+
+Betriebskostenabrechnung 2025
+
+Sehr geehrte Frau ⟦name|Rosenberger⟧,
+
+Ihr Guthaben beträgt 96,40 Euro. Es wird auf das Konto ⟦iban|AT61 1904 3002 3457 3201⟧ überwiesen. Die Abrechnung für die Stiege 2 wurde von ⟦name|Gerlinde Lang⟧ geprüft. Einsicht in die Belege ist nach Terminvereinbarung bei ⟦name|Lang⟧ unter ⟦phone|01/512 66 77⟧ möglich.
+
+Die Aufteilung beachtet die Nutzfläche. Parkplatz 7 wird gesondert verrechnet.
+
+### fin_43_bank_mail
+Von: ⟦email|service@raiba-ennstal.example.com⟧
+
+Guten Tag Herr ⟦name|Pachler⟧,
+
+Ihre Karte läuft ab. Die neue Karte senden wir an ⟦street|Hofgasse 15⟧, ⟦postal_city|8940 Liezen⟧. Falls Sie umgezogen sind, melden Sie das Ihrem Berater ⟦name|Christian Pachler⟧, der übrigens Ihr Namensvetter ist, bei der ⟦org|Raiffeisenbank Ennstal⟧.
+
+Freundliche Grüße
+Ihr Serviceteam
+
+### fin_44_zeugnis_praktikum
+Praktikumsbestätigung
+
+⟦name|Noor El-Amin⟧ hat vom ⟦date|6. Juli 2026⟧ bis zum ⟦date|14. August 2026⟧ ein Praktikum bei der ⟦org|Medienagentur Brandl & Brandl⟧ absolviert. Betreuer war ⟦name|Florian Brandl⟧. Frau ⟦name|El-Amin⟧ studiert an der ⟦org|Universität Klagenfurt⟧.
+
+Klagenfurt, ⟦date|17. August 2026⟧
+
+### fin_45_chat_gemeindeverwaltung
+[11:30] ⟦name|schmidt⟧: bei uns tropft schon wieder der wasserhahn in der ⟦street|Dorfstraße 2⟧
+[11:31] Frau ⟦name|Berger⟧ von der ⟦org|Gemeindeverwaltung Pirker⟧ sagt, Herr ⟦name|Jelinek⟧ kommt morgen
+[11:32] ⟦name|schmidt⟧: der soll anrufen unter ⟦phone|0664 1239876⟧
+
+### fin_46_einspruch_strafe
+Einspruch gegen die Strafverfügung vom ⟦date|22.10.2026⟧
+
+An die ⟦org|Bundespolizeidirektion Wien⟧
+⟦street|Schottenring 7-9⟧
+⟦postal_city|1010 Wien⟧
+
+Ich, ⟦name|Dagmar Preisinger⟧, wohnhaft ⟦street|Gumpendorfer Straße 66/2/9⟧, ⟦postal_city|1060 Wien⟧, erhebe Einspruch. Ich war am angegebenen Tag nicht in Wien. Zeugin ist meine Schwester ⟦name|Tamara Preisinger⟧. Die Parkgebühr hat Herr ⟦name|Jürgen Preisinger⟧ bezahlt.
+
+### fin_47_mail_vereinsjubilaeum
+Liebe Mitglieder des ⟦org|Trachtenvereins Almrausch⟧,
+
+zum 50-jährigen Bestehen am ⟦date|5. Juni 2027⟧ planen wir ein Fest auf dem Dorfplatz in ⟦postal_city|5571 Mariapfarr⟧. Die Obfrau ⟦name|Annemarie Gfrerer⟧ bittet um Anmeldung bei ⟦name|Sepp Santner⟧.
+
+Die ⟦org|Musikkapelle Mariapfarr⟧ spielt auf. Ein herzlicher Dank gilt unserem Sponsor, der ⟦org|Metzgerei Lintschinger⟧.
+
+### fin_48_arztbrief_kurz
+Entlassungsbrief
+
+Patient: ⟦name|Ernst Kühne⟧
+Aufnahme: ⟦date|1. November 2026⟧
+Entlassung: ⟦date|4. November 2026⟧
+Station: ⟦org|Landeskrankenhaus Feldkirch⟧, Abteilung Chirurgie
+
+Der Verlauf war komplikationslos. Hausarzt ist Dr. ⟦name|Hubert Burtscher⟧, Kontrolle in einer Woche. Die Tochter, ⟦name|Marie Kühne⟧, holt ihn ab.
+
+### fin_49_stellenanzeige
+Wir suchen Verstärkung!
+
+Die ⟦org|Bäckerei Steiner GmbH⟧ in ⟦postal_city|2700 Wiener Neustadt⟧ sucht eine Verkäuferin (m/w/d), 30 Stunden. Bewerbungen an ⟦email|karriere@baeckerei-steiner.example.com⟧ oder persönlich bei ⟦name|Jutta Steiner⟧, ⟦street|Neunkirchner Straße 40⟧.
+
+### fin_50_chat_bahn
+⟦name|Max⟧: zug nach ⟦postal_city|80331 München⟧ hat 40 min verspätung
+⟦name|Eva⟧: dann verpassen wir den termin bei ⟦org|Beratungsstelle Dr. Sommer⟧
+⟦name|Max⟧: ruf ⟦name|sommers⟧ büro an, ⟦phone|089 123 45 67⟧
+
+### fin_51_vollmacht
+Vollmacht
+
+Ich, ⟦name|Ilona Szabó⟧, geboren am ⟦date|9.3.1950⟧, bevollmächtige meinen Sohn ⟦name|Gábor Szabó⟧, meine Angelegenheiten bei der ⟦org|Pensionsversicherungsanstalt⟧ zu vertreten. Zeugen sind ⟦name|Rita Hegedűs⟧ und ⟦name|Josef Fürst⟧.
+
+⟦postal_city|7000 Eisenstadt⟧, ⟦date|2. November 2026⟧
+
+### fin_52_mail_projekt
+Betreff: Angebot Website
+
+Sehr geehrte Frau ⟦name|Lindqvist⟧,
+
+anbei das Angebot für die neue Website der ⟦org|Galerie am Fluss⟧. Die Umsetzung übernimmt ⟦name|Valentin Rohrer⟧ mit unserem Designer ⟦name|Lars Åkesson⟧. Das Projekt startet am ⟦date|11. Jänner 2027⟧.
+
+Herzliche Grüße
+⟦name|Pia Rohrer⟧
+⟦org|Webwerk Rohrer e.U.⟧
+⟦street|Seestraße 8⟧, ⟦postal_city|6900 Bregenz⟧
+
+### fin_53_nebenkosten_de
+Gemeindeverwaltung ⟦org|Meyer Service GmbH⟧
+⟦street|Kaiserstraße 100⟧
+⟦postal_city|D-60329 Frankfurt⟧
+
+Nebenkostenabrechnung für Herrn ⟦name|Kemal Arslan⟧
+
+Nachzahlung 212 Euro bis ⟦date|15.12.2026⟧ an ⟦iban|DE89 3704 0044 0532 0130 00⟧. Rückfragen an Frau ⟦name|Meyer⟧ unter ⟦email|nk@meyer-immo.example.com⟧.
+
+### fin_54_gemeinde_schulbus
+⟦org|Marktgemeinde Ybbs an der Donau⟧ informiert:
+
+Der Schulbus der ⟦org|Waldviertler Verkehrsbetriebe⟧ fährt ab ⟦date|9. November 2026⟧ eine neue Route. Anfragen an ⟦name|Karl-Heinz Doppler⟧, ⟦phone|07412 52 0 33⟧.
+
+### fin_55_elternbrief_lang
+⟦org|Volksschule Ottakring⟧
+⟦street|Hasnerstraße 20⟧, ⟦postal_city|1160 Wien⟧
+
+Liebe Eltern,
+
+wir blicken auf einen schönen Herbst zurück und möchten Ihnen die nächsten Termine mitteilen.
+
+Am ⟦date|27. November 2026⟧ findet der Adventbasar statt. Die Elternvertreterin ⟦name|Sabine Hollaus⟧ organisiert den Kuchenverkauf gemeinsam mit ⟦name|Nadia Rahimi⟧. Wer helfen kann, schreibt bitte an ⟦email|elternverein@vs-ottakring.example.org⟧. Das Geld kommt der Klassenkasse zugute und wird auf das Konto ⟦iban|AT61 1904 3002 3457 3201⟧ eingezahlt.
+
+Am ⟦date|3. Dezember 2026⟧ besucht uns der Nikolaus. Der Schüler ⟦name|Elias Hollaus⟧ aus der 4a hat angeboten, ein Gedicht vorzutragen. Die Klassenlehrerin der 4a, Frau ⟦name|Gabriele Tomaschek⟧, hat die Gruppe vorbereitet. Ihre Kollegin ⟦name|Tomaschek-Weiß⟧ aus der 3b begleitet die Kinder in die Turnhalle.
+
+Der Ausflug ins ⟦org|Naturhistorisches Museum⟧ ist am ⟦date|14. Jänner 2027⟧ geplant. Der Bus holt die Klassen um 8 Uhr vor der Schule ab. Zimmer 3 bleibt an dem Tag für die Betreuung offen. Bitte geben Sie Ihrem Kind eine Jause mit.
+
+Wegen der Wanderwoche im Frühjahr fragen wir die Unterkunft, das ⟦org|Jugendgästehaus Mondsee⟧ in ⟦postal_city|5310 Mondsee⟧, noch nach Preisen. Die Infos folgen auf Seite 2 des nächsten Elternbriefs, falls dort Platz ist, sonst per Mail.
+
+Bei Fragen ist die Schulleiterin, Frau Mag. ⟦name|Elisabeth Kranz⟧, jederzeit erreichbar. Auch das Sekretariat hilft Ihnen unter ⟦phone|01/492 55 66⟧ weiter.
+
+Mit freundlichen Grüßen
+⟦name|Elisabeth Kranz⟧
+
+Nachtrag zu den Fahrten:
+
+Die Fahrt ins Naturhistorische Museum wird von der Firma ⟦org|Busreisen Wegscheider GmbH⟧ durchgeführt. Der Fahrer, Herr ⟦name|Rudolf Wegscheider⟧, kennt die Strecke gut. Treffpunkt für die 1c ist der Eingang in der ⟦street|Ottakringer Straße 150⟧, weil die Hasnerstraße wegen einer Baustelle gesperrt ist. Die Betreuung übernimmt Frau ⟦name|Claudia Reinthaler⟧ gemeinsam mit dem Zivildiener ⟦name|Lukas Bohrn⟧.
+
+Bitte beachten Sie auch den Elternabend der 2a am ⟦date|10. Dezember 2026⟧. Dort stellt sich die neue Schulärztin, Frau Dr. ⟦name|Martina Eisl⟧, vor. Für die Kinder ist in dieser Zeit ein Betreuungsangebot im Hort der ⟦org|Kinderfreunde Wien⟧ vorgesehen. Die Anmeldung dafür nimmt Herr ⟦name|Mehmet Cengiz⟧ unter ⟦email|hort@vs-ottakring.example.org⟧ entgegen.
+
+Zuletzt bitten wir darum, vergessene Turnsäcke bis Weihnachten abzuholen. Alles, was übrig bleibt, geben wir an die ⟦org|Caritas Wien⟧ weiter.
+
+### fin_56_arbeitsvertrag_auszug
+Dienstvertrag
+
+zwischen der ⟦org|Pflegeheim Abendrot gGmbH⟧, ⟦street|Seniorenweg 4⟧, ⟦postal_city|3430 Tulln⟧, vertreten durch Geschäftsführer ⟦name|Reinhard Aichinger⟧, und Frau ⟦name|Olga Petrenko⟧, wohnhaft in der ⟦street|Wiener Straße 12⟧.
+
+Beginn: ⟦date|1. Februar 2027⟧. Das Gehalt wird auf ⟦iban|AT611904300234573201⟧ überwiesen. Die Betriebsrätin ⟦name|Angelika Pöltl⟧ hat den Vertrag eingesehen.
+
+### fin_57_mail_zahnarzt
+Betreff: Terminerinnerung
+
+Sehr geehrter Herr ⟦name|Baumgartner⟧,
+
+wir erinnern Sie an Ihren Termin am ⟦date|13.11.2026⟧ um 14:15 in der ⟦org|Zahnarztpraxis Dr. Lehner⟧. Bitte bringen Sie die e-card mit.
+
+Ihr Praxisteam ⟦name|Lehner⟧
+⟦phone|+43 2236 31 41 51⟧
+
+### fin_58_kuendigung_wohnung
+Kündigung des Mietverhältnisses
+
+Sehr geehrter Herr ⟦name|Gruber⟧,
+
+ich kündige die Wohnung ⟦street|Hirschengasse 17/Top 8⟧, ⟦postal_city|2340 Mödling⟧ zum ⟦date|28. Februar 2027⟧. Die Schlüssel gebe ich bei der ⟦org|Gemeindeverwaltung Gruber & Sohn⟧ ab, wo Sie erreichbar sind.
+
+Mit freundlichen Grüßen
+⟦name|Anja Zwettler⟧
+
+### fin_59_chat_kollegin
+[16:40] ⟦name|nina⟧: kannst du für mich die post bei ⟦org|Möbel Lindner⟧ abholen?
+[16:41] ⟦name|tina⟧: klar, ich komm eh an der ⟦street|Bahnhofstraße 5⟧ vorbei
+[16:41] ⟦name|nina⟧: danke, bis später
+
+### fin_60_ersuchen_bezirkshauptmannschaft
+⟦org|Bezirkshauptmannschaft Bregenz⟧
+⟦street|Gläserstraße 3⟧
+⟦postal_city|6900 Bregenz⟧
+
+Aufforderung zur Rechtfertigung
+
+Sehr geehrter Herr ⟦name|Alois Müller⟧,
+
+Ihnen wird vorgeworfen, am ⟦date|8. Oktober 2026⟧ in der ⟦street|Kirchstraße 22⟧ in ⟦postal_city|6911 Lochau⟧ einen Verstoß begangen zu haben. Der Anzeiger, Herr ⟦name|Müller⟧ (nicht identisch mit Ihnen), ist ein Nachbar. Bitte antworten Sie binnen zwei Wochen an die ⟦org|BH Bregenz⟧.
+
+Auskunft: Mag. ⟦name|Verena Hagen⟧, ⟦phone|05574 4951 0⟧

@@ -1,0 +1,667 @@
+### beh_01_bescheid_mindestsicherung
+⟦org|Magistrat der Stadt Linz⟧
+Sozialservice
+⟦street|Hauptstraße 12⟧, ⟦postal_city|4020 Linz⟧
+
+Frau
+⟦name|Dragana Petrović⟧
+⟦street|Rudigierstraße 8/2/7⟧
+⟦postal_city|4020 Linz⟧
+
+Bescheid vom ⟦date|14. Oktober 2026⟧
+
+Sehr geehrte Frau ⟦name|Petrović⟧,
+
+Ihrem Antrag auf Mindestsicherung vom ⟦date|02.10.2026⟧ wird stattgegeben. Die Leistung für Sie und Ihren Sohn ⟦name|Nikola⟧ wird ab dem ⟦date|1. November 2026⟧ monatlich auf Ihr Konto ⟦iban|AT61 1904 3002 3457 3201⟧ überwiesen. Die Sachbearbeiterin, Frau ⟦name|Gerlinde Aichinger⟧, hat Ihre Unterlagen geprüft, auch die Bestätigung der ⟦org|ÖGK⟧.
+
+Gegen diesen Bescheid kann innerhalb von vier Wochen Beschwerde erhoben werden. Zimmer 3 im Erdgeschoß ist für Rückfragen geöffnet. Aktenzahl: 2026/4471.
+
+Mit freundlichen Grüßen
+⟦name|G. Aichinger⟧
+Für den Bürgermeister
+
+### beh_02_finanzamt_aufforderung
+⟦org|Finanzamt Österreich⟧
+Dienststelle Graz-Stadt
+⟦street|Conrad-von-Hötzendorf-Straße 14⟧
+⟦postal_city|A-8010 Graz⟧
+
+Herrn
+Mag. ⟦name|Matthias Gruber⟧
+⟦street|Elisabethstraße 33⟧
+⟦postal_city|8010 Graz⟧
+
+Ersuchen um Ergänzung
+
+Sehr geehrter Herr Mag. ⟦name|Gruber⟧,
+
+zu Ihrer Arbeitnehmerveranlagung 2025 ersuchen wir um Vorlage der Belege zu den geltend gemachten Kosten für Ihre Arbeitsmittel. Insbesondere die Rechnung der ⟦org|Büroprofi Weiss GmbH⟧ über den Schreibtisch fehlt. Bitte senden Sie die Unterlagen bis zum ⟦date|20.11.2026⟧ per E-Mail an ⟦email|service.graz@example.com⟧ oder rufen Sie Frau ⟦name|Pichler⟧ unter ⟦phone|0316/890 12 34⟧ an.
+
+Hinweis: Rechnungen müssen auf Ihren Namen lauten. Seite 2 des Formulars L1 ist vollständig auszufüllen.
+
+Hochachtungsvoll
+⟦name|Roman Pichler⟧
+
+### beh_03_jobcenter_einladung
+⟦org|Jobcenter Dortmund⟧
+⟦street|Steinstraße 39⟧
+⟦postal_city|D-44147 Dortmund⟧
+
+Einladung zum Gespräch
+
+Guten Tag Herr ⟦name|Yusuf Kaya⟧,
+
+wir laden Sie am ⟦date|12.11.2026⟧ um 9:30 Uhr zu einem persönlichen Gespräch ein. Ihr Ansprechpartner ist Herr ⟦name|Winter⟧, Zimmer 214. Bitte bringen Sie Ihren Personalausweis und die Kündigung der ⟦org|Logistik Brandt GmbH⟧ mit.
+
+Kommen Sie nicht, kann die Leistung gekürzt werden. Bei Fragen erreichen Sie uns unter ⟦phone|0231 555 0142⟧ oder ⟦email|team214@example.org⟧.
+
+Mit freundlichen Grüßen
+im Auftrag
+⟦name|Tobias Winter⟧
+
+### beh_04_antrag_meldezettel
+Betreff: Anfrage Ummeldung
+
+Sehr geehrte Damen und Herren,
+
+ich bin zum ⟦date|1. Dezember 2026⟧ von Salzburg nach Wien gezogen und möchte meinen Hauptwohnsitz ummelden. Meine neue Adresse ist ⟦street|Gumpendorfer Straße 55/Top 12⟧, ⟦postal_city|1060 Wien⟧. Bisher wohnte ich in der ⟦street|Linzer Gasse 7⟧, ⟦postal_city|5020 Salzburg⟧.
+
+Muss mein Vermieter, Herr ⟦name|Ferdinand Egger⟧, den Meldezettel unterschreiben? Er ist leider bis Mitte Dezember verreist. Meine Frau ⟦name|Katharina Leitner-Egger⟧ zieht erst später nach.
+
+Danke für eine kurze Antwort an ⟦email|j.leitner@example.com⟧.
+
+Freundliche Grüße
+⟦name|Jakob Leitner⟧
+
+### beh_05_buergeramt_antwort
+⟦org|Bürgeramt Berlin-Pankow⟧
+⟦street|Fröbelstraße 17⟧
+⟦postal_city|10405 Berlin⟧
+
+Sehr geehrter Herr ⟦name|Leitner⟧,
+
+Ihre Anfrage zur Anmeldung ist bei uns eingegangen. Es genügt, wenn Sie persönlich mit der Wohnungsgeberbestätigung vorsprechen. Für die Ummeldung Ihrer Tochter ⟦name|Mia⟧ reicht eine Vollmacht von Frau ⟦name|Sabine Roth⟧.
+
+Termine vergeben wir online. Parkplatz 7 hinter dem Haus ist für Besucher frei.
+
+Freundliche Grüße
+Ihr Bürgeramt
+Sachbearbeitung: ⟦name|Ines Falk⟧
+
+### beh_06_vorladung_bezirkshauptmannschaft
+⟦org|Bezirkshauptmannschaft Innsbruck-Land⟧
+⟦street|Bozner Platz 4⟧
+⟦postal_city|6020 Innsbruck⟧
+
+Vorladung
+
+Herr ⟦name|Alois Kofler⟧
+⟦street|Dorfstraße 19⟧
+⟦postal_city|6060 Hall in Tirol⟧
+
+Sie werden als Beschuldigter vorgeladen, am ⟦date|18. November 2026⟧, 10:00 Uhr, Zimmer 3, zu einer Befragung wegen einer Verwaltungsübertretung (Geschwindigkeitsüberschreitung auf der Inntalautobahn). Die Anzeige erstattete die ⟦org|Landesverkehrsabteilung Tirol⟧, Inspektor ⟦name|Hubert Mair⟧.
+
+Sie können eine Vertrauensperson mitbringen, etwa Ihre Beraterin Dr. ⟦name|Eva Steinlechner⟧. Kommen Sie nicht, kann Sie die Behörde vorführen lassen.
+
+Für den Bezirkshauptmann:
+Mag. ⟦name|Claudia Rainer⟧
+
+### beh_07_ams_meldung
+⟦org|AMS Wien⟧ Geschäftsstelle Esteplatz
+⟦street|Esteplatz 2⟧, ⟦postal_city|1030 Wien⟧
+
+Mitteilung
+
+Sehr geehrte Frau ⟦name|Olga Novak⟧,
+
+Sie sind seit dem ⟦date|3. November 2026⟧ als arbeitsuchend vorgemerkt. Ihre Betreuerin ist Frau ⟦name|Brigitte Hofer⟧. Den ersten Termin haben Sie am ⟦date|10.11.2026⟧.
+
+Wenn Sie krank werden, melden Sie das noch am selben Tag Ihrer Betreuerin und der ⟦org|ÖGK⟧. Die Kontaktdaten stehen auf Seite 12 der Infobroschüre.
+
+⟦name|Hofer⟧ erreichen Sie unter ⟦phone|+43 1 878 71 123⟧.
+
+### beh_08_oegk_krankengeld
+⟦org|ÖGK⟧ Landesstelle Oberösterreich
+⟦street|Gruberstraße 77⟧
+⟦postal_city|A-4021 Linz⟧
+
+Herrn
+⟦name|Stefan Brandstetter⟧
+⟦street|Am Anger 3a⟧
+⟦postal_city|4600 Wels⟧
+
+Krankengeld
+
+Sehr geehrter Herr ⟦name|Brandstetter⟧,
+
+wir bestätigen den Eingang der Arbeitgebermeldung der ⟦org|Maschinenbau Reiter KG⟧. Das Krankengeld für den Zeitraum vom ⟦date|5.10.2026⟧ bis ⟦date|30.10.2026⟧ wird auf das Konto ⟦iban|AT611904300234573201⟧ überwiesen.
+
+Ihr Sachbearbeiter ist Herr ⟦name|Dominik Auer⟧. Rückfragen gerne unter ⟦phone|+43 5 0766 1234⟧.
+
+Mit freundlichen Grüßen
+⟦name|Dominik Auer⟧
+
+### beh_09_gemeinde_baubescheid
+⟦org|Marktgemeinde Pöchlarn⟧
+Bauamt
+⟦street|Regensburger Straße 29⟧
+⟦postal_city|3380 Pöchlarn⟧
+
+Baubewilligung
+
+Betrifft: Zubau Wintergarten auf Grundstück Nr. 412/3, Bauwerber ⟦name|Josef⟧ und ⟦name|Maria Schwarz⟧, ⟦street|Mühlweg 6⟧, ⟦postal_city|3380 Pöchlarn⟧.
+
+Nach der mündlichen Verhandlung vom ⟦date|22.09.2026⟧ wird die Bewilligung erteilt. Die Nachbarn, Herr ⟦name|Rudolf Pfeiffer⟧ und die ⟦org|Pfeiffer Service GmbH⟧, haben keine Einwendungen erhoben. Der Ortsplaner DI ⟦name|Karin Ebner⟧ vom ⟦org|Ziviltechnikerbüro Ebner & Partner⟧ hat das Projekt positiv begutachtet.
+
+Gem. Paragraph 5 der Bauordnung ist der Baubeginn schriftlich anzuzeigen.
+
+Der Bürgermeister
+⟦name|Anton Weinzierl⟧
+
+Auflagen: Die Entwässerung ist an den Kanal der ⟦org|Abwasserverband Pöchlarn-Melk⟧ anzuschließen. Der Bauleiter, Herr ⟦name|Johann Fuchsberger⟧ von der ⟦org|Fuchsberger Bau GmbH⟧, hat die Einhaltung der Auflagen bis zur Fertigstellung schriftlich zu bestätigen. Die Fertigstellung ist binnen drei Jahren ab Rechtskraft anzuzeigen. Der Statiker, Ing. ⟦name|Michael Tretter⟧, hat die Bemessung bereits am ⟦date|30.08.2026⟧ vorgelegt.
+
+Rechtsmittelbelehrung: Gegen diesen Bescheid kann binnen vier Wochen eine Beschwerde eingebracht werden. Sie ist bei der ⟦org|Marktgemeinde Pöchlarn⟧, ⟦street|Regensburger Straße 29⟧, einzubringen. Fragen beantwortet ⟦name|Sabine Eder⟧ unter ⟦phone|02757 2310⟧ oder per E-Mail unter ⟦email|bauamt.poechlarn@example.org⟧. Zimmer 3 im ersten Stock ist dienstags geöffnet. Parkplatz 7 steht Besuchern zur Verfügung.
+
+Ergänzend weisen wir darauf hin, dass der Nachbar Herr ⟦name|Pfeiffer⟧ eine Stellungnahme angekündigt hat, falls das Dach höher wird als im Plan. Sie als Bauwerber, Frau ⟦name|Schwarz⟧, sollten dies beachten.
+
+Diese Hinweise dienen der Klarheit und ersetzen keine Rechtsberatung. Wir bitten um Verständnis, dass wir Auskünfte am Telefon nur nach Prüfung Ihrer Identität erteilen können. Bitte halten Sie dazu Ihre Aktenzahl bereit und rechnen Sie mit einer Wartezeit von einigen Minuten, besonders montags vormittags. Schriftliche Anfragen werden in der Reihenfolge ihres Eingangs bearbeitet, dringende Fälle bevorzugt. Ein persönliches Vorsprechen ist ohne Termin nur eingeschränkt möglich, weshalb wir die Terminvereinbarung empfehlen. Diese Hinweise dienen der Klarheit und ersetzen keine Rechtsberatung. Wir bitten um Verständnis, dass wir Auskünfte am Telefon nur nach Prüfung Ihrer Identität erteilen können. Bitte halten Sie dazu Ihre Aktenzahl bereit und rechnen Sie mit einer Wartezeit von einigen Minuten, besonders montags vormittags. Schriftliche Anfragen werden in der Reihenfolge ihres Eingangs bearbeitet, dringende Fälle bevorzugt. Ein persönliches Vorsprechen ist ohne Termin nur eingeschränkt möglich, weshalb wir die Terminvereinbarung empfehlen.
+
+### beh_10_gericht_ladung
+⟦org|Bezirksgericht Floridsdorf⟧
+⟦street|Gerichtsgasse 6⟧
+⟦postal_city|1210 Wien⟧
+
+Ladung zur Verhandlung
+
+Klagende Partei: ⟦name|Elif Demir⟧
+Beklagte Partei: ⟦org|Schnell-Möbel Handels GmbH⟧, vertreten durch Mag. ⟦name|Peter Wolf⟧
+
+Die Verhandlung findet am ⟦date|26. November 2026⟧ um 8:45 Uhr im Verhandlungssaal 3 statt. Frau ⟦name|Demir⟧ ist persönlich geladen. Der Zeuge ⟦name|Marko Jovanović⟧ ist über ⟦email|beratung@example.org⟧ zu verständigen.
+
+Richterin: Dr. ⟦name|Helga Frisch⟧
+
+### beh_11_amtsgericht_mahnbescheid
+⟦org|Amtsgericht Hagen⟧
+Zentrales Mahngericht
+⟦street|Postfach 112⟧
+⟦postal_city|D-58001 Hagen⟧
+
+Mahnbescheid
+
+An: ⟦name|Klaus-Dieter Schäfer⟧, ⟦street|Gartenweg 4⟧, ⟦postal_city|58095 Hagen⟧
+
+Antragsteller ist die ⟦org|Stadtwerke Hagen AG⟧. Sie sollen 482,10 Euro Hauptforderung zahlen. Zahlen Sie innerhalb von zwei Wochen oder legen Sie Widerspruch ein. Das Aktenzeichen steht oben rechts.
+
+Prozessbevollmächtigte: Beraterin ⟦name|Birgit Lorenz⟧
+
+Hinweis: Zahlungen gehen nur an ⟦iban|DE89 3704 0044 0532 0130 00⟧.
+
+### beh_12_finanzamt_antwort_einspruch
+Betreff: Einspruch gegen Steuerbescheid 2024
+
+Sehr geehrte Damen und Herren vom ⟦org|Finanzamt Köln-Mitte⟧,
+
+hiermit lege ich Einspruch gegen den Bescheid vom ⟦date|08.10.2026⟧ ein. Meine Fahrtkosten zur Arbeitsstelle bei der ⟦org|Rheinische Versicherung AG⟧ wurden nur zur Hälfte anerkannt. Die Entfernungspauschale gilt aber für den ganzen Weg von ⟦street|Venloer Straße 210⟧ nach ⟦street|Kaiser-Wilhelm-Ring 5⟧.
+
+Meine Beraterin ⟦name|Doris Engel⟧ hat die Unterlagen bereits übersandt. Bitte wenden Sie sich bei Rückfragen an sie, Telefon ⟦phone|0221 987 65 43⟧.
+
+Freundliche Grüße
+⟦name|Hans-Peter Köhler⟧
+⟦street|Venloer Straße 210⟧
+⟦postal_city|50823 Köln⟧
+
+### beh_13_schule_elternbrief_magistrat
+⟦org|Magistrat Wien⟧ MA 56 Schulverwaltung
+⟦street|Muthgasse 62⟧, ⟦postal_city|1190 Wien⟧
+
+Betreff: Schulplatz für ⟦name|Lukas Berger⟧
+
+Sehr geehrte Eltern, sehr geehrte Frau ⟦name|Berger⟧,
+
+Ihr Sohn ⟦name|Lukas⟧ ist ab dem Herbst der ⟦org|Volksschule Ottakring⟧ zugeteilt. Die Direktorin, Frau ⟦name|Susanne Kamper⟧, lädt Sie am ⟦date|9. Dezember 2026⟧ zu einem Kennenlernen ein.
+
+Falls Sie einen Wechsel an die ⟦org|Neue Mittelschule Hernals⟧ wünschen, schreiben Sie bitte an ⟦email|schulplatz@example.org⟧.
+
+Freundliche Grüße
+⟦name|Michael Berger-Stiller⟧
+
+### beh_14_buerger_beschwerde_laerm
+Sehr geehrte Damen und Herren,
+
+ich wende mich an die ⟦org|Stadtgemeinde Baden⟧, weil mein Nachbar, Herr ⟦name|Walter Haas⟧, seit Wochen nachts Musik spielt. Wir wohnen beide im Haus ⟦street|Wassergasse 18⟧, ⟦postal_city|2500 Baden⟧; er in Tür 3, ich in Tür 5.
+
+⟦name|Haas⟧ hat auf meine Bitten nicht reagiert. Auch die Gemeindeverwaltung ⟦org|Wohnbau Kogler GmbH⟧ hat nichts unternommen. Mein Mann ⟦name|Georg Fink⟧ kann das bezeugen.
+
+Bitte schicken Sie jemanden vorbei.
+
+Mit freundlichen Grüßen
+⟦name|Renate Fink⟧
+Tel. ⟦phone|+43 660 2345678⟧
+
+### beh_15_arbeitsagentur_bescheid
+⟦org|Agentur für Arbeit München⟧
+⟦street|Kapuzinerstraße 26⟧
+⟦postal_city|80337 München⟧
+
+Bescheid über Arbeitslosengeld
+
+Frau ⟦name|Anastasia Wolf⟧
+⟦street|Schwanthalerstraße 91⟧
+⟦postal_city|80336 München⟧
+
+Sehr geehrte Frau ⟦name|Wolf⟧,
+
+Ihnen wird ab dem ⟦date|01.12.2026⟧ Arbeitslosengeld bewilligt. Die Auszahlung erfolgt auf das Konto ⟦iban|DE89 3704 0044 0532 0130 00⟧. Ihre frühere Arbeitgeberin, die ⟦org|Bäckerei Steiner GmbH⟧, hat die Bescheinigung ausgestellt.
+
+Ihr Vermittler ist Herr ⟦name|Murat Aksoy⟧. Er ist unter ⟦email|murat.aksoy@example.org⟧ erreichbar.
+
+Im Auftrag
+⟦name|Aksoy⟧
+
+### beh_16_gemeinde_wasseranschluss
+Von: ⟦email|bauamt@example.org⟧
+An: ⟦email|f.huber@example.com⟧
+Betreff: Wasseranschluss
+
+Hallo Frau ⟦name|Huber⟧,
+
+danke für Ihren Antrag. Die ⟦org|Wasserverband Region Mürztal⟧ kommt am Montag, den ⟦date|16.11.2026⟧, zum Grundstück ⟦street|Bergstraße 31⟧ in ⟦postal_city|8680 Mürzzuschlag⟧. Bitte sorgen Sie dafür, dass Herr ⟦name|Fritz Huber⟧ oder Ihr Sohn ⟦name|Markus⟧ vor Ort ist.
+
+Kosten: laut Tarifblatt auf Seite 4.
+
+Liebe Grüße
+⟦name|Nina Grabner⟧
+Gemeinde Mürzzuschlag
+
+### beh_17_ordnungsamt_parkverstoss
+⟦org|Ordnungsamt Stuttgart⟧
+⟦street|Eberhardstraße 33⟧
+⟦postal_city|70173 Stuttgart⟧
+
+Anhörung wegen Verkehrsordnungswidrigkeit
+
+Sehr geehrter Herr ⟦name|Benedikt Maier⟧,
+
+am ⟦date|30.09.2026⟧ wurde Ihr Fahrzeug in der ⟦street|Tübinger Straße 14⟧ im Halteverbot festgestellt. Sie können sich bis zum ⟦date|27.11.2026⟧ äußern. Falls nicht Sie gefahren sind, nennen Sie bitte den Fahrer, etwa Frau ⟦name|Maier⟧.
+
+Verwarnungsgeld: 55 Euro. Bitte überweisen Sie auf ⟦iban|DE89 3704 0044 0532 0130 00⟧.
+
+Freundliche Grüße
+⟦name|Petra Schuler⟧
+
+### beh_18_antrag_pflegegeld
+An das ⟦org|Sozialministeriumservice Steiermark⟧
+⟦street|Babenbergerstraße 35⟧
+⟦postal_city|8020 Graz⟧
+
+Antrag auf Pflegegeld
+
+Antragstellerin: ⟦name|Hildegard Moser⟧, geboren am ⟦date|14.03.1941⟧
+Wohnhaft: ⟦street|Josef-Pock-Straße 9/Stiege 2⟧, ⟦postal_city|8280 Fürstenfeld⟧
+
+Meine Mutter braucht seit dem Sturz im August tägliche Hilfe. Ich, ⟦name|Brigitte Moser⟧, ihre Tochter, besorge den Haushalt. Der Hausarzt Dr. ⟦name|Franz Kerschbaumer⟧ hat bestätigt, dass die Pflegestufe geprüft werden sollte. Zusätzlich hilft die ⟦org|Caritas Hauskrankenpflege Fürstenfeld⟧ dreimal pro Woche.
+
+Kontakt: ⟦phone|0664 1122334⟧, ⟦email|b.moser@example.com⟧
+
+Datum: ⟦date|2. November 2026⟧
+⟦name|Brigitte Moser⟧
+
+### beh_19_standesamt_urkunde
+⟦org|Standesamt Hamburg-Altona⟧
+⟦street|Platz der Republik 1⟧
+⟦postal_city|22765 Hamburg⟧
+
+Sehr geehrte Frau ⟦name|Amelie Schröder⟧, sehr geehrter Herr ⟦name|Jannik Bauer⟧,
+
+Ihre Eheschließung ist für den ⟦date|19. Dezember 2026⟧ vorgemerkt. Die Trauzeugen, ⟦name|Lena Bauer⟧ und ⟦name|Tom Koch⟧, müssen sich ausweisen. Bitte beachten Sie: Bauers Eltern erhalten Eintrittskarten nur gegen Namensnennung.
+
+Die Gebühr überweisen Sie bitte an ⟦org|Freie und Hansestadt Hamburg⟧. Rückfragen: ⟦email|standesamt@example.org⟧.
+
+Mit freundlichen Grüßen
+⟦name|Rolf Jessen⟧
+
+### beh_20_ams_kursvorschlag
+Hallo ⟦name|Ilir⟧,
+
+hier schreibt ⟦name|Carina⟧ vom ⟦org|AMS Salzburg⟧. Wir haben für dich einen Kurs bei der ⟦org|WIFI Salzburg⟧ gefunden: Büroassistenz, Start ⟦date|23.11.2026⟧, ⟦street|Julius-Raab-Platz 1⟧, ⟦postal_city|5027 Salzburg⟧.
+
+Frag ruhig bei Frau ⟦name|Sejdiu⟧ nach, falls du Fragen hast. Ruf an unter ⟦phone|+43 662 8883 0⟧.
+
+Alles Gute
+⟦name|Carina Obermoser⟧
+
+### beh_21_bescheid_wohnbeihilfe_lang
+⟦org|Amt der Kärntner Landesregierung⟧
+Abteilung 5 Wohnbauförderung
+⟦street|Mießtaler Straße 1⟧
+⟦postal_city|9020 Klagenfurt⟧
+
+Bescheid
+
+Frau
+⟦name|Valentina Orlić⟧
+⟦street|Villacher Straße 144/2⟧
+⟦postal_city|9020 Klagenfurt am Wörthersee⟧
+
+Betreff: Wohnbeihilfe für die Wohnung ⟦street|Villacher Straße 144/2⟧
+
+Sehr geehrte Frau ⟦name|Orlić⟧,
+
+über Ihren Antrag vom ⟦date|17. September 2026⟧ ergeht folgender Bescheid.
+
+Spruch: Ihnen wird für die Zeit von ⟦date|1. Oktober 2026⟧ bis ⟦date|30. September 2027⟧ eine monatliche Wohnbeihilfe von 142,80 Euro zuerkannt. Der Betrag wird auf das Konto ⟦iban|AT61 1904 3002 3457 3201⟧ angewiesen.
+
+Begründung: Die Berechnung stützt sich auf die Mietvorschreibung der Gemeindeverwaltung ⟦org|Alpe-Adria Wohnungsgesellschaft mbH⟧, auf das Einkommen aus Ihrer Beschäftigung bei der ⟦org|Seniorenresidenz Wörthersee GmbH⟧ und auf die Meldung Ihres Lebensgefährten ⟦name|Dario Kovač⟧, der ebenfalls im Haushalt lebt. Das Einkommen von Herrn ⟦name|Kovač⟧ wurde von der ⟦org|ÖGK⟧ bestätigt. Ihre Tochter ⟦name|Ivana Orlić⟧ ist noch minderjährig und wird bei der Berechnung berücksichtigt. Das Einkommen Ihres Sohnes ⟦name|Luka⟧ bleibt außer Ansatz, weil er in Ausbildung ist.
+
+Dem Antrag lag Ihre Meldebestätigung bei. Die Prüfung ergab, dass die Wohnung angemessen ist. Zimmer 3 auf dem Amtsplan ist ein Abstellraum und fällt nicht in die Fläche. Die Sachbearbeiterin, Frau ⟦name|Ulrike Sabitzer⟧, hat die Unterlagen am ⟦date|8.10.2026⟧ geprüft. Frau ⟦name|Sabitzer⟧ ist während der Amtsstunden unter ⟦phone|+43 463 555 31501⟧ oder per ⟦email|wohnbeihilfe@example.org⟧ erreichbar.
+
+Rechtsmittelbelehrung: Gegen diesen Bescheid kann binnen vier Wochen nach Zustellung Beschwerde beim Landesverwaltungsgericht Kärnten eingebracht werden. Die Beschwerde ist schriftlich bei der oben genannten Behörde einzubringen. Sie hat den Bescheid zu bezeichnen und einen Antrag zu enthalten. Eine Beschwerde hat keine aufschiebende Wirkung, wenn dies im Bescheid ausgesprochen wird. Das ist hier nicht der Fall.
+
+Änderungen im Haushalt, im Einkommen oder bei der Miete müssen Sie binnen zwei Wochen melden. Wer das unterlässt, muss zu Unrecht bezogene Beträge zurückzahlen. Das gilt auch dann, wenn Herr ⟦name|Kovač⟧ erst später auszieht.
+
+Für die Landesregierung:
+Mag. ⟦name|Reinhard Lackner⟧
+
+Hinweis zur Mitwirkung: Die Behörde kann jederzeit Nachweise verlangen. Dazu gehören die Gehaltszettel der letzten drei Monate, der Mietvertrag und eine Bestätigung der ⟦org|Pensionsversicherungsanstalt⟧, falls jemand im Haushalt eine Pension bezieht. Ihre Nachbarin Frau ⟦name|Zdenka Marolt⟧ hat uns angerufen und behauptet, in der Wohnung lebe eine weitere Person. Wir haben dem nicht nachgegeben, möchten aber bei einem Hausbesuch mit Ihnen darüber sprechen. Der Termin wird Ihnen schriftlich mitgeteilt, voraussichtlich am ⟦date|12. Jänner 2027⟧.
+
+Wir bitten Sie, in diesem Fall Herrn ⟦name|Kovač⟧ und Ihre Tochter anzuweisen. Die Gemeindeverwaltung wurde von Frau ⟦name|Lackner⟧ bereits verständigt. Bei Fragen zur Auszahlung wenden Sie sich an Ihre Bank, die ⟦org|Kärntner Sparkasse AG⟧, Filiale ⟦street|Neuer Platz 14⟧, ⟦postal_city|9020 Klagenfurt⟧.
+
+### beh_22_jobcenter_stellungnahme_lang
+⟦org|Jobcenter Leipzig⟧
+Leistungsabteilung
+⟦street|Georg-Schumann-Straße 150⟧
+⟦postal_city|04159 Leipzig⟧
+
+Anhörung vor Leistungsminderung
+
+Herr
+⟦name|Sebastian Vogel⟧
+⟦street|Eisenbahnstraße 52⟧
+⟦postal_city|04315 Leipzig⟧
+
+Sehr geehrter Herr ⟦name|Vogel⟧,
+
+nach unseren Unterlagen sind Sie zu dem Termin am ⟦date|14.10.2026⟧ nicht erschienen. Ihr Berater, Herr ⟦name|Frank Zimmermann⟧, hat Sie um 10:15 Uhr vergeblich erwartet. Bevor wir eine Minderung der Leistung festsetzen, geben wir Ihnen Gelegenheit zur Stellungnahme.
+
+Bitte teilen Sie uns bis zum ⟦date|06.11.2026⟧ mit, ob es einen wichtigen Grund gab. Möglich wären zum Beispiel eine Krankheit, die ein Attest der Praxis ⟦org|Gemeinschaftspraxis Dr. Lindner & Kollegen⟧ belegt, oder ein Termin bei der ⟦org|Bundesagentur für Arbeit⟧ selbst. Auch eine Verspätung des Busses der ⟦org|Leipziger Verkehrsbetriebe⟧ reicht nur, wenn Sie das nachweisen können.
+
+Wir haben außerdem festgestellt, dass Ihre Mitwirkungspflichten bei der Vermittlung in das Praktikum bei der ⟦org|Sachsen Logistik GmbH⟧ nicht erfüllt wurden. Der Ansprechpartner dort, Herr ⟦name|Ahmed Hassan⟧, teilte uns mit, dass Sie sich nie gemeldet haben. Frau ⟦name|Zimmermann⟧, die Teamleiterin und Schwester unseres Beraters, ist an diesem Verfahren nicht beteiligt.
+
+Antworten Sie bitte schriftlich an die Adresse oben, per E-Mail an ⟦email|stellungnahme.leipzig@example.org⟧ oder telefonisch unter ⟦phone|0341 913 20 56⟧. Nennen Sie Ihre Kundennummer 4471-K-882.
+
+Bleibt Ihre Antwort aus, entscheiden wir nach Aktenlage. Die Minderung beträgt zehn Prozent des Regelbedarfs für drei Monate. Auf Wunsch begleitet Sie ein Beistand, etwa die Beratungsstelle des ⟦org|Sozialverband VdK Sachsen⟧ oder Ihre Schwester ⟦name|Jana Vogel⟧.
+
+Mit freundlichen Grüßen
+im Auftrag
+⟦name|Katrin Möller⟧
+Bereichsleitung
+
+Zur Information: Ihre Daten werden nur für dieses Verfahren verwendet. Der Datenschutzbeauftragte, Herr ⟦name|Ralf Brinkmann⟧, ist unter ⟦email|datenschutz.leipzig@example.org⟧ erreichbar. Eine Kopie dieses Schreibens ging an die ⟦org|Stadt Leipzig⟧, Sozialamt, ⟦street|Prager Straße 21⟧, ⟦postal_city|04103 Leipzig⟧, weil Sie dort zusätzlich Wohngeld beziehen.
+
+Falls Sie umgezogen sind, teilen Sie uns das bitte sofort mit. Zuletzt war uns bekannt, dass Sie bis zum ⟦date|31.08.2026⟧ bei Ihrem Freund ⟦name|Dennis Lehmann⟧ gewohnt haben.
+
+Diese Hinweise dienen der Klarheit und ersetzen keine Rechtsberatung. Wir bitten um Verständnis, dass wir Auskünfte am Telefon nur nach Prüfung Ihrer Identität erteilen können. Bitte halten Sie dazu Ihre Aktenzahl bereit und rechnen Sie mit einer Wartezeit von einigen Minuten, besonders montags vormittags. Schriftliche Anfragen werden in der Reihenfolge ihres Eingangs bearbeitet, dringende Fälle bevorzugt. Ein persönliches Vorsprechen ist ohne Termin nur eingeschränkt möglich, weshalb wir die Terminvereinbarung empfehlen.
+
+### beh_23_buerger_an_finanzamt_lang
+⟦name|Ursula Pachler⟧
+⟦street|Klostergasse 8⟧
+⟦postal_city|3100 St. Pölten⟧
+
+An das
+⟦org|Finanzamt Österreich⟧
+Dienststelle St. Pölten
+⟦street|Neue Herrengasse 1⟧
+⟦postal_city|3100 St. Pölten⟧
+
+St. Pölten, am ⟦date|31. Oktober 2026⟧
+
+Betreff: Familienbeihilfe und Absetzbetrag für meine Tochter
+
+Sehr geehrte Damen und Herren,
+
+vor drei Wochen erhielt ich die Aufforderung, Nachweise zur Familienbeihilfe für meine Tochter ⟦name|Selina⟧ vorzulegen. Leider wurde der Brief an meinen Exmann ⟦name|Gerhard Pachler⟧ adressiert, der seit 2024 nicht mehr unter dieser Anschrift wohnt. Er lebt jetzt in der ⟦street|Wiener Straße 70⟧ in ⟦postal_city|3430 Tulln⟧. Bitte ändern Sie das in Ihren Akten.
+
+⟦name|Selina⟧ besucht seit dem Herbst die ⟦org|Höhere Technische Lehranstalt St. Pölten⟧ und wohnt unter der Woche im Internat. Die Schulbestätigung liegt bei, unterschrieben von der Klassenvorständin, Frau Prof. ⟦name|Margit Aigner⟧. Die Bestätigung der ⟦org|Volksbank Traisental eG⟧ über das Konto der Tochter, ⟦iban|AT61 1904 3002 3457 3201⟧, ist ebenfalls beigefügt.
+
+Ich möchte außerdem fragen, ob der Unterhalt, den mir Herr ⟦name|Pachler⟧ zahlt, in der Berechnung eine Rolle spielt. Meine Schwester ⟦name|Doris Pachler⟧ meint, das müsse nicht angegeben werden, aber ich möchte keinen Fehler machen. Ihr Kollege, Herr ⟦name|Leopold Strasser⟧, hat mir im Sommer am Telefon etwas anderes gesagt als die Dame davor, deren Namen ich nicht notiert habe.
+
+Eine Kopie meines Antrags vom ⟦date|12.05.2026⟧ liegt bei, ebenso Seite 12 des Mietvertrags mit der ⟦org|Gemeinnützige Bau- und Siedlungsgenossenschaft St. Pölten⟧.
+
+Bitte antworten Sie schriftlich oder rufen Sie mich unter ⟦phone|0676 5551234⟧ an. Meine E-Mail-Adresse ist ⟦email|u.pachler@example.com⟧.
+
+Mit freundlichen Grüßen
+⟦name|Ursula Pachler⟧
+
+P. S.: Ich habe außerdem mit meiner Nachbarin ⟦name|Elfriede Mayrhofer⟧ gesprochen, die in einer ähnlichen Lage war. Sie wurde von der Mitarbeiterin ⟦name|Gabriele Hinterleitner⟧ gut beraten und rät mir, mich an die ⟦org|Arbeiterkammer Niederösterreich⟧ in der ⟦street|Windmühlgasse 28⟧, ⟦postal_city|1060 Wien⟧ zu wenden, falls Sie mir nicht helfen können. Mein Sohn ⟦name|Tobias⟧ könnte mich dorthin begleiten, er arbeitet bei der ⟦org|Landesklinikum St. Pölten⟧. Das Formular Beih 1 habe ich bereits ausgedruckt, es fehlt aber noch die Unterschrift von Herrn ⟦name|Pachler⟧. Ich bitte um Geduld und bedanke mich im Voraus. Diese Hinweise dienen der Klarheit und ersetzen keine Rechtsberatung. Wir bitten um Verständnis, dass wir Auskünfte am Telefon nur nach Prüfung Ihrer Identität erteilen können. Bitte halten Sie dazu Ihre Aktenzahl bereit und rechnen Sie mit einer Wartezeit von einigen Minuten, besonders montags vormittags. Schriftliche Anfragen werden in der Reihenfolge ihres Eingangs bearbeitet, dringende Fälle bevorzugt. Ein persönliches Vorsprechen ist ohne Termin nur eingeschränkt möglich, weshalb wir die Terminvereinbarung empfehlen. Diese Hinweise dienen der Klarheit und ersetzen keine Rechtsberatung. Wir bitten um Verständnis, dass wir Auskünfte am Telefon nur nach Prüfung Ihrer Identität erteilen können. Bitte halten Sie dazu Ihre Aktenzahl bereit und rechnen Sie mit einer Wartezeit von einigen Minuten, besonders montags vormittags. Schriftliche Anfragen werden in der Reihenfolge ihres Eingangs bearbeitet, dringende Fälle bevorzugt. Ein persönliches Vorsprechen ist ohne Termin nur eingeschränkt möglich, weshalb wir die Terminvereinbarung empfehlen.
+
+### beh_24_ladung_zeuge_polizei
+⟦org|Polizeipräsidium Köln⟧
+Kriminalkommissariat 22
+⟦street|Walter-Pauli-Ring 2⟧
+⟦postal_city|51103 Köln⟧
+
+Ladung als Zeugin
+
+Frau ⟦name|Shirin Rahimi⟧
+⟦street|Berliner Straße 119⟧
+⟦postal_city|51063 Köln⟧
+
+Sehr geehrte Frau ⟦name|Rahimi⟧,
+
+in einem Ermittlungsverfahren gegen ⟦name|Oliver Hartmann⟧ bitten wir Sie, am ⟦date|19.11.2026⟧ um 14:00 Uhr als Zeugin zu erscheinen. Die Vernehmung führt Kriminalhauptkommissar ⟦name|Martin Voss⟧. Sie können sich telefonisch unter ⟦phone|0221 229 0⟧ abmelden.
+
+Mit freundlichen Grüßen
+⟦name|Voss⟧
+
+### beh_25_kfz_zulassung_mail
+Von: ⟦email|zulassung@example.org⟧
+An: ⟦email|t.bergmann@example.com⟧
+Betreff: Ihr Termin
+
+Guten Tag Herr ⟦name|Bergmann⟧,
+
+wir bestätigen Ihren Termin zur Zulassung am ⟦date|24.11.2026⟧ in der ⟦org|Zulassungsstelle Landkreis Harz⟧, ⟦street|Friedrich-Ebert-Straße 42⟧, ⟦postal_city|38855 Wernigerode⟧. Bringen Sie die eVB-Nummer Ihrer ⟦org|Lindenhof Versicherung AG⟧ mit. Der Schalter ist Zimmer 3.
+
+Freundliche Grüße
+⟦name|Sandra Bock⟧
+
+### beh_26_ams_sanktion_wien
+⟦org|AMS Wien⟧ Regionale Geschäftsstelle Hietzing
+⟦street|Hietzinger Kai 139⟧
+⟦postal_city|1130 Wien⟧
+
+Bescheid über den Verlust des Anspruchs
+
+Herrn
+⟦name|Emre Yıldız⟧
+⟦street|Fasangasse 3/Stiege 1/Top 4⟧
+⟦postal_city|1030 Wien⟧
+
+Sehr geehrter Herr ⟦name|Yıldız⟧,
+
+da Sie den Kurs bei der ⟦org|bfi Wien⟧ ohne triftigen Grund abgebrochen haben, verlieren Sie für sechs Wochen ab dem ⟦date|5.10.2026⟧ den Anspruch auf Arbeitslosengeld. Ihr Betreuer ⟦name|Thomas Gruber⟧ hat Sie am ⟦date|29.09.2026⟧ belehrt.
+
+Wenn Sie anderer Meinung sind, schreiben Sie an ⟦email|ams.hietzing@example.org⟧.
+
+Für den Bescheid:
+Mag. ⟦name|Andrea Fuchs⟧
+
+### beh_27_chat_buergerservice
+Chat Bürgerservice Linz
+
+kunde: hallo, ich bin ⟦name|julia berger⟧ und brauche einen termin für den reisepass
+service: Guten Tag Frau ⟦name|Berger⟧, hier ist ⟦name|Markus⟧ vom ⟦org|Magistrat Linz⟧. Kommen Sie bitte ins Bürgerservice in der ⟦street|Hauptstraße 1-5⟧.
+kunde: geht das auch fuer meine tochter ⟦name|lea⟧?
+service: Ja, sie braucht aber ein neues Foto. Parkplatz 7 ist reserviert.
+kunde: danke, bis dann
+service: Gerne. Wir melden uns bei Bedarf unter ⟦email|j.berger@example.com⟧.
+
+### beh_28_gemeinde_einladung_buergerversammlung
+⟦org|Gemeinde Seefeld in Tirol⟧
+⟦street|Klosterstraße 31⟧
+⟦postal_city|6100 Seefeld in Tirol⟧
+
+Einladung zur Bürgerversammlung
+
+Liebe Gemeindebürgerinnen und Gemeindebürger,
+
+am ⟦date|3. Dezember 2026⟧ um 19:00 Uhr findet im Olympia-Saal die Bürgerversammlung statt. Bürgermeisterin ⟦name|Christine Haselwanter⟧ und Vizebürgermeister ⟦name|Andreas Neuner⟧ berichten über das Budget. Gast ist Dr. ⟦name|Lukas Tschiderer⟧ vom ⟦org|Tourismusverband Olympiaregion Seefeld⟧.
+
+Anmeldung unter ⟦phone|05212 2481⟧.
+
+Mit herzlichen Grüßen
+⟦name|Haselwanter⟧
+
+### beh_29_finanzamt_betriebspruefung
+⟦org|Finanzamt Frankfurt am Main II⟧
+⟦street|Gutleutstraße 118⟧
+⟦postal_city|60327 Frankfurt am Main⟧
+
+Prüfungsanordnung
+
+Firma ⟦org|Huber & Söhne GmbH⟧
+z. Hd. Herrn ⟦name|Matthias Huber⟧
+⟦street|Hanauer Landstraße 200⟧
+⟦postal_city|60314 Frankfurt am Main⟧
+
+Wir ordnen eine Außenprüfung der Jahre 2023 bis 2025 an. Beginn ist der ⟦date|7. Dezember 2026⟧ in den Geschäftsräumen. Der Prüfer ist Herr ⟦name|Bernd Kaiser⟧. Ihr Berater ⟦org|Beratungsstelle Dornfeld & Partner⟧ wird in Kenntnis gesetzt.
+
+Bitte halten Sie die Buchhaltung bereit, die Frau ⟦name|Huber⟧ führt.
+
+Mit freundlichen Grüßen
+⟦name|Kaiser⟧
+
+Mitwirkungspflichten: Bitte stellen Sie einen Arbeitsplatz im Besprechungsraum zur Verfügung. Der Zugang zum Buchhaltungssystem ist für den Prüfer, Herrn ⟦name|Kaiser⟧, einzurichten. Wir benötigen Einsicht in Kassenbücher, Reisekostenabrechnungen und Verträge, insbesondere den Vertrag mit der ⟦org|Mainfracht Spedition GmbH⟧ und dem Subunternehmer ⟦name|Ibrahim Çelik⟧.
+
+Falls Ihr Geschäftsführer, Herr ⟦name|Thomas Huber⟧, verhindert ist, benennen Sie bitte eine Vertretung. Der Prüfungsleiter, Herr ⟦name|Dieter Jäger⟧, ist unter ⟦phone|069 2545 1234⟧ oder ⟦email|bp.frankfurt@example.org⟧ erreichbar. Nach Abschluss erhalten Sie den Prüfungsbericht an ⟦street|Hanauer Landstraße 200⟧ und eine Kopie geht an Ihre Beraterin Frau ⟦name|Nadine Dornfeld⟧.
+
+Rechtsbehelfsbelehrung: Gegen diese Anordnung können Sie innerhalb eines Monats Einspruch einlegen. Ein Einspruch hemmt die Prüfung nicht. Zahlungen im Zusammenhang mit dem Verfahren gehen an ⟦iban|DE89370400440532013000⟧.
+
+Diese Hinweise dienen der Klarheit und ersetzen keine Rechtsberatung. Wir bitten um Verständnis, dass wir Auskünfte am Telefon nur nach Prüfung Ihrer Identität erteilen können. Bitte halten Sie dazu Ihre Aktenzahl bereit und rechnen Sie mit einer Wartezeit von einigen Minuten, besonders montags vormittags. Schriftliche Anfragen werden in der Reihenfolge ihres Eingangs bearbeitet, dringende Fälle bevorzugt. Ein persönliches Vorsprechen ist ohne Termin nur eingeschränkt möglich, weshalb wir die Terminvereinbarung empfehlen. Diese Hinweise dienen der Klarheit und ersetzen keine Rechtsberatung. Wir bitten um Verständnis, dass wir Auskünfte am Telefon nur nach Prüfung Ihrer Identität erteilen können. Bitte halten Sie dazu Ihre Aktenzahl bereit und rechnen Sie mit einer Wartezeit von einigen Minuten, besonders montags vormittags. Schriftliche Anfragen werden in der Reihenfolge ihres Eingangs bearbeitet, dringende Fälle bevorzugt. Ein persönliches Vorsprechen ist ohne Termin nur eingeschränkt möglich, weshalb wir die Terminvereinbarung empfehlen.
+
+### beh_30_antwort_buerger_aufenthaltstitel
+Sehr geehrter Herr ⟦name|Kovalenko⟧,
+
+wir haben Ihren Antrag auf Verlängerung der Rot-Weiß-Rot-Karte erhalten. Er wird vom ⟦org|Amt der Wiener Landesregierung⟧, MA 35, bearbeitet. Es fehlt noch die Gehaltsbestätigung der ⟦org|Tech Solutions Austria GmbH⟧. Ihre Frau ⟦name|Oksana Kovalenko⟧ muss auch einen Antrag stellen.
+
+Bringen Sie die Unterlagen bis zum ⟦date|15.12.2026⟧ in die ⟦street|Dresdner Straße 81-85⟧, ⟦postal_city|1200 Wien⟧. Fragen an Frau Mag. ⟦name|Lang⟧ unter ⟦phone|+43 1 5550 4135⟧.
+
+Mit freundlichen Grüßen
+⟦name|Eva Lang⟧
+
+### beh_31_amtsgericht_betreuung
+⟦org|Amtsgericht Freiburg⟧
+Betreuungsgericht
+⟦street|Holzmarkt 2⟧
+⟦postal_city|79098 Freiburg⟧
+
+Beschluss
+
+In der Betreuungssache der Frau ⟦name|Gertrud Schneider⟧, geboren am ⟦date|09.06.1938⟧, wird Herr ⟦name|Hannes Schneider⟧, ihr Enkel, zum Betreuer bestellt. Der Aufgabenkreis umfasst die Vermögenssorge, besonders das Konto bei der ⟦org|Sparkasse Freiburg-Nördlicher Breisgau⟧.
+
+Die Anhörung fand im ⟦org|Marienheim Freiburg⟧ statt. Die Verfahrenspflegerin Beraterin ⟦name|Mirjam Stoll⟧ hat zugestimmt.
+
+Richter Dr. ⟦name|Klaus Brenner⟧
+
+### beh_32_buerger_widerspruch_bescheid
+Absender:
+⟦name|Fatma Özdemir⟧, ⟦street|Mozartstraße 5⟧, ⟦postal_city|90478 Nürnberg⟧
+
+An das ⟦org|Jugendamt Nürnberg⟧
+⟦street|Dietzstraße 4⟧
+⟦postal_city|90443 Nürnberg⟧
+
+Widerspruch gegen Ihren Bescheid vom ⟦date|21.10.2026⟧
+
+Sehr geehrte Frau ⟦name|Kramer⟧,
+
+ich widerspreche der Ablehnung des Kita-Zuschusses für meinen Sohn ⟦name|Emir⟧. Mein Einkommen hat sich geändert, seit mein Mann ⟦name|Cem Özdemir⟧ eine neue Stelle bei der ⟦org|Nordtec Mobility GmbH⟧ hat. Das Gehalt wurde bei Ihnen offenbar noch falsch erfasst.
+
+Die Kita ⟦org|Kita Sonnenschein e. V.⟧ bestätigt die Betreuung. Ich bitte um Rückruf unter ⟦phone|0911 876 5432⟧.
+
+Mit freundlichen Grüßen
+⟦name|F. Özdemir⟧
+
+### beh_33_bh_gewerbe
+⟦org|Bezirkshauptmannschaft Bregenz⟧
+Gewerbereferat
+⟦street|Schlossbergstraße 1⟧
+⟦postal_city|6900 Bregenz⟧
+
+Gewerbeanmeldung
+
+Herr ⟦name|Dominik Fetz⟧, ⟦street|Kirchgasse 12⟧, ⟦postal_city|6850 Dornbirn⟧, hat das Gewerbe „Fahrradwerkstatt“ am ⟦date|2. November 2026⟧ angemeldet. Der Standort ist ⟦street|Marktstraße 44⟧. Die ⟦org|Wirtschaftskammer Vorarlberg⟧ wurde verständigt.
+
+Seine Geschäftspartnerin ⟦name|Lisa Fetz-Moosbrugger⟧ ist nicht gewerberechtlich bestellt. Für Rückfragen: Mag. ⟦name|Gerold Bischof⟧, ⟦email|gewerbe@example.org⟧.
+
+### beh_34_gemeinde_mahnung_muellgebuehr
+⟦org|Stadtgemeinde Villach⟧
+Abgabenabteilung
+⟦street|Rathausplatz 1⟧
+⟦postal_city|9500 Villach⟧
+
+Mahnung
+
+Frau ⟦name|Silvia Pirker⟧
+⟦street|Italiener Straße 66⟧
+⟦postal_city|9500 Villach⟧
+
+Sehr geehrte Frau ⟦name|Pirker⟧,
+
+die Müllgebühr für das dritte Quartal in Höhe von 63,40 Euro ist noch offen. Bitte überweisen Sie bis ⟦date|20.11.2026⟧ auf ⟦iban|AT611904300234573201⟧. Die Entsorgung übernimmt die ⟦org|Kärntner Abfallwirtschaft GmbH⟧.
+
+Kundennummer: 90-33417. Seite 12 der Gebührenordnung erklärt die Staffelung.
+
+Mit freundlichen Grüßen
+⟦name|Peter Ortner⟧
+
+### beh_35_buerger_antrag_wohngeld
+Betreff: Antrag auf Wohngeld
+
+Guten Tag,
+
+ich bin Student an der ⟦org|Universität Rostock⟧ und möchte Wohngeld beantragen. Ich wohne in einer WG, ⟦street|Augustenstraße 20⟧, ⟦postal_city|18055 Rostock⟧, mit ⟦name|Leon Wagner⟧ und ⟦name|Hanna Wagner⟧ (Geschwister). Der Vermieter ist Herr ⟦name|Brandt⟧, die Miete geht an die ⟦org|Brandt Gemeindeverwaltung⟧.
+
+Mein Einkommen besteht aus Bafög und einem Nebenjob bei der ⟦org|Hanse Café GmbH⟧. Bitte schicken Sie mir die Formulare an ⟦email|arne.lindqvist@example.org⟧.
+
+Viele Grüße
+⟦name|Arne Lindqvist⟧
+⟦phone|0381 4567 8901⟧
+
+### beh_36_oegk_chat_rueckruf
+Nachricht über das Kontaktformular der ⟦org|ÖGK⟧
+
+mara_k: hallo, ich bin ⟦name|Mara Kowalczyk⟧ und mein sohn hat seit montag fieber. brauche ich eine krankenstandsbestätigung vom arzt?
+mitarbeiter: Grüß Gott Frau ⟦name|Kowalczyk⟧, für die Pflegefreistellung bei Ihrem Arbeitgeber genügt meist eine Bestätigung der Kinderarztpraxis ⟦org|Kinderarztpraxis Dr. Reiter⟧. Die ⟦org|ÖGK⟧ braucht dazu nichts.
+mara_k: super, danke ⟦name|Johann⟧!
+mitarbeiter: Gerne, ⟦name|Johann Steiner⟧, ⟦org|ÖGK⟧ Servicecenter ⟦street|Wienerbergstraße 15-19⟧, ⟦postal_city|1100 Wien⟧.
+
+### beh_37_stadt_erlaubnis_veranstaltung
+⟦org|Stadt Regensburg⟧
+Amt für öffentliche Ordnung
+⟦street|D.-Martin-Luther-Straße 3⟧
+⟦postal_city|93047 Regensburg⟧
+
+Erlaubnis für ein Straßenfest
+
+Sehr geehrter Herr ⟦name|Florian Hirsch⟧,
+
+für das Straßenfest des Vereins ⟦org|Nachbarschaft Stadtamhof e. V.⟧ am ⟦date|13.06.2027⟧ erteilen wir die Sondernutzungserlaubnis für die ⟦street|Wahlenstraße⟧ zwischen Haus 4 und Haus 18. Die Feuerwehr, die ⟦org|Freiwillige Feuerwehr Stadtamhof⟧, und das ⟦org|Bayerisches Rotes Kreuz⟧ stellen Sicherheitsdienst. Herr ⟦name|Hirsch⟧ haftet persönlich.
+
+Ansprechpartnerin: ⟦name|Teresa Lindner⟧, Telefon ⟦phone|0941 507 1234⟧.
+
+Mit freundlichen Grüßen
+⟦name|Teresa Lindner⟧
+
+### beh_38_oesterreich_finanzamt_antwort_kurz
+Betreff: Re: Ihre Anfrage zur Pendlerpauschale
+
+Sehr geehrte Frau ⟦name|Kirchmair⟧,
+
+vielen Dank für Ihre Nachricht. Für Ihren Weg von ⟦postal_city|4910 Ried im Innkreis⟧ zur Arbeit bei der ⟦org|Maschinenbau Innviertel GmbH⟧ steht Ihnen das große Pendlerpauschale zu. Den Pendlerrechner finden Sie auf der Seite des ⟦org|Bundesministerium für Finanzen⟧.
+
+Bitte senden Sie uns das Formular L34 an ⟦email|pendler@example.org⟧. Ihr Mann ⟦name|Josef Kirchmair⟧ kann es mit seinem Formular verbinden.
+
+Freundliche Grüße
+⟦name|Anna Wallner⟧
+⟦org|Finanzamt Österreich⟧

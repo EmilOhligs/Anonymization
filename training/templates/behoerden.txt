@@ -1,0 +1,552 @@
+### tb_01
+⟦org#1⟧
+Abteilung Einkommensteuer
+
+Bescheid über die Einkommensteuer 2024
+Steuernummer 12 345/6789
+
+⟦name#1⟧
+⟦street#1⟧
+⟦postal_city#1⟧
+
+Sehr geehrter Herr ⟦name#1.last⟧,
+
+die Einkommensteuer für 2024 wird festgesetzt. Die Nachforderung beträgt 842,10 Euro und ist bis zum 15. Dezember 2026 zu überweisen. Gegen diesen Bescheid können Sie innerhalb eines Monats Einspruch einlegen.
+
+Mit freundlichen Grüßen
+i. A. ⟦name#2.initial⟧
+
+### tb_02
+Aufforderung zur Vorlage von Unterlagen
+
+Sehr geehrte Frau ⟦name#1.last⟧,
+
+zur Prüfung Ihrer Erklärung bitten wir Sie, bis zum 30. November 2026 folgende Belege einzureichen: die Rechnungen der Firma ⟦org#2⟧ sowie den Mietvertrag für die Wohnung in ⟦street#1⟧, ⟦postal_city#1⟧. Ohne diese Unterlagen kann ⟦org#1⟧ die Werbungskosten nicht anerkennen.
+
+Ihre Ansprechperson ist Sachbearbeiter ⟦name#2⟧.
+
+Hochachtungsvoll
+⟦org#1⟧
+
+### tb_03
+Betreff: Antrag auf Fristverlängerung
+
+Sehr geehrte Damen und Herren,
+
+hiermit beantrage ich, ⟦name#1⟧, wohnhaft ⟦street#1⟧, ⟦postal_city#1⟧, die Verlängerung der Abgabefrist für meine Steuererklärung um sechs Wochen. Mein Berater, Herr Mag. ⟦name#2.last⟧, benötigt noch die Unterlagen der Bank.
+
+Vielen Dank für Ihre Bemühungen.
+
+Freundliche Grüße
+⟦name#1⟧
+
+### tb_04
+⟦org#1⟧
+Der Bürgermeister
+
+Einladung zur Verhandlung
+
+Frau ⟦name#1⟧
+⟦street#1⟧
+⟦postal_city#1⟧
+
+Sehr geehrte Frau ⟦name#1.last⟧,
+
+Sie werden ersucht, am Dienstag, den 24. November 2026, um 9.30 Uhr im Sitzungssaal, Zimmer 3, zu erscheinen. Bitte bringen Sie einen Lichtbildausweis mit. Bei Verhinderung verständigen Sie bitte Amtsrat ⟦name#2.last⟧ unter 01 5550 1234.
+
+### tb_05
+Aktenvermerk
+
+Betrifft: Bauansuchen ⟦name#1⟧, ⟦street#1⟧
+
+Am 3. November 2026 sprach Herr ⟦name#1.last⟧ persönlich vor. Er legte die ergänzten Pläne vor. Die Stellungnahme der Nachbarin Frau ⟦name#2⟧ liegt bei. Sachbearbeiterin Mag. ⟦name#3.last⟧ prüft die Abstandsflächen und meldet sich bis Freitag.
+
+⟦name#3.initial⟧
+⟦org#1⟧, Baubehörde
+
+### tb_06
+⟦org#1⟧
+Bezirkshauptmannschaft
+Referat Verkehrsrecht
+
+Zl. BH-V-2026/4711
+
+Strafverfügung
+
+⟦name#1⟧
+⟦street#1⟧
+⟦postal_city#1⟧
+
+Sie haben am 2. Oktober 2026 die zulässige Höchstgeschwindigkeit überschritten. Es wird eine Geldstrafe von 90 Euro verhängt. Die Strafverfügung wurde von Oberkommissär ⟦name#2.last⟧ ausgestellt. Gegen sie kann Einspruch erhoben werden.
+
+### tb_07
+Sehr geehrter Herr ⟦name#1.last⟧,
+
+Ihr Antrag auf Arbeitslosengeld ist bei uns eingegangen. Bitte vereinbaren Sie mit Ihrer Betreuerin Frau ⟦name#2⟧ einen Termin in der Geschäftsstelle ⟦postal_city#1⟧, ⟦street#1⟧. Zum Termin bringen Sie bitte die Kündigung der Firma ⟦org#2⟧ und Ihre Bankverbindung mit.
+
+Mit freundlichen Grüßen
+⟦org#1⟧
+Service für Arbeitsuchende
+
+### tb_08
+Einladung zum Beratungsgespräch
+
+⟦name#1⟧
+⟦street#1⟧
+⟦postal_city#1⟧
+
+Liebe Frau ⟦name#1.last⟧,
+
+wir laden Sie zu einem persönlichen Gespräch am 18. November 2026 um 10 Uhr ein. Ihr Berater ⟦name#2⟧ bespricht mit Ihnen die nächsten Schritte der Vermittlung. Sollten Sie krank sein, melden Sie sich bitte vorher bei ⟦org#1⟧.
+
+Mit freundlichen Grüßen
+Ihr Team vom ⟦org#1⟧
+
+### tb_09
+Von: ⟦name#1⟧
+An: ⟦org#1⟧
+Betreff: Mein Antrag vom September
+
+Guten Tag,
+
+ich habe im September einen Antrag auf Wohnbeihilfe gestellt und bis heute keine Antwort erhalten. Meine Akte betreut offenbar Frau ⟦name#2.last⟧. Können Sie mir bitte mitteilen, wie weit die Bearbeitung ist? Meine Adresse lautet ⟦street#1⟧, ⟦postal_city#1⟧.
+
+Danke und beste Grüße
+⟦name#1⟧
+
+### tb_10
+⟦org#1⟧
+Amtsgericht
+Abteilung für Zivilsachen
+
+Ladung
+
+In dem Rechtsstreit
+⟦name#1⟧ ./. ⟦name#2⟧
+
+wird Termin zur mündlichen Verhandlung bestimmt auf den 8. Dezember 2026, 11 Uhr, Sitzungssaal 5. Der Kläger ⟦name#1.last⟧ und der Beklagte ⟦name#2.last⟧ werden zum Termin geladen. Das persönliche Erscheinen wird angeordnet.
+
+Richterin ⟦name#3.last⟧
+
+### tb_11
+Beschluss
+
+In der Familiensache der Antragstellerin ⟦name#1⟧, ⟦street#1⟧, ⟦postal_city#1⟧, gegen den Antragsgegner ⟦name#2⟧ wird der Antrag auf Unterhalt für das gemeinsame Kind zugelassen. Die Verhandlung führt Rat ⟦name#3.last⟧. Frau ⟦name#1.last⟧ wird vertreten durch die ⟦org#1⟧.
+
+Gez. ⟦name#3.initial⟧
+Richter am ⟦org#2⟧
+
+### tb_12
+⟦org#1⟧
+
+Mitteilung über die Leistung
+
+Versicherte: ⟦name#1⟧
+Versichertennummer 1234 010180
+
+Sehr geehrte Frau ⟦name#1.last⟧,
+
+die Kosten für Ihre Heilbehandlung bei Dr. ⟦name#2⟧ werden zu 80 Prozent übernommen. Den Restbetrag trägt Ihre Zusatzversicherung. Bei Fragen wenden Sie sich an Frau ⟦name#3.last⟧ in Ihrer Servicestelle ⟦postal_city#1⟧.
+
+Ihre ⟦org#1⟧
+
+### tb_13
+Betreff: Krankengeld
+
+Guten Tag Herr ⟦name#1.last⟧,
+
+wir haben Ihre Krankmeldung erhalten, ausgestellt von Dr. ⟦name#2.last⟧. Das Krankengeld wird ab dem 43. Tag der Arbeitsunfähigkeit gezahlt. Bitte teilen Sie uns Ihre aktuelle Anschrift mit, derzeit führen wir ⟦street#1⟧, ⟦postal_city#1⟧.
+
+Freundliche Grüße
+⟦name#3⟧
+⟦org#1⟧
+
+### tb_14
+Antrag auf Kostenübernahme
+
+Antragsteller: ⟦name#1⟧
+Anschrift: ⟦street#1⟧, ⟦postal_city#1⟧
+
+Sehr geehrte Damen und Herren von der ⟦org#1⟧,
+
+hiermit beantrage ich die Übernahme der Kosten für eine Kur. Meine Hausärztin Dr. ⟦name#2.last⟧ befürwortet die Maßnahme. Das Gutachten liegt bei. Für Rückfragen erreichen Sie mich unter ⟦name#1.first⟧.mustermann@example.com.
+
+Mit freundlichen Grüßen
+⟦name#1.last⟧
+
+### tb_15
+⟦org#1⟧
+Standesamt
+
+Sehr geehrte Frau ⟦name#1.last⟧,
+sehr geehrter Herr ⟦name#2.last⟧,
+
+Ihre Eheschließung ist für den 12. Dezember 2026 um 14 Uhr vorgesehen. Trauzeugen sind Herr ⟦name#3⟧ und Frau ⟦name#4⟧. Bitte bringen Sie alle Urkunden mit. Standesbeamtin ⟦name#5.last⟧ erwartet Sie im Trauzimmer.
+
+Mit freundlichen Grüßen
+⟦name#5.initial⟧
+
+### tb_16
+Meldebestätigung
+
+Hiermit wird bestätigt, dass ⟦name#1⟧ seit dem 1. März 2025 mit Hauptwohnsitz in ⟦street#1⟧, ⟦postal_city#1⟧ gemeldet ist. Mitgemeldet sind ⟦name#2⟧ und das Kind ⟦name#3.first⟧. Ausgestellt vom Bürgerservice der ⟦org#1⟧.
+
+Sachbearbeiter: ⟦name#4⟧
+
+Diese Bestätigung dient nur zur Vorlage bei Behörden und ist drei Monate gültig. Sie wurde maschinell erstellt und ist ohne Unterschrift gültig.
+### tb_17
+Aktenvermerk zum Telefonat
+
+Datum: 4. November 2026
+
+Anruf von Frau ⟦name#1⟧ wegen der Wohnbeihilfe. Sie lebt in ⟦street#1⟧, ⟦postal_city#1⟧ und teilte mit, dass ihr Lebensgefährte ⟦name#2.first⟧ ausgezogen ist. Wir haben vereinbart, dass sie den neuen Mietvertrag nachreicht. Kollege ⟦name#3.last⟧ von der Abteilung Sozialhilfe wurde informiert.
+
+gez. ⟦name#4.initial⟧
+⟦org#1⟧
+
+### tb_18
+Liebe Frau ⟦name#1.last⟧,
+
+danke für Ihren Anruf. Wie besprochen schicke ich Ihnen den Antrag auf Pflegegeld zu. Bitte lassen Sie das Formular von Ihrem Hausarzt Dr. ⟦name#2.last⟧ ausfüllen und senden Sie es an ⟦org#1⟧, ⟦street#1⟧, ⟦postal_city#1⟧.
+
+Alles Gute
+⟦name#3⟧
+Pflegeberatung
+
+### tb_19
+⟦org#1⟧
+Abteilung Gewerbe
+
+Sehr geehrter Herr ⟦name#1.last⟧,
+
+Ihre Anzeige zur Ausübung eines Gewerbes am Standort ⟦street#1⟧, ⟦postal_city#1⟧ wurde zur Kenntnis genommen. Die Firma ⟦org#2⟧ wird als Betriebsbezeichnung eingetragen. Der Gewerbeschein wird Ihnen von Frau ⟦name#2.last⟧ ausgehändigt.
+
+Mit freundlichen Grüßen
+Amtsleiter ⟦name#3.last⟧
+
+### tb_20
+An das Jobcenter ⟦postal_city#1⟧
+
+Widerspruch
+
+Sehr geehrte Damen und Herren,
+
+gegen den Bescheid vom 20. Oktober 2026 lege ich Widerspruch ein. Mein Name ist ⟦name#1⟧, die Bedarfsgemeinschaft besteht aus mir und meiner Tochter ⟦name#2.first⟧. Der Bescheid wurde von Herrn ⟦name#3.last⟧ unterschrieben. Unsere Wohnung in ⟦street#1⟧ wurde zu niedrig bewertet.
+
+Mit freundlichen Grüßen
+⟦name#1.last⟧
+
+### tb_21
+⟦org#1⟧
+Eingliederungsvereinbarung
+
+zwischen ⟦name#1⟧, ⟦street#1⟧, ⟦postal_city#1⟧, und dem Jobcenter, vertreten durch Fallmanagerin ⟦name#2⟧.
+
+Herr ⟦name#1.last⟧ verpflichtet sich, monatlich vier Bewerbungen nachzuweisen. Das Jobcenter übernimmt die Fahrtkosten zu Vorstellungsgesprächen. Gültig bis 31. Mai 2027.
+
+Datum, Unterschrift ⟦name#1.initial⟧
+Unterschrift ⟦name#2.initial⟧
+
+Die Vereinbarung wird nach drei Monaten gemeinsam überprüft. Änderungen bedürfen der Schriftform.
+### tb_22
+Einladung zur Anhörung
+
+Sehr geehrte Frau ⟦name#1.last⟧,
+
+gegen Sie läuft ein Verfahren wegen Überzahlung von Leistungen in Höhe von 1.240 Euro. Vor einer Entscheidung geben wir Ihnen Gelegenheit zur Stellungnahme bis zum 27. November 2026. Schreiben Sie an ⟦org#1⟧, Frau ⟦name#2.last⟧, ⟦street#1⟧, ⟦postal_city#1⟧.
+
+Freundliche Grüße
+im Auftrag ⟦name#3.initial⟧
+
+### tb_23
+⟦org#1⟧
+
+Bescheid über die Grundsteuer
+
+Eigentümer: ⟦name#1⟧ und ⟦name#2⟧
+Grundstück: ⟦street#1⟧, ⟦postal_city#1⟧
+
+Die Grundsteuer für das Jahr 2027 beträgt 318,40 Euro. Der Betrag wird zum 15. Februar fällig. Sachbearbeiterin Frau ⟦name#3.last⟧ erteilt Auskunft. Herr ⟦name#1.last⟧ und Frau ⟦name#2.last⟧ erhalten den Bescheid gemeinsam.
+
+### tb_24
+Aktenvermerk
+
+Betrifft: Beschwerde Nachbarschaftslärm
+
+Frau ⟦name#1⟧ aus ⟦street#1⟧ beschwert sich über Lärm aus der Nachbarwohnung von Herrn ⟦name#2⟧. Ich habe Kollegen ⟦name#3.last⟧ vom Ordnungsamt gebeten, einen Termin vor Ort zu machen. Die ⟦org#2⟧ wurde ebenfalls verständigt.
+
+Wien, 5. November 2026
+⟦name#4.initial⟧
+⟦org#1⟧
+
+### tb_25
+Sehr geehrter Herr ⟦name#1.last⟧,
+
+Ihre Parkkarte läuft am 31. Dezember 2026 ab. Für die Verlängerung füllen Sie bitte das Formular aus und senden es an das ⟦org#1⟧, ⟦street#1⟧, ⟦postal_city#1⟧. Wenn Sie umgezogen sind, geben Sie bitte die neue Adresse an. Fragen beantwortet Frau ⟦name#2.last⟧.
+
+Freundliche Grüße
+
+⟦name#2⟧
+
+### tb_26
+⟦org#1⟧
+Familienkasse
+
+Kindergeld für ⟦name#1.first⟧
+
+Sehr geehrter Herr ⟦name#2.last⟧,
+
+für Ihr Kind ⟦name#1⟧, geboren 2012, wird weiterhin Kindergeld gezahlt. Bitte reichen Sie den Schulnachweis der ⟦org#2⟧ bis Jahresende ein. Ihre Bearbeiterin ist Frau ⟦name#3.last⟧.
+
+Mit freundlichen Grüßen
+Ihre Familienkasse
+
+### tb_27
+Antrag auf Akteneinsicht
+
+An das ⟦org#1⟧
+
+Betreff: Verfahren gegen ⟦name#1⟧
+
+Sehr geehrte Damen und Herren,
+
+als Beraterin der Beschuldigten ⟦name#1.last⟧ beantrage ich Einsicht in die vollständige Akte. Meine Beratungsstelle finden Sie in ⟦street#1⟧, ⟦postal_city#1⟧. Die Vollmacht ist beigefügt.
+
+Hochachtungsvoll
+Mag. ⟦name#2⟧
+
+### tb_28
+Urteil im Namen der Republik
+
+In der Strafsache gegen ⟦name#1⟧, geboren 1988, wohnhaft ⟦street#1⟧, ⟦postal_city#1⟧, wegen Sachbeschädigung wird der Angeklagte ⟦name#1.last⟧ zu einer Geldstrafe verurteilt. Verteidiger war Dr. ⟦name#2.last⟧. Der Zeuge ⟦name#3⟧ sagte glaubhaft aus.
+
+Vorsitzender Richter ⟦name#4.last⟧
+⟦org#1⟧
+
+Die Kosten des Verfahrens trägt der Verurteilte. Das Urteil ist noch nicht rechtskräftig, die Berufungsfrist beträgt vier Wochen.
+### tb_29
+⟦org#1⟧
+Grundbuchsgericht
+
+Beschluss
+
+Im Grundbuch wird für die Liegenschaft ⟦street#1⟧, ⟦postal_city#1⟧ das Eigentumsrecht für ⟦name#1⟧ eingetragen. Die bisherige Eigentümerin ⟦name#2⟧ hat zugestimmt. Der Antrag wurde durch Standesbeamter Dr. ⟦name#3.last⟧ eingebracht.
+
+Rechtspflegerin ⟦name#4.initial⟧
+
+Die Eintragung wurde heute vorgenommen. Gebühren werden gesondert vorgeschrieben. Eine Ausfertigung dieses Beschlusses geht an alle Beteiligten.
+### tb_30
+Lieber Herr ⟦name#1.last⟧,
+
+wie telefonisch besprochen, bestätige ich den Termin zur Abholung Ihres neuen Reisepasses am Montag. Bitte kommen Sie zur ⟦org#1⟧, Schalter 4, und bringen Sie den Zahlschein mit. Die Gebühr beträgt 75,90 Euro.
+
+Viele Grüße
+⟦name#2⟧
+Passstelle
+
+### tb_31
+Betreff: Bescheid über Wohngeld
+
+Sehr geehrte Frau ⟦name#1.last⟧,
+
+Ihr Antrag auf Wohngeld wird bewilligt. Es werden monatlich 214 Euro an Ihr Konto AT61 1904 3002 3457 3201 überwiesen. Die Miete für ⟦street#1⟧, ⟦postal_city#1⟧ wurde mit Ihrem Vermieter ⟦name#2⟧ abgeglichen. Bearbeiter: Herr ⟦name#3.last⟧.
+
+⟦org#1⟧
+Wohngeldstelle
+
+### tb_32
+An die ⟦org#1⟧
+
+Sehr geehrte Damen und Herren,
+
+hiermit melde ich meinen Hund an. Halter ist ⟦name#1⟧, ⟦street#1⟧, ⟦postal_city#1⟧. Das Tier ist eine Hündin, vier Jahre alt, der Chip wurde von Tierärztin Dr. ⟦name#2.last⟧ gesetzt. Bitte senden Sie die Hundemarke an die genannte Adresse.
+
+Danke
+⟦name#1⟧
+
+### tb_33
+⟦org#1⟧
+Schulamt
+
+Sehr geehrte Eltern,
+
+Ihr Sohn ⟦name#1⟧ wurde der ⟦org#2⟧ zugewiesen. Die Einschreibung findet am 20. Jänner statt. Direktorin ⟦name#2.last⟧ lädt Sie zu einem Gespräch ein. Anschrift der Familie laut Meldung: ⟦street#1⟧, ⟦postal_city#1⟧.
+
+Mit freundlichen Grüßen
+⟦name#3.initial⟧
+
+Bitte bringen Sie zur Einschreibung die Geburtsurkunde und den Meldezettel Ihres Kindes mit. Bei Fragen rufen Sie uns gerne an.
+### tb_34
+Aktenvermerk Jugendamt
+
+Gespräch mit Familie ⟦name#1.last⟧ am 2. November 2026 in ⟦street#1⟧. Anwesend: Mutter ⟦name#1⟧, Vater ⟦name#2⟧ und die Tochter ⟦name#3.first⟧. Die Eltern sind kooperativ. Weitere Hilfe wird durch den Träger ⟦org#2⟧ angeboten. Nächster Hausbesuch in vier Wochen.
+
+Sozialarbeiterin ⟦name#4.last⟧
+⟦org#1⟧
+
+### tb_35
+Von: ⟦name#1⟧
+Betreff: Ummeldung
+
+Sehr geehrte Damen und Herren,
+
+ich bin zum 1. Dezember von ⟦postal_city#1⟧ nach ⟦postal_city#2⟧ gezogen und melde mich hiermit um. Neue Anschrift: ⟦street#2⟧, ⟦postal_city#2⟧. Bisher wohnte ich in ⟦street#1⟧. Bitte bestätigen Sie die Meldung an ⟦name#1.first⟧@example.com.
+
+Freundliche Grüße
+⟦name#1.last⟧
+
+### tb_36
+⟦org#1⟧
+Finanzamt, Team Arbeitnehmerveranlagung
+
+Ergänzungsersuchen
+
+Sehr geehrter Herr ⟦name#1.last⟧,
+
+in Ihrer Erklärung fehlen Angaben zum Pendlerpauschale. Bitte nennen Sie die Strecke zwischen ⟦street#1⟧ und der Arbeitsstätte bei ⟦org#2⟧. Ihre Ansprechpartnerin ist Frau Mag. ⟦name#2.last⟧.
+
+Bitte antworten Sie bis 20. November 2026.
+
+### tb_37
+Mahnung
+
+Frau ⟦name#1⟧
+⟦street#1⟧
+⟦postal_city#1⟧
+
+Sehr geehrte Frau ⟦name#1.last⟧,
+
+die Rundfunkgebühr für das letzte Quartal wurde nicht beglichen. Bitte überweisen Sie 56,70 Euro auf das Konto AT61 1904 3002 3457 3201 bei der ⟦org#1⟧. Andernfalls wird das Verfahren an Vollstrecker ⟦name#2.last⟧ abgegeben.
+
+### tb_38
+⟦org#1⟧
+
+Auskunft aus dem Melderegister
+
+Sehr geehrter Herr ⟦name#1.last⟧,
+
+auf Ihre Anfrage teilen wir mit, dass Frau ⟦name#2⟧ unter der Anschrift ⟦street#1⟧, ⟦postal_city#1⟧ gemeldet ist. Eine Auskunft über ⟦name#3⟧ erteilen wir nicht, da eine Auskunftssperre besteht.
+
+Mit freundlichen Grüßen
+im Auftrag ⟦name#4.initial⟧
+
+### tb_39
+Betreff: Bescheinigung für den Arbeitgeber
+
+Hallo Frau ⟦name#1.last⟧,
+
+anbei die Bescheinigung für Ihren Arbeitgeber ⟦org#2⟧. Darin steht, dass Sie am 9. November 2026 zur Verhandlung geladen waren. Falls etwas fehlt, rufen Sie mich einfach an.
+
+Beste Grüße
+Gerichtsvollzieher ⟦name#2.last⟧
+⟦org#1⟧, ⟦street#1⟧
+
+### tb_40
+⟦org#1⟧
+Sozialversicherung
+
+Beitragsvorschreibung
+
+Beitragsschuldner: ⟦name#1⟧
+Adresse: ⟦street#1⟧, ⟦postal_city#1⟧
+
+Der Beitrag für Oktober 2026 beträgt 612,30 Euro. Sollten Sie Fragen haben, wenden Sie sich an Herrn ⟦name#2.last⟧ oder an Frau ⟦name#3.last⟧. Herr ⟦name#1.last⟧, bitte überweisen Sie bis zum Monatsende.
+
+Bei verspäteter Zahlung fallen Verzugszinsen an. Ratenzahlung kann auf Antrag vereinbart werden.
+### tb_41
+Sehr geehrte Frau ⟦name#1.last⟧,
+
+wir bestätigen den Eingang Ihres Antrags auf Reha. Ihre Gutachterin Dr. ⟦name#2⟧ hat die Unterlagen eingereicht. Die Entscheidung erhalten Sie in etwa vier Wochen. Die ⟦org#2⟧ wurde bereits informiert.
+
+Mit freundlichen Grüßen
+⟦name#3⟧
+⟦org#1⟧, Rehabilitation
+
+### tb_42
+Aktenvermerk
+
+Betreff: Vorsprache Herr ⟦name#1⟧
+
+Herr ⟦name#1.last⟧ legte heute seine Kündigung vor. Frau ⟦name#2.last⟧ vom AMS wird einen Termin vereinbaren. Er wohnt ⟦street#1⟧, ⟦postal_city#1⟧. Sein früherer Arbeitgeber ist ⟦org#2⟧. Die Sperrfrist wird geprüft.
+
+⟦name#3.initial⟧
+⟦org#1⟧
+
+Herr ⟦name#1.last⟧ wurde über seine Meldepflichten belehrt und hat die Belehrung unterschrieben. Wiedervorlage in zwei Wochen.
+### tb_43
+⟦org#1⟧
+Amt für Wasserrecht
+
+Bescheid
+
+⟦name#1⟧ wird die Genehmigung zur Entnahme von Grundwasser auf dem Grundstück ⟦street#1⟧, ⟦postal_city#1⟧ erteilt. Der Nachbar Herr ⟦name#2.last⟧ hatte Einwände erhoben, diese wurden abgewiesen. Der Amtssachverständige Ing. ⟦name#3.last⟧ hat das Projekt begutachtet.
+
+Für die Behörde:
+⟦name#4.initial⟧
+
+### tb_44
+An das ⟦org#1⟧
+Sozialamt
+
+Antrag auf Hilfe zum Lebensunterhalt
+
+Ich, ⟦name#1⟧, wohne in ⟦street#1⟧, ⟦postal_city#1⟧ und lebe gemeinsam mit meinem Ehemann ⟦name#2⟧. Wir haben kein Einkommen mehr, seit die Firma ⟦org#2⟧ Insolvenz angemeldet hat. Bitte rufen Sie mich zurück, ich bin ab 14 Uhr erreichbar.
+
+Danke, ⟦name#1.first⟧
+
+### tb_45
+Hallo Herr ⟦name#1.last⟧,
+
+Ihre Bewerbung für die Stelle im Bauhof haben wir erhalten. Das Vorstellungsgespräch findet am Donnerstag statt. Bitte melden Sie sich im Rathaus, ⟦street#1⟧, ⟦postal_city#1⟧, beim Empfang und fragen Sie nach Personalleiterin ⟦name#2.last⟧.
+
+Liebe Grüße
+⟦name#3.first⟧
+Personalabteilung ⟦org#1⟧
+
+### tb_46
+Ladung als Zeuge
+
+Sehr geehrter Herr ⟦name#1⟧,
+
+Sie werden als Zeuge zur Hauptverhandlung gegen ⟦name#2⟧ geladen. Termin: 3. Dezember 2026, 9 Uhr, Saal 12 im ⟦org#1⟧. Vorsitzende ist Richterin ⟦name#3.last⟧. Bei unentschuldigtem Fernbleiben droht ein Ordnungsgeld. Ihre Fahrtkosten von ⟦postal_city#1⟧ werden erstattet.
+
+Der Geschäftsstellenbeamte
+⟦name#4.initial⟧
+
+### tb_47
+Mitteilung der Behörde
+
+⟦org#1⟧ teilt mit, dass die Baustelle in der ⟦street#1⟧ ab Montag gesperrt ist. Anrainer wie Familie ⟦name#1.last⟧ und Herr ⟦name#2⟧ erhalten Ausnahmegenehmigungen. Kontakt für Rückfragen: Bauleiter ⟦name#3⟧, ⟦org#2⟧.
+
+Mit freundlichen Grüßen
+Bürgermeisterin ⟦name#4.last⟧
+
+Die Umleitung ist ausgeschildert. Wir bitten um Verständnis für die Unannehmlichkeiten und danken für Ihre Geduld während der Bauarbeiten.
+### tb_48
+Sehr geehrte Damen und Herren,
+
+ich bitte um Ausstellung einer Geburtsurkunde für mein Kind ⟦name#1⟧. Eltern sind ⟦name#2⟧ und ich, ⟦name#3⟧. Geburtsort war ⟦postal_city#1⟧. Die Urkunde senden Sie bitte an ⟦street#2⟧, ⟦postal_city#2⟧.
+
+Hochachtungsvoll
+⟦name#3.initial⟧
+
+Für Rückfragen bin ich telefonisch ab 17 Uhr erreichbar. Die Gebühr überweise ich nach Erhalt des Zahlscheins umgehend. Eine Kopie meines Ausweises liegt bei.
+### tb_49
+⟦org#1⟧
+Servicestelle
+
+Bescheid über die Befreiung von der Rezeptgebühr
+
+Sehr geehrter Herr ⟦name#1.last⟧,
+
+Sie sind ab sofort von der Rezeptgebühr befreit. Die Befreiung gilt bis 31. Dezember 2027. Bei der Prüfung wirkte Frau ⟦name#2⟧ mit. Ihr Meldeadresse bleibt ⟦street#1⟧, ⟦postal_city#1⟧.
+
+Mit freundlichen Grüßen
+⟦name#2.initial⟧
+
+### tb_50
+Aktenvermerk
+
+Besprechung am 5. November 2026 mit Kollegin Dr. ⟦name#1.last⟧, Herrn ⟦name#2⟧ und Frau ⟦name#3⟧ zum Fall der Familie ⟦name#4.last⟧. Die Beschwerde der Firma ⟦org#2⟧ wird vom Leiter Herrn ⟦name#5.last⟧ geprüft. Treffpunkt war ⟦org#1⟧, ⟦street#1⟧, ⟦postal_city#1⟧. Nächste Schritte bis Freitag.
+
+Protokoll: ⟦name#1.initial⟧

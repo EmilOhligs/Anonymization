@@ -1,0 +1,4493 @@
+{
+  "description": "Held-out test set: invented documents written independently of the marking rules, for comparing models and rules. Do not use it to develop or tune rules or to train models; add new cases to pii_testset.json instead. Conventions as in pii_testset.json; additionally \"org\" marks named companies, associations, practices, schools, hospitals and authorities with a proper name or place, as written including the legal form; generic words (\"die Versicherung\") are not marked. A company name containing a person's name is one org, not a name. IBANs are the standard documentation examples; no social security numbers.",
+  "cases": [
+    {
+      "id": "a_vers_kfz_01",
+      "text": "Ingrid Haberl\nLerchenfelder Gürtel 12/3/7\n1070 Wien\n\nAn die\nAlpenland Versicherung AG\nPostfach 112\nA-4020 Linz\n\nWien, 12.03.2026\n\nBetreff: Kfz-Schaden, Polizzennummer 4471-882-90\n\nSehr geehrte Damen und Herren,\n\nam 3. März 2026 wurde mein Fahrzeug in der Kirchengasse 3 von einem anderen Wagen touchiert. Den Unfallbericht finden Sie auf Seite 3 der Beilage. Der Gegner, Herr Murat Yilmaz, hat seine Schuld anerkannt.\nBitte überweisen Sie den Betrag von 1.840,00 Euro auf AT61 1904 3002 3457 3201.\nRückfragen unter 0664 218 77 03 oder ingrid.haberl@example.at.\n\nMit freundlichen Grüßen\nI. Haberl\nKopie an Kfz-Technik Zeman GmbH, Industriezeile 41, 4020 Linz",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 0,
+          "end": 13,
+          "value": "Ingrid Haberl"
+        },
+        {
+          "kind": "street",
+          "start": 14,
+          "end": 41,
+          "value": "Lerchenfelder Gürtel 12/3/7"
+        },
+        {
+          "kind": "postal_city",
+          "start": 42,
+          "end": 51,
+          "value": "1070 Wien"
+        },
+        {
+          "kind": "org",
+          "start": 60,
+          "end": 85,
+          "value": "Alpenland Versicherung AG"
+        },
+        {
+          "kind": "street",
+          "start": 86,
+          "end": 98,
+          "value": "Postfach 112"
+        },
+        {
+          "kind": "postal_city",
+          "start": 99,
+          "end": 110,
+          "value": "A-4020 Linz"
+        },
+        {
+          "kind": "date",
+          "start": 118,
+          "end": 128,
+          "value": "12.03.2026"
+        },
+        {
+          "kind": "date",
+          "start": 215,
+          "end": 227,
+          "value": "3. März 2026"
+        },
+        {
+          "kind": "street",
+          "start": 255,
+          "end": 269,
+          "value": "Kirchengasse 3"
+        },
+        {
+          "kind": "name",
+          "start": 376,
+          "end": 388,
+          "value": "Murat Yilmaz"
+        },
+        {
+          "kind": "iban",
+          "start": 472,
+          "end": 496,
+          "value": "AT61 1904 3002 3457 3201"
+        },
+        {
+          "kind": "phone",
+          "start": 515,
+          "end": 529,
+          "value": "0664 218 77 03"
+        },
+        {
+          "kind": "email",
+          "start": 535,
+          "end": 559,
+          "value": "ingrid.haberl@example.at"
+        },
+        {
+          "kind": "name",
+          "start": 586,
+          "end": 595,
+          "value": "I. Haberl"
+        },
+        {
+          "kind": "org",
+          "start": 605,
+          "end": 627,
+          "value": "Kfz-Technik Zeman GmbH"
+        },
+        {
+          "kind": "street",
+          "start": 629,
+          "end": 646,
+          "value": "Industriezeile 41"
+        },
+        {
+          "kind": "postal_city",
+          "start": 648,
+          "end": 657,
+          "value": "4020 Linz"
+        }
+      ]
+    },
+    {
+      "id": "a_bescheid_bh_02",
+      "text": "Bezirkshauptmannschaft Gmunden\nEsplanade 10, 4810 Gmunden\nZahl: BH-GM-2026-4471\n\nHerrn\nJohann Stockinger\nTraunsteinstraße 8/2\n4812 Pinsdorf\n\nBescheid\n\nSpruch: Über Ihren Antrag vom 14.01.2026 ergeht folgender Bescheid: Die Genehmigung nach dem Gewerbegesetz wird erteilt. Die Betriebsanlage der Stockinger Holzbau GmbH darf ab dem 2. April 2026 betrieben werden.\nRechtsmittelbelehrung: Gegen diesen Bescheid kann binnen vier Wochen Beschwerde erhoben werden, Punkt 4 der Beilage.\nFür den Bezirkshauptmann: Mag. Elisabeth Raab\nAuskünfte: Zimmer 12, +43 7612 799 0",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 0,
+          "end": 30,
+          "value": "Bezirkshauptmannschaft Gmunden"
+        },
+        {
+          "kind": "street",
+          "start": 31,
+          "end": 43,
+          "value": "Esplanade 10"
+        },
+        {
+          "kind": "postal_city",
+          "start": 45,
+          "end": 57,
+          "value": "4810 Gmunden"
+        },
+        {
+          "kind": "name",
+          "start": 87,
+          "end": 104,
+          "value": "Johann Stockinger"
+        },
+        {
+          "kind": "street",
+          "start": 105,
+          "end": 125,
+          "value": "Traunsteinstraße 8/2"
+        },
+        {
+          "kind": "postal_city",
+          "start": 126,
+          "end": 139,
+          "value": "4812 Pinsdorf"
+        },
+        {
+          "kind": "date",
+          "start": 181,
+          "end": 191,
+          "value": "14.01.2026"
+        },
+        {
+          "kind": "org",
+          "start": 295,
+          "end": 318,
+          "value": "Stockinger Holzbau GmbH"
+        },
+        {
+          "kind": "name",
+          "start": 511,
+          "end": 525,
+          "value": "Elisabeth Raab"
+        },
+        {
+          "kind": "phone",
+          "start": 548,
+          "end": 562,
+          "value": "+43 7612 799 0"
+        }
+      ]
+    },
+    {
+      "id": "a_rechnung_tischler_03",
+      "text": "Tischlerei Wallner e.U.\nInhaber Gregor Wallner\nHauptplatz 4, Top 5, 3100 St. Pölten\nTel. 02742 55 66 77 | office@example.at\n\nRechnung Nr. 2026-0188 vom 20.02.2026\nKunde: Familie Petrovic, Mariahilfer Straße 101/4, 1060 Wien\n\nPos. 1  Einbauküche Modell Alpina    4.250,00 EUR\nPos. 2  Montage                        480,00 EUR\nPos. 3  Anfahrt                         45,00 EUR\nSumme brutto                         4.775,00 EUR\nZahlbar bis 6. März 2026 auf AT611904300234573201",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 0,
+          "end": 23,
+          "value": "Tischlerei Wallner e.U."
+        },
+        {
+          "kind": "name",
+          "start": 32,
+          "end": 46,
+          "value": "Gregor Wallner"
+        },
+        {
+          "kind": "street",
+          "start": 47,
+          "end": 66,
+          "value": "Hauptplatz 4, Top 5"
+        },
+        {
+          "kind": "postal_city",
+          "start": 68,
+          "end": 83,
+          "value": "3100 St. Pölten"
+        },
+        {
+          "kind": "phone",
+          "start": 89,
+          "end": 103,
+          "value": "02742 55 66 77"
+        },
+        {
+          "kind": "email",
+          "start": 106,
+          "end": 123,
+          "value": "office@example.at"
+        },
+        {
+          "kind": "date",
+          "start": 152,
+          "end": 162,
+          "value": "20.02.2026"
+        },
+        {
+          "kind": "name",
+          "start": 178,
+          "end": 186,
+          "value": "Petrovic"
+        },
+        {
+          "kind": "street",
+          "start": 188,
+          "end": 212,
+          "value": "Mariahilfer Straße 101/4"
+        },
+        {
+          "kind": "postal_city",
+          "start": 214,
+          "end": 223,
+          "value": "1060 Wien"
+        },
+        {
+          "kind": "date",
+          "start": 437,
+          "end": 449,
+          "value": "6. März 2026"
+        },
+        {
+          "kind": "iban",
+          "start": 454,
+          "end": 474,
+          "value": "AT611904300234573201"
+        }
+      ]
+    },
+    {
+      "id": "a_arztbrief_04",
+      "text": "Ordination Dr. Fuchs\nFachärztin für Innere Medizin\nNeubaugasse 22/1, 1070 Wien\n\nArztbrief vom 9. Oktober 2025\nPatientin: Aylin Demir, geb. 04.06.1978\nDiagnose: Hypertonie, Zustand nach Bronchitis\nTherapie: Ramipril 5 mg, Kontrolle in drei Monaten\nDie Patientin wurde am 9. Oktober 2025 untersucht. Der Befund wird an Dr. Katharina Fuchs an ihren Kollegen Dr. Peter Winter im Landeskrankenhaus Wiener Neustadt weitergeleitet.\nMit kollegialen Grüßen\nDr. Katharina Fuchs\nLabor: Labor Medlab Wien GmbH, Alserstraße 14",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 0,
+          "end": 20,
+          "value": "Ordination Dr. Fuchs"
+        },
+        {
+          "kind": "street",
+          "start": 51,
+          "end": 67,
+          "value": "Neubaugasse 22/1"
+        },
+        {
+          "kind": "postal_city",
+          "start": 69,
+          "end": 78,
+          "value": "1070 Wien"
+        },
+        {
+          "kind": "name",
+          "start": 121,
+          "end": 132,
+          "value": "Aylin Demir"
+        },
+        {
+          "kind": "date",
+          "start": 139,
+          "end": 149,
+          "value": "04.06.1978"
+        },
+        {
+          "kind": "date",
+          "start": 270,
+          "end": 285,
+          "value": "9. Oktober 2025"
+        },
+        {
+          "kind": "name",
+          "start": 321,
+          "end": 336,
+          "value": "Katharina Fuchs"
+        },
+        {
+          "kind": "name",
+          "start": 359,
+          "end": 371,
+          "value": "Peter Winter"
+        },
+        {
+          "kind": "org",
+          "start": 375,
+          "end": 408,
+          "value": "Landeskrankenhaus Wiener Neustadt"
+        },
+        {
+          "kind": "name",
+          "start": 452,
+          "end": 467,
+          "value": "Katharina Fuchs"
+        },
+        {
+          "kind": "org",
+          "start": 475,
+          "end": 497,
+          "value": "Labor Medlab Wien GmbH"
+        },
+        {
+          "kind": "street",
+          "start": 499,
+          "end": 513,
+          "value": "Alserstraße 14"
+        }
+      ]
+    },
+    {
+      "id": "a_miet_05",
+      "text": "Auszug aus dem Mietvertrag\n\nVermieter: Bauer Service GmbH, Landstraßer Hauptstraße 55, 1030 Wien\nMieter: Herr Dragan Jovanović und Frau Mirjana Jovanović\nMietobjekt: Rennweg 44/2/12, 1030 Wien\nMietbeginn: 1. April 2026\nHauptmietzins: 780,00 Euro monatlich, Indexierung nach dem Verbraucherpreisindex\nKaution: drei Monatsmieten nach Punkt 4 des Vertrags\nDas Mietrechtsgesetz bleibt unberührt.\nWien, 15.03.2026\nDragan Jovanović      Thomas Bauer",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 39,
+          "end": 57,
+          "value": "Bauer Service GmbH"
+        },
+        {
+          "kind": "street",
+          "start": 59,
+          "end": 85,
+          "value": "Landstraßer Hauptstraße 55"
+        },
+        {
+          "kind": "postal_city",
+          "start": 87,
+          "end": 96,
+          "value": "1030 Wien"
+        },
+        {
+          "kind": "name",
+          "start": 110,
+          "end": 126,
+          "value": "Dragan Jovanović"
+        },
+        {
+          "kind": "name",
+          "start": 136,
+          "end": 153,
+          "value": "Mirjana Jovanović"
+        },
+        {
+          "kind": "street",
+          "start": 166,
+          "end": 181,
+          "value": "Rennweg 44/2/12"
+        },
+        {
+          "kind": "postal_city",
+          "start": 183,
+          "end": 192,
+          "value": "1030 Wien"
+        },
+        {
+          "kind": "date",
+          "start": 205,
+          "end": 218,
+          "value": "1. April 2026"
+        },
+        {
+          "kind": "date",
+          "start": 398,
+          "end": 408,
+          "value": "15.03.2026"
+        },
+        {
+          "kind": "name",
+          "start": 409,
+          "end": 425,
+          "value": "Dragan Jovanović"
+        },
+        {
+          "kind": "name",
+          "start": 431,
+          "end": 443,
+          "value": "Thomas Bauer"
+        }
+      ]
+    },
+    {
+      "id": "a_kuend_06",
+      "text": "Sabine Koch-Lindner\nGrazer Straße 17\n8020 Graz\n\nFitnessstudio Vital Plus GmbH\nAnnenstraße 9\n8020 Graz\n\nGraz, 5. November 2026\n\nKündigung meiner Mitgliedschaft\n\nSehr geehrte Frau Berger,\nhiermit kündige ich meinen Vertrag zum nächstmöglichen Termin. Bitte bestätigen Sie mir das kurz per Mail an s.koch@example.com.\nFreundliche Grüße\nSabine Koch-Lindner",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 0,
+          "end": 19,
+          "value": "Sabine Koch-Lindner"
+        },
+        {
+          "kind": "street",
+          "start": 20,
+          "end": 36,
+          "value": "Grazer Straße 17"
+        },
+        {
+          "kind": "postal_city",
+          "start": 37,
+          "end": 46,
+          "value": "8020 Graz"
+        },
+        {
+          "kind": "org",
+          "start": 48,
+          "end": 77,
+          "value": "Fitnessstudio Vital Plus GmbH"
+        },
+        {
+          "kind": "street",
+          "start": 78,
+          "end": 91,
+          "value": "Annenstraße 9"
+        },
+        {
+          "kind": "postal_city",
+          "start": 92,
+          "end": 101,
+          "value": "8020 Graz"
+        },
+        {
+          "kind": "date",
+          "start": 109,
+          "end": 125,
+          "value": "5. November 2026"
+        },
+        {
+          "kind": "name",
+          "start": 178,
+          "end": 184,
+          "value": "Berger"
+        },
+        {
+          "kind": "email",
+          "start": 295,
+          "end": 313,
+          "value": "s.koch@example.com"
+        },
+        {
+          "kind": "name",
+          "start": 333,
+          "end": 352,
+          "value": "Sabine Koch-Lindner"
+        }
+      ]
+    },
+    {
+      "id": "a_berater_07",
+      "text": "Beratungsstelle Dr. Hofer & Partner Berater\nKärntner Ring 5-7, A-1010 Wien\nTel. 01 512 34 56\n\nHerrn\nStefan Gruber\nHauptstraße 31\n2500 Baden\n\nWien, 2. Februar 2026\n\nBetreff: Forderung meiner Mandantin Maria Szabó\n\nSehr geehrter Herr Gruber,\nich vertrete Frau Szabó. Die offene Forderung von 2.300,00 Euro ist bis zum 20.02.2026 zu begleichen. Andernfalls klagen wir beim Bezirksgericht Baden ein.\nHochachtungsvoll\nDr. Albert Hofer\nKopie: Rechtsschutz Austria Versicherung AG, 1020 Wien",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 0,
+          "end": 43,
+          "value": "Beratungsstelle Dr. Hofer & Partner Berater"
+        },
+        {
+          "kind": "street",
+          "start": 44,
+          "end": 61,
+          "value": "Kärntner Ring 5-7"
+        },
+        {
+          "kind": "postal_city",
+          "start": 63,
+          "end": 74,
+          "value": "A-1010 Wien"
+        },
+        {
+          "kind": "phone",
+          "start": 80,
+          "end": 92,
+          "value": "01 512 34 56"
+        },
+        {
+          "kind": "name",
+          "start": 100,
+          "end": 113,
+          "value": "Stefan Gruber"
+        },
+        {
+          "kind": "street",
+          "start": 114,
+          "end": 128,
+          "value": "Hauptstraße 31"
+        },
+        {
+          "kind": "postal_city",
+          "start": 129,
+          "end": 139,
+          "value": "2500 Baden"
+        },
+        {
+          "kind": "date",
+          "start": 147,
+          "end": 162,
+          "value": "2. Februar 2026"
+        },
+        {
+          "kind": "name",
+          "start": 200,
+          "end": 211,
+          "value": "Maria Szabó"
+        },
+        {
+          "kind": "name",
+          "start": 232,
+          "end": 238,
+          "value": "Gruber"
+        },
+        {
+          "kind": "name",
+          "start": 258,
+          "end": 263,
+          "value": "Szabó"
+        },
+        {
+          "kind": "date",
+          "start": 316,
+          "end": 326,
+          "value": "20.02.2026"
+        },
+        {
+          "kind": "org",
+          "start": 370,
+          "end": 390,
+          "value": "Bezirksgericht Baden"
+        },
+        {
+          "kind": "name",
+          "start": 417,
+          "end": 429,
+          "value": "Albert Hofer"
+        },
+        {
+          "kind": "org",
+          "start": 437,
+          "end": 473,
+          "value": "Rechtsschutz Austria Versicherung AG"
+        },
+        {
+          "kind": "postal_city",
+          "start": 475,
+          "end": 484,
+          "value": "1020 Wien"
+        }
+      ]
+    },
+    {
+      "id": "a_eigentuemer_08",
+      "text": "Protokoll der Eigentümerversammlung\nLiegenschaft Wiedner Hauptstraße 63, 1040 Wien\nDatum: 18. Juni 2026\nVerwalter: Gemeindeverwaltung Klein & Co KG\n\nAnwesend: Herbert Klein, Frau Nowak, Familie Çelik, Dr. Renate von Hohenberg\n\nTOP 1  Genehmigung der Abrechnung 2025: einstimmig angenommen.\nTOP 2  Dachsanierung durch die Steirer Bau GmbH: Angebot über 48.000 Euro. Nowak stimmt dagegen.\nTOP 3  Rücklage: Erhöhung auf 0,85 Euro pro Quadratmeter.\nProtokoll: M. Leitner\nKanal: Kanalservice Pichler GmbH; Rechtsfragen: Beratungsstelle Mag. Sommer",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 49,
+          "end": 71,
+          "value": "Wiedner Hauptstraße 63"
+        },
+        {
+          "kind": "postal_city",
+          "start": 73,
+          "end": 82,
+          "value": "1040 Wien"
+        },
+        {
+          "kind": "date",
+          "start": 90,
+          "end": 103,
+          "value": "18. Juni 2026"
+        },
+        {
+          "kind": "org",
+          "start": 115,
+          "end": 147,
+          "value": "Gemeindeverwaltung Klein & Co KG"
+        },
+        {
+          "kind": "name",
+          "start": 159,
+          "end": 172,
+          "value": "Herbert Klein"
+        },
+        {
+          "kind": "name",
+          "start": 179,
+          "end": 184,
+          "value": "Nowak"
+        },
+        {
+          "kind": "name",
+          "start": 194,
+          "end": 199,
+          "value": "Çelik"
+        },
+        {
+          "kind": "name",
+          "start": 205,
+          "end": 225,
+          "value": "Renate von Hohenberg"
+        },
+        {
+          "kind": "org",
+          "start": 321,
+          "end": 337,
+          "value": "Steirer Bau GmbH"
+        },
+        {
+          "kind": "name",
+          "start": 365,
+          "end": 370,
+          "value": "Nowak"
+        },
+        {
+          "kind": "name",
+          "start": 456,
+          "end": 466,
+          "value": "M. Leitner"
+        },
+        {
+          "kind": "org",
+          "start": 474,
+          "end": 499,
+          "value": "Kanalservice Pichler GmbH"
+        },
+        {
+          "kind": "org",
+          "start": 515,
+          "end": 542,
+          "value": "Beratungsstelle Mag. Sommer"
+        }
+      ]
+    },
+    {
+      "id": "a_bewerbung_09",
+      "text": "Lukas Hrdlicka\nSchlossgasse 6/9\n5020 Salzburg\n0664 123 45 67\n\nTischler & Söhne Betriebs GmbH\nPersonalabteilung\nA-5400 Hallein\n\nBewerbung als Elektrotechniker\n\nSehr geehrte Frau Wagner,\nnach meiner Lehre bei der Elektro Moser GmbH in Salzburg und dem Bundesheer möchte ich bei Ihnen arbeiten. Meine Zeugnisse liegen bei.\nMit freundlichen Grüßen\nLukas Hrdlicka",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 0,
+          "end": 14,
+          "value": "Lukas Hrdlicka"
+        },
+        {
+          "kind": "street",
+          "start": 15,
+          "end": 31,
+          "value": "Schlossgasse 6/9"
+        },
+        {
+          "kind": "postal_city",
+          "start": 32,
+          "end": 45,
+          "value": "5020 Salzburg"
+        },
+        {
+          "kind": "phone",
+          "start": 46,
+          "end": 60,
+          "value": "0664 123 45 67"
+        },
+        {
+          "kind": "org",
+          "start": 62,
+          "end": 92,
+          "value": "Tischler & Söhne Betriebs GmbH"
+        },
+        {
+          "kind": "postal_city",
+          "start": 111,
+          "end": 125,
+          "value": "A-5400 Hallein"
+        },
+        {
+          "kind": "name",
+          "start": 177,
+          "end": 183,
+          "value": "Wagner"
+        },
+        {
+          "kind": "org",
+          "start": 211,
+          "end": 229,
+          "value": "Elektro Moser GmbH"
+        },
+        {
+          "kind": "name",
+          "start": 344,
+          "end": 358,
+          "value": "Lukas Hrdlicka"
+        }
+      ]
+    },
+    {
+      "id": "a_schaden_10",
+      "text": "Schadensmeldung Leitungswasser\nVersicherungsnehmer: Ferenc Tóth\nAdresse: Bahnhofstraße 14, 9020 Klagenfurt\nVersicherer: Kärntner Landesversicherung AG\nSchadentag: 27.01.2026\nUrsache: Rohrbruch im Keller; Installateur war die Gasser Haustechnik GmbH.\nSchadenhöhe laut Kostenvoranschlag: 6.200 Euro\nBankverbindung: AT61 1904 3002 3457 3201\nAnsprechpartnerin: Jasmin Egger, +43 463 5900 12\nUnterschrift: Ferenc Tóth\nZweitschrift an Vereinsbüro Sonnleitner, Villacher Straße 7, 9500 Villach",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 52,
+          "end": 63,
+          "value": "Ferenc Tóth"
+        },
+        {
+          "kind": "street",
+          "start": 73,
+          "end": 89,
+          "value": "Bahnhofstraße 14"
+        },
+        {
+          "kind": "postal_city",
+          "start": 91,
+          "end": 106,
+          "value": "9020 Klagenfurt"
+        },
+        {
+          "kind": "org",
+          "start": 120,
+          "end": 150,
+          "value": "Kärntner Landesversicherung AG"
+        },
+        {
+          "kind": "date",
+          "start": 163,
+          "end": 173,
+          "value": "27.01.2026"
+        },
+        {
+          "kind": "org",
+          "start": 225,
+          "end": 248,
+          "value": "Gasser Haustechnik GmbH"
+        },
+        {
+          "kind": "iban",
+          "start": 313,
+          "end": 337,
+          "value": "AT61 1904 3002 3457 3201"
+        },
+        {
+          "kind": "name",
+          "start": 357,
+          "end": 369,
+          "value": "Jasmin Egger"
+        },
+        {
+          "kind": "phone",
+          "start": 371,
+          "end": 386,
+          "value": "+43 463 5900 12"
+        },
+        {
+          "kind": "name",
+          "start": 401,
+          "end": 412,
+          "value": "Ferenc Tóth"
+        },
+        {
+          "kind": "org",
+          "start": 429,
+          "end": 452,
+          "value": "Vereinsbüro Sonnleitner"
+        },
+        {
+          "kind": "street",
+          "start": 454,
+          "end": 472,
+          "value": "Villacher Straße 7"
+        },
+        {
+          "kind": "postal_city",
+          "start": 474,
+          "end": 486,
+          "value": "9500 Villach"
+        }
+      ]
+    },
+    {
+      "id": "a_bank_11",
+      "text": "Raiffeisenkasse Wörgl-Land eGen\nBahnhofstraße 2, 6300 Wörgl\n\nFrau\nAnna-Maria Kofler\nInnsbrucker Straße 40a\n6300 Wörgl\n\nKontoauszug-Hinweis vom 31. Dezember 2025\nSehr geehrte Frau Kofler,\nIhr Konto AT611904300234573201 weist einen Sollstand auf. Bitte setzen Sie sich mit Ihrem Berater Georg Haidacher in Verbindung.",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 0,
+          "end": 31,
+          "value": "Raiffeisenkasse Wörgl-Land eGen"
+        },
+        {
+          "kind": "street",
+          "start": 32,
+          "end": 47,
+          "value": "Bahnhofstraße 2"
+        },
+        {
+          "kind": "postal_city",
+          "start": 49,
+          "end": 59,
+          "value": "6300 Wörgl"
+        },
+        {
+          "kind": "name",
+          "start": 66,
+          "end": 83,
+          "value": "Anna-Maria Kofler"
+        },
+        {
+          "kind": "street",
+          "start": 84,
+          "end": 106,
+          "value": "Innsbrucker Straße 40a"
+        },
+        {
+          "kind": "postal_city",
+          "start": 107,
+          "end": 117,
+          "value": "6300 Wörgl"
+        },
+        {
+          "kind": "date",
+          "start": 143,
+          "end": 160,
+          "value": "31. Dezember 2025"
+        },
+        {
+          "kind": "name",
+          "start": 179,
+          "end": 185,
+          "value": "Kofler"
+        },
+        {
+          "kind": "iban",
+          "start": 197,
+          "end": 217,
+          "value": "AT611904300234573201"
+        },
+        {
+          "kind": "name",
+          "start": 285,
+          "end": 300,
+          "value": "Georg Haidacher"
+        }
+      ]
+    },
+    {
+      "id": "a_bescheid_magistrat_12",
+      "text": "Magistrat der Stadt Wien, Magistratsabteilung 35\nMuthgasse 62, 1190 Wien\nGeschäftszahl MA 35-2026/771\n\nEmine Kaya\nGudrunstraße 120/5/3\n1100 Wien\n\nBescheid vom 10. Mai 2026\nIhrem Antrag wird gemäß dem Niederlassungs- und Aufenthaltsgesetz stattgegeben. Der Aufenthaltstitel gilt bis 09.05.2029.\nFür den Abteilungsleiter: Mag. Christian Eder",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 0,
+          "end": 24,
+          "value": "Magistrat der Stadt Wien"
+        },
+        {
+          "kind": "street",
+          "start": 49,
+          "end": 61,
+          "value": "Muthgasse 62"
+        },
+        {
+          "kind": "postal_city",
+          "start": 63,
+          "end": 72,
+          "value": "1190 Wien"
+        },
+        {
+          "kind": "name",
+          "start": 103,
+          "end": 113,
+          "value": "Emine Kaya"
+        },
+        {
+          "kind": "street",
+          "start": 114,
+          "end": 134,
+          "value": "Gudrunstraße 120/5/3"
+        },
+        {
+          "kind": "postal_city",
+          "start": 135,
+          "end": 144,
+          "value": "1100 Wien"
+        },
+        {
+          "kind": "date",
+          "start": 159,
+          "end": 171,
+          "value": "10. Mai 2026"
+        },
+        {
+          "kind": "date",
+          "start": 282,
+          "end": 292,
+          "value": "09.05.2029"
+        },
+        {
+          "kind": "name",
+          "start": 325,
+          "end": 339,
+          "value": "Christian Eder"
+        }
+      ]
+    },
+    {
+      "id": "a_befund_13",
+      "text": "Radiologischer Befund\nRöntgeninstitut Dr. Marek Kowalski\nKaiser-Josef-Straße 11, 4600 Wels\n\nPatient: Tomasz Wiśniewski\nUntersuchung: MRT Knie links, 14.04.2026\nBefund: Meniskusläsion, kein Erguss.\nZuweiser: Dr. Sophie Lang, Ordination Dr. Lang\nSeite 2 von 2\nDr. Marek Kowalski",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 22,
+          "end": 56,
+          "value": "Röntgeninstitut Dr. Marek Kowalski"
+        },
+        {
+          "kind": "street",
+          "start": 57,
+          "end": 79,
+          "value": "Kaiser-Josef-Straße 11"
+        },
+        {
+          "kind": "postal_city",
+          "start": 81,
+          "end": 90,
+          "value": "4600 Wels"
+        },
+        {
+          "kind": "name",
+          "start": 101,
+          "end": 118,
+          "value": "Tomasz Wiśniewski"
+        },
+        {
+          "kind": "date",
+          "start": 149,
+          "end": 159,
+          "value": "14.04.2026"
+        },
+        {
+          "kind": "name",
+          "start": 211,
+          "end": 222,
+          "value": "Sophie Lang"
+        },
+        {
+          "kind": "org",
+          "start": 224,
+          "end": 243,
+          "value": "Ordination Dr. Lang"
+        },
+        {
+          "kind": "name",
+          "start": 262,
+          "end": 276,
+          "value": "Marek Kowalski"
+        }
+      ]
+    },
+    {
+      "id": "a_kunde_vers_14",
+      "text": "Sehr geehrte Damen und Herren,\n\nich, Nikola Vuković, wohnhaft in der Gartenstraße 9/1 in 6020 Innsbruck, möchte meine Hausratversicherung bei der Tiroler Sicherheit Versicherungs-AG auf die Produktvariante \"Komfort Plus\" umstellen.\nMein Ehemann, Goran Vuković, ist einverstanden.\nBitte senden Sie die Unterlagen an meine Adresse oder an nikola.vukovic@example.com.\nInnsbruck, 3. Jänner 2026\nNikola Vuković",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 37,
+          "end": 51,
+          "value": "Nikola Vuković"
+        },
+        {
+          "kind": "street",
+          "start": 69,
+          "end": 85,
+          "value": "Gartenstraße 9/1"
+        },
+        {
+          "kind": "postal_city",
+          "start": 89,
+          "end": 103,
+          "value": "6020 Innsbruck"
+        },
+        {
+          "kind": "org",
+          "start": 146,
+          "end": 181,
+          "value": "Tiroler Sicherheit Versicherungs-AG"
+        },
+        {
+          "kind": "name",
+          "start": 246,
+          "end": 259,
+          "value": "Goran Vuković"
+        },
+        {
+          "kind": "email",
+          "start": 337,
+          "end": 363,
+          "value": "nikola.vukovic@example.com"
+        },
+        {
+          "kind": "date",
+          "start": 376,
+          "end": 390,
+          "value": "3. Jänner 2026"
+        },
+        {
+          "kind": "name",
+          "start": 391,
+          "end": 405,
+          "value": "Nikola Vuković"
+        }
+      ]
+    },
+    {
+      "id": "a_rechnung_ktz_15",
+      "text": "Rechnung 2026/44\nAutohaus Reiter KG, Salzburger Straße 120, 4020 Linz\nKunde: Walter Reiter-Schmid (kein Verwandter des Inhabers)\n\nBremsbeläge vorne     180,00\nArbeitszeit 2 Std.    140,00\nHauptuntersuchung §57a  64,00\nGesamt                384,00 EUR\n\nFällig am 01.09.2026.\nDanke für Ihr Vertrauen, Ihr Team vom Autohaus Reiter\nTeile von Teilehandel Pöll GmbH, Industriestraße 8, 4030 Linz",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 17,
+          "end": 35,
+          "value": "Autohaus Reiter KG"
+        },
+        {
+          "kind": "street",
+          "start": 37,
+          "end": 58,
+          "value": "Salzburger Straße 120"
+        },
+        {
+          "kind": "postal_city",
+          "start": 60,
+          "end": 69,
+          "value": "4020 Linz"
+        },
+        {
+          "kind": "name",
+          "start": 77,
+          "end": 97,
+          "value": "Walter Reiter-Schmid"
+        },
+        {
+          "kind": "date",
+          "start": 262,
+          "end": 272,
+          "value": "01.09.2026"
+        },
+        {
+          "kind": "org",
+          "start": 312,
+          "end": 327,
+          "value": "Autohaus Reiter"
+        },
+        {
+          "kind": "org",
+          "start": 338,
+          "end": 359,
+          "value": "Teilehandel Pöll GmbH"
+        },
+        {
+          "kind": "street",
+          "start": 361,
+          "end": 378,
+          "value": "Industriestraße 8"
+        },
+        {
+          "kind": "postal_city",
+          "start": 380,
+          "end": 389,
+          "value": "4030 Linz"
+        }
+      ]
+    },
+    {
+      "id": "a_bh_strafe_16",
+      "text": "Bezirkshauptmannschaft Bregenz\nSchlossbergstraße 1, 6900 Bregenz\n\nStrafverfügung\nBeschuldigter: Mehmet Öztürk, geb. 1985\nWohnort: Rheinstraße 77, 6890 Lustenau\nTatzeit: 22.08.2026, 14:10 Uhr\nÜbertretung: Geschwindigkeit um 28 km/h überschritten, Straßenverkehrsordnung\nStrafe: 150,00 Euro\nSachbearbeiter: Lisa Moosbrugger, +43 5574 4950",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 0,
+          "end": 30,
+          "value": "Bezirkshauptmannschaft Bregenz"
+        },
+        {
+          "kind": "street",
+          "start": 31,
+          "end": 50,
+          "value": "Schlossbergstraße 1"
+        },
+        {
+          "kind": "postal_city",
+          "start": 52,
+          "end": 64,
+          "value": "6900 Bregenz"
+        },
+        {
+          "kind": "name",
+          "start": 96,
+          "end": 109,
+          "value": "Mehmet Öztürk"
+        },
+        {
+          "kind": "street",
+          "start": 130,
+          "end": 144,
+          "value": "Rheinstraße 77"
+        },
+        {
+          "kind": "postal_city",
+          "start": 146,
+          "end": 159,
+          "value": "6890 Lustenau"
+        },
+        {
+          "kind": "date",
+          "start": 169,
+          "end": 179,
+          "value": "22.08.2026"
+        },
+        {
+          "kind": "name",
+          "start": 305,
+          "end": 321,
+          "value": "Lisa Moosbrugger"
+        },
+        {
+          "kind": "phone",
+          "start": 323,
+          "end": 336,
+          "value": "+43 5574 4950"
+        }
+      ]
+    },
+    {
+      "id": "a_pflege_17",
+      "text": "Entlassungsbrief\nKlinik Hietzing Privatspital GmbH\nWolkersbergenstraße 1, 1130 Wien\n\nPatient: Herr Anton Lackner\nAufnahme 3. September 2026, Entlassung 11. September 2026\nDiagnose: Hüftgelenksersatz rechts\nWeiteres Vorgehen: Rehabilitation im Reha-Zentrum Bad Hall, Kontrolle bei Dr. Winter.\nStation 4B, Zimmer 12\nOberarzt Dr. Florian Pfeiffer\nZuweiser: Hausarztpraxis Dr. Mayer",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 17,
+          "end": 50,
+          "value": "Klinik Hietzing Privatspital GmbH"
+        },
+        {
+          "kind": "street",
+          "start": 51,
+          "end": 72,
+          "value": "Wolkersbergenstraße 1"
+        },
+        {
+          "kind": "postal_city",
+          "start": 74,
+          "end": 83,
+          "value": "1130 Wien"
+        },
+        {
+          "kind": "name",
+          "start": 99,
+          "end": 112,
+          "value": "Anton Lackner"
+        },
+        {
+          "kind": "date",
+          "start": 122,
+          "end": 139,
+          "value": "3. September 2026"
+        },
+        {
+          "kind": "date",
+          "start": 152,
+          "end": 170,
+          "value": "11. September 2026"
+        },
+        {
+          "kind": "org",
+          "start": 243,
+          "end": 264,
+          "value": "Reha-Zentrum Bad Hall"
+        },
+        {
+          "kind": "name",
+          "start": 284,
+          "end": 290,
+          "value": "Winter"
+        },
+        {
+          "kind": "name",
+          "start": 327,
+          "end": 343,
+          "value": "Florian Pfeiffer"
+        },
+        {
+          "kind": "org",
+          "start": 354,
+          "end": 378,
+          "value": "Hausarztpraxis Dr. Mayer"
+        }
+      ]
+    },
+    {
+      "id": "a_mietkuend_18",
+      "text": "Bernadette Aigner\nDorfplatz 3\nA-6850 Dornbirn\n\nAn Wohnbaugenossenschaft Rheintal reg.Gen.m.b.H.\nPostfach 77\n6850 Dornbirn\n\nDornbirn, 30.06.2026\n\nKündigung Wohnung Top 8\n\nSehr geehrter Herr Ritter,\nich kündige das Mietverhältnis zum 30. September 2026 fristgerecht. Die Kaution bitte auf AT61 1904 3002 3457 3201 zurück.\nBernadette Aigner",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 0,
+          "end": 17,
+          "value": "Bernadette Aigner"
+        },
+        {
+          "kind": "street",
+          "start": 18,
+          "end": 29,
+          "value": "Dorfplatz 3"
+        },
+        {
+          "kind": "postal_city",
+          "start": 30,
+          "end": 45,
+          "value": "A-6850 Dornbirn"
+        },
+        {
+          "kind": "org",
+          "start": 50,
+          "end": 95,
+          "value": "Wohnbaugenossenschaft Rheintal reg.Gen.m.b.H."
+        },
+        {
+          "kind": "street",
+          "start": 96,
+          "end": 107,
+          "value": "Postfach 77"
+        },
+        {
+          "kind": "postal_city",
+          "start": 108,
+          "end": 121,
+          "value": "6850 Dornbirn"
+        },
+        {
+          "kind": "date",
+          "start": 133,
+          "end": 143,
+          "value": "30.06.2026"
+        },
+        {
+          "kind": "name",
+          "start": 189,
+          "end": 195,
+          "value": "Ritter"
+        },
+        {
+          "kind": "date",
+          "start": 232,
+          "end": 250,
+          "value": "30. September 2026"
+        },
+        {
+          "kind": "iban",
+          "start": 287,
+          "end": 311,
+          "value": "AT61 1904 3002 3457 3201"
+        },
+        {
+          "kind": "name",
+          "start": 320,
+          "end": 337,
+          "value": "Bernadette Aigner"
+        }
+      ]
+    },
+    {
+      "id": "a_job_19",
+      "text": "Bewerbung um die Stelle als Buchhalterin\n\nAgnieszka Zielińska\nJosefstädter Straße 50/12, 1080 Wien\nE-Mail: a.zielinska@example.at\n\nSehr geehrter Herr Mag. Paul Brunner,\nbei der Brunner Beratung GmbH sehe ich eine gute Möglichkeit, meine Erfahrung aus der Wiener Hausbau Genossenschaft einzubringen.\nIch beherrsche SAP und BMD. Gehaltsvorstellung: 3.200 Euro brutto.\nLebenslauf siehe Seite 3.\nMit freundlichen Grüßen, Agnieszka Zielińska\nReferenz: Beratungsstelle Krenn & Partner",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 42,
+          "end": 61,
+          "value": "Agnieszka Zielińska"
+        },
+        {
+          "kind": "street",
+          "start": 62,
+          "end": 87,
+          "value": "Josefstädter Straße 50/12"
+        },
+        {
+          "kind": "postal_city",
+          "start": 89,
+          "end": 98,
+          "value": "1080 Wien"
+        },
+        {
+          "kind": "email",
+          "start": 107,
+          "end": 129,
+          "value": "a.zielinska@example.at"
+        },
+        {
+          "kind": "name",
+          "start": 155,
+          "end": 167,
+          "value": "Paul Brunner"
+        },
+        {
+          "kind": "org",
+          "start": 177,
+          "end": 198,
+          "value": "Brunner Beratung GmbH"
+        },
+        {
+          "kind": "org",
+          "start": 255,
+          "end": 284,
+          "value": "Wiener Hausbau Genossenschaft"
+        },
+        {
+          "kind": "name",
+          "start": 417,
+          "end": 436,
+          "value": "Agnieszka Zielińska"
+        },
+        {
+          "kind": "org",
+          "start": 447,
+          "end": 478,
+          "value": "Beratungsstelle Krenn & Partner"
+        }
+      ]
+    },
+    {
+      "id": "a_versammlung_20",
+      "text": "Protokoll Jahreshauptversammlung\nSportverein Union Weiz, ZVR-Zahl 123456789\nOrt: Vereinsheim, Franz-Pichler-Straße 21, 8160 Weiz\nDatum: 7. März 2026\n\nObmann Robert Winter begrüßt 42 Mitglieder.\nKassabericht: Elfriede Lang\nEntlastung des Vorstands einstimmig.\nNeuwahl: Obmann Winter, Stellvertreterin Ana Marković, Schriftführer Kurt Fuchs\nNächste Sitzung im Juni.\nProtokoll: K. Fuchs",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 33,
+          "end": 55,
+          "value": "Sportverein Union Weiz"
+        },
+        {
+          "kind": "street",
+          "start": 94,
+          "end": 117,
+          "value": "Franz-Pichler-Straße 21"
+        },
+        {
+          "kind": "postal_city",
+          "start": 119,
+          "end": 128,
+          "value": "8160 Weiz"
+        },
+        {
+          "kind": "date",
+          "start": 136,
+          "end": 148,
+          "value": "7. März 2026"
+        },
+        {
+          "kind": "name",
+          "start": 157,
+          "end": 170,
+          "value": "Robert Winter"
+        },
+        {
+          "kind": "name",
+          "start": 208,
+          "end": 221,
+          "value": "Elfriede Lang"
+        },
+        {
+          "kind": "name",
+          "start": 275,
+          "end": 281,
+          "value": "Winter"
+        },
+        {
+          "kind": "name",
+          "start": 300,
+          "end": 312,
+          "value": "Ana Marković"
+        },
+        {
+          "kind": "name",
+          "start": 328,
+          "end": 338,
+          "value": "Kurt Fuchs"
+        },
+        {
+          "kind": "name",
+          "start": 375,
+          "end": 383,
+          "value": "K. Fuchs"
+        }
+      ]
+    },
+    {
+      "id": "a_vers_leben_21",
+      "text": "Donauland Lebensversicherung AG\nSchottenring 30, 1010 Wien\n\nHerrn Dipl.-Ing. Matthias Eberhard\nSonnenweg 5\n3400 Klosterneuburg\n\nPolizze 77-3321-09\nIhre Ablaufleistung von 52.300,00 Euro wird am 01.12.2026 auf AT611904300234573201 überwiesen.\nBitte teilen Sie uns Änderungen Ihrer Bankverbindung mit.\nMit besten Grüßen\nClaudia Huber, Kundenservice",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 0,
+          "end": 31,
+          "value": "Donauland Lebensversicherung AG"
+        },
+        {
+          "kind": "street",
+          "start": 32,
+          "end": 47,
+          "value": "Schottenring 30"
+        },
+        {
+          "kind": "postal_city",
+          "start": 49,
+          "end": 58,
+          "value": "1010 Wien"
+        },
+        {
+          "kind": "name",
+          "start": 77,
+          "end": 94,
+          "value": "Matthias Eberhard"
+        },
+        {
+          "kind": "street",
+          "start": 95,
+          "end": 106,
+          "value": "Sonnenweg 5"
+        },
+        {
+          "kind": "postal_city",
+          "start": 107,
+          "end": 126,
+          "value": "3400 Klosterneuburg"
+        },
+        {
+          "kind": "date",
+          "start": 194,
+          "end": 204,
+          "value": "01.12.2026"
+        },
+        {
+          "kind": "iban",
+          "start": 209,
+          "end": 229,
+          "value": "AT611904300234573201"
+        },
+        {
+          "kind": "name",
+          "start": 318,
+          "end": 331,
+          "value": "Claudia Huber"
+        }
+      ]
+    },
+    {
+      "id": "a_berater_22",
+      "text": "Beratungsstelle Bosnjak & Dr. Winkler OG\nHerrengasse 23, 8010 Graz\n\nPer E-Mail an beratung@example.at\n\nBetreff: Horvat gegen Murtaler Fliesen GmbH\nSehr geehrte Kollegin Dr. Weiss,\nmein Mandant Ivan Horvat lehnt den Vergleichsvorschlag ab. Das Gutachten von DI Stefan Pock liegt vor.\nVerhandlungstermin am Landesgericht für Zivilrechtssachen Graz: 12.11.2026.\nMag. Dino Bosnjak",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 0,
+          "end": 40,
+          "value": "Beratungsstelle Bosnjak & Dr. Winkler OG"
+        },
+        {
+          "kind": "street",
+          "start": 41,
+          "end": 55,
+          "value": "Herrengasse 23"
+        },
+        {
+          "kind": "postal_city",
+          "start": 57,
+          "end": 66,
+          "value": "8010 Graz"
+        },
+        {
+          "kind": "email",
+          "start": 82,
+          "end": 101,
+          "value": "beratung@example.at"
+        },
+        {
+          "kind": "name",
+          "start": 112,
+          "end": 118,
+          "value": "Horvat"
+        },
+        {
+          "kind": "org",
+          "start": 125,
+          "end": 146,
+          "value": "Murtaler Fliesen GmbH"
+        },
+        {
+          "kind": "name",
+          "start": 173,
+          "end": 178,
+          "value": "Weiss"
+        },
+        {
+          "kind": "name",
+          "start": 193,
+          "end": 204,
+          "value": "Ivan Horvat"
+        },
+        {
+          "kind": "name",
+          "start": 260,
+          "end": 271,
+          "value": "Stefan Pock"
+        },
+        {
+          "kind": "org",
+          "start": 305,
+          "end": 345,
+          "value": "Landesgericht für Zivilrechtssachen Graz"
+        },
+        {
+          "kind": "date",
+          "start": 347,
+          "end": 357,
+          "value": "12.11.2026"
+        },
+        {
+          "kind": "name",
+          "start": 364,
+          "end": 376,
+          "value": "Dino Bosnjak"
+        }
+      ]
+    },
+    {
+      "id": "a_schaden_hausrat_23",
+      "text": "Schadensmeldung Einbruch\nMelder: Katalin Nagy\nAnschrift: Wiener Straße 88/6, 4020 Linz\nTelefon: 0699 1234 5678\nTatzeit: Nacht auf den 16.10.2026\nGestohlen: Laptop Modell ProBook 14, Schmuck, Bargeld 300 Euro\nPolizeiinspektion Linz-Mitte hat die Anzeige aufgenommen.\nVersicherer: Oberösterreichische Hausratsversicherung VVaG\nNachbar Herr Baumgartner hat den Täter gesehen.\nDatum, Unterschrift: 17.10.2026 K. Nagy",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 33,
+          "end": 45,
+          "value": "Katalin Nagy"
+        },
+        {
+          "kind": "street",
+          "start": 57,
+          "end": 75,
+          "value": "Wiener Straße 88/6"
+        },
+        {
+          "kind": "postal_city",
+          "start": 77,
+          "end": 86,
+          "value": "4020 Linz"
+        },
+        {
+          "kind": "phone",
+          "start": 96,
+          "end": 110,
+          "value": "0699 1234 5678"
+        },
+        {
+          "kind": "date",
+          "start": 134,
+          "end": 144,
+          "value": "16.10.2026"
+        },
+        {
+          "kind": "org",
+          "start": 208,
+          "end": 236,
+          "value": "Polizeiinspektion Linz-Mitte"
+        },
+        {
+          "kind": "org",
+          "start": 279,
+          "end": 324,
+          "value": "Oberösterreichische Hausratsversicherung VVaG"
+        },
+        {
+          "kind": "name",
+          "start": 338,
+          "end": 349,
+          "value": "Baumgartner"
+        },
+        {
+          "kind": "date",
+          "start": 394,
+          "end": 404,
+          "value": "17.10.2026"
+        },
+        {
+          "kind": "name",
+          "start": 405,
+          "end": 412,
+          "value": "K. Nagy"
+        }
+      ]
+    },
+    {
+      "id": "a_kuend_telefon_24",
+      "text": "Von: Elke Steinbacher\nAn: kundendienst@example.com\n\nGuten Tag,\nbitte kündigen Sie meinen Mobilfunkvertrag bei AlpenMobil Telekom GmbH zum Ende der Bindung. Meine Kundennummer ist 55-91-204.\nAdresse: Murgasse 4, 5500 Bischofshofen\nDer Tarif \"Smart Max\" soll nicht verlängert werden.\nDanke und liebe Grüße\nElke",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 5,
+          "end": 21,
+          "value": "Elke Steinbacher"
+        },
+        {
+          "kind": "email",
+          "start": 26,
+          "end": 50,
+          "value": "kundendienst@example.com"
+        },
+        {
+          "kind": "org",
+          "start": 110,
+          "end": 133,
+          "value": "AlpenMobil Telekom GmbH"
+        },
+        {
+          "kind": "street",
+          "start": 199,
+          "end": 209,
+          "value": "Murgasse 4"
+        },
+        {
+          "kind": "postal_city",
+          "start": 211,
+          "end": 229,
+          "value": "5500 Bischofshofen"
+        },
+        {
+          "kind": "name",
+          "start": 304,
+          "end": 308,
+          "value": "Elke"
+        }
+      ]
+    },
+    {
+      "id": "a_bescheid_steuer_25",
+      "text": "Zustellung durch\nGemeindeamt Mattsee\nMarktplatz 1, 5163 Mattsee\n\nAbgabenbescheid an Josef Fürst, Seeweg 14, 5163 Mattsee\nGrundsteuer 2026: 214,60 Euro, fällig am 15.05.2026\nRechtsgrundlage: Grundsteuergesetz, Paragraph 6\nErlagschein beigelegt, Seite 1 von 1.\nDer Bürgermeister: Hannes Gartner",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 17,
+          "end": 36,
+          "value": "Gemeindeamt Mattsee"
+        },
+        {
+          "kind": "street",
+          "start": 37,
+          "end": 49,
+          "value": "Marktplatz 1"
+        },
+        {
+          "kind": "postal_city",
+          "start": 51,
+          "end": 63,
+          "value": "5163 Mattsee"
+        },
+        {
+          "kind": "name",
+          "start": 84,
+          "end": 95,
+          "value": "Josef Fürst"
+        },
+        {
+          "kind": "street",
+          "start": 97,
+          "end": 106,
+          "value": "Seeweg 14"
+        },
+        {
+          "kind": "postal_city",
+          "start": 108,
+          "end": 120,
+          "value": "5163 Mattsee"
+        },
+        {
+          "kind": "date",
+          "start": 162,
+          "end": 172,
+          "value": "15.05.2026"
+        },
+        {
+          "kind": "name",
+          "start": 278,
+          "end": 292,
+          "value": "Hannes Gartner"
+        }
+      ]
+    },
+    {
+      "id": "a_arzt_kurz_26",
+      "text": "Ambulanzbefund\nKinderarztpraxis Dr. Bauer, Hasnerstraße 3, 4400 Steyr\nPat.: Emre Aksoy, 6 Jahre\nDatum: 08.11.2026\nDiagnose: Otitis media links\nTherapie: Ohrentropfen, Kontrolle in 5 Tagen\nEltern: Selin Aksoy und Burak Aksoy\nGez. Dr. Helga Bauer",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 15,
+          "end": 41,
+          "value": "Kinderarztpraxis Dr. Bauer"
+        },
+        {
+          "kind": "street",
+          "start": 43,
+          "end": 57,
+          "value": "Hasnerstraße 3"
+        },
+        {
+          "kind": "postal_city",
+          "start": 59,
+          "end": 69,
+          "value": "4400 Steyr"
+        },
+        {
+          "kind": "name",
+          "start": 76,
+          "end": 86,
+          "value": "Emre Aksoy"
+        },
+        {
+          "kind": "date",
+          "start": 103,
+          "end": 113,
+          "value": "08.11.2026"
+        },
+        {
+          "kind": "name",
+          "start": 196,
+          "end": 207,
+          "value": "Selin Aksoy"
+        },
+        {
+          "kind": "name",
+          "start": 212,
+          "end": 223,
+          "value": "Burak Aksoy"
+        },
+        {
+          "kind": "name",
+          "start": 233,
+          "end": 244,
+          "value": "Helga Bauer"
+        }
+      ]
+    },
+    {
+      "id": "a_miet_zwei_27",
+      "text": "Mietvertrag Garage\nVermieter: Rosa Lindner, Pfarrgasse 12, 2340 Mödling\nMieter: Gärtnerei Blumenreich OG, vertreten durch Tamás Kovács\nObjekt: Garagenplatz 14 in der Hinterbrühl 9\nBeginn: 01.01.2027\nMiete: 95,00 Euro monatlich inkl. Umsatzsteuer\nDer Mieter hat den Schlüssel am 20.12.2026 erhalten.\nMödling, 18.12.2026\nRosa Lindner          Tamás Kovács",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 30,
+          "end": 42,
+          "value": "Rosa Lindner"
+        },
+        {
+          "kind": "street",
+          "start": 44,
+          "end": 57,
+          "value": "Pfarrgasse 12"
+        },
+        {
+          "kind": "postal_city",
+          "start": 59,
+          "end": 71,
+          "value": "2340 Mödling"
+        },
+        {
+          "kind": "org",
+          "start": 80,
+          "end": 104,
+          "value": "Gärtnerei Blumenreich OG"
+        },
+        {
+          "kind": "name",
+          "start": 122,
+          "end": 134,
+          "value": "Tamás Kovács"
+        },
+        {
+          "kind": "street",
+          "start": 166,
+          "end": 179,
+          "value": "Hinterbrühl 9"
+        },
+        {
+          "kind": "date",
+          "start": 188,
+          "end": 198,
+          "value": "01.01.2027"
+        },
+        {
+          "kind": "date",
+          "start": 278,
+          "end": 288,
+          "value": "20.12.2026"
+        },
+        {
+          "kind": "date",
+          "start": 308,
+          "end": 318,
+          "value": "18.12.2026"
+        },
+        {
+          "kind": "name",
+          "start": 319,
+          "end": 331,
+          "value": "Rosa Lindner"
+        },
+        {
+          "kind": "name",
+          "start": 341,
+          "end": 353,
+          "value": "Tamás Kovács"
+        }
+      ]
+    },
+    {
+      "id": "a_bank_kredit_28",
+      "text": "Sparkasse Oberkärnten AG\nFiliale Hauptplatz 12, 9800 Spittal an der Drau\n\nKreditzusage für Helmut und Gerda Pirker\nKreditsumme: 180.000 Euro, Laufzeit 25 Jahre\nVerwendungszweck: Hauskauf Siedlungsstraße 3, 9813 Möllbrücke\nAuszahlung nach Grundbucheintragung auf das Konto AT61 1904 3002 3457 3201\nBerater: Matthias Ortner, 04762 5500 21\nIhre Sparkasse freut sich auf die Zusammenarbeit.\nGrundbuch: Bezirksgericht Spittal an der Drau, 9800 Spittal an der Drau; Standesbeamter: Standesamt Dr. Kugi, Burgplatz 2",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 0,
+          "end": 24,
+          "value": "Sparkasse Oberkärnten AG"
+        },
+        {
+          "kind": "street",
+          "start": 33,
+          "end": 46,
+          "value": "Hauptplatz 12"
+        },
+        {
+          "kind": "postal_city",
+          "start": 48,
+          "end": 72,
+          "value": "9800 Spittal an der Drau"
+        },
+        {
+          "kind": "name",
+          "start": 91,
+          "end": 114,
+          "value": "Helmut und Gerda Pirker"
+        },
+        {
+          "kind": "street",
+          "start": 187,
+          "end": 204,
+          "value": "Siedlungsstraße 3"
+        },
+        {
+          "kind": "postal_city",
+          "start": 206,
+          "end": 221,
+          "value": "9813 Möllbrücke"
+        },
+        {
+          "kind": "iban",
+          "start": 272,
+          "end": 296,
+          "value": "AT61 1904 3002 3457 3201"
+        },
+        {
+          "kind": "name",
+          "start": 306,
+          "end": 321,
+          "value": "Matthias Ortner"
+        },
+        {
+          "kind": "phone",
+          "start": 323,
+          "end": 336,
+          "value": "04762 5500 21"
+        },
+        {
+          "kind": "org",
+          "start": 398,
+          "end": 432,
+          "value": "Bezirksgericht Spittal an der Drau"
+        },
+        {
+          "kind": "postal_city",
+          "start": 434,
+          "end": 458,
+          "value": "9800 Spittal an der Drau"
+        },
+        {
+          "kind": "org",
+          "start": 476,
+          "end": 495,
+          "value": "Standesamt Dr. Kugi"
+        },
+        {
+          "kind": "street",
+          "start": 497,
+          "end": 508,
+          "value": "Burgplatz 2"
+        }
+      ]
+    },
+    {
+      "id": "a_schule_29",
+      "text": "Volksschule St. Johann im Pongau\nSchulstraße 5, 5600 St. Johann im Pongau\n\nLiebe Eltern,\nam 14. Dezember 2026 findet die Weihnachtsfeier statt. Anmeldung bei Klassenlehrerin Maria Brandstätter oder Direktor Franz de la Rosa.\nFür Lena und Jonas Mayr liegt noch keine Zusage vor.\nRückmeldung bis Freitag an volksschule@beispiel.invalid.\nFreundliche Grüße, Direktor de la Rosa\nElternverein: Elternverein VS St. Johann, Obfrau Petra Wieser; Spende von Bäckerei Gruber e.U.",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 0,
+          "end": 32,
+          "value": "Volksschule St. Johann im Pongau"
+        },
+        {
+          "kind": "street",
+          "start": 33,
+          "end": 46,
+          "value": "Schulstraße 5"
+        },
+        {
+          "kind": "postal_city",
+          "start": 48,
+          "end": 73,
+          "value": "5600 St. Johann im Pongau"
+        },
+        {
+          "kind": "date",
+          "start": 92,
+          "end": 109,
+          "value": "14. Dezember 2026"
+        },
+        {
+          "kind": "name",
+          "start": 174,
+          "end": 192,
+          "value": "Maria Brandstätter"
+        },
+        {
+          "kind": "name",
+          "start": 207,
+          "end": 223,
+          "value": "Franz de la Rosa"
+        },
+        {
+          "kind": "name",
+          "start": 229,
+          "end": 233,
+          "value": "Lena"
+        },
+        {
+          "kind": "name",
+          "start": 238,
+          "end": 248,
+          "value": "Jonas Mayr"
+        },
+        {
+          "kind": "email",
+          "start": 305,
+          "end": 333,
+          "value": "volksschule@beispiel.invalid"
+        },
+        {
+          "kind": "name",
+          "start": 363,
+          "end": 373,
+          "value": "de la Rosa"
+        },
+        {
+          "kind": "org",
+          "start": 388,
+          "end": 414,
+          "value": "Elternverein VS St. Johann"
+        },
+        {
+          "kind": "name",
+          "start": 423,
+          "end": 435,
+          "value": "Petra Wieser"
+        },
+        {
+          "kind": "org",
+          "start": 448,
+          "end": 468,
+          "value": "Bäckerei Gruber e.U."
+        }
+      ]
+    },
+    {
+      "id": "a_hv_30",
+      "text": "Verwaltungsabrechnung 2025\nHuber & Söhne KG (Gemeindeverwaltung), Mozartstraße 18, 4020 Linz\nObjekt: Gruberstraße 40, 4020 Linz\n\nEigentümer Familie Wimmer: Nachzahlung 312,48 Euro\nEigentümer Vesna Radić: Guthaben 87,10 Euro\nHeizkosten verteilt nach dem Heizkostenabrechnungsgesetz.\nAufzugswartung durch LiftTec Österreich GmbH, 1.140,00 Euro.\nErstellt am 28.02.2026 von Sandra Huber, 0732 77 88 99\nVersicherung: Ostmark Haftpflicht AG; Reinigung: Glanz Reinigung e.U.; Garten: Grünraum Gartenbau GmbH",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 27,
+          "end": 43,
+          "value": "Huber & Söhne KG"
+        },
+        {
+          "kind": "street",
+          "start": 66,
+          "end": 81,
+          "value": "Mozartstraße 18"
+        },
+        {
+          "kind": "postal_city",
+          "start": 83,
+          "end": 92,
+          "value": "4020 Linz"
+        },
+        {
+          "kind": "street",
+          "start": 101,
+          "end": 116,
+          "value": "Gruberstraße 40"
+        },
+        {
+          "kind": "postal_city",
+          "start": 118,
+          "end": 127,
+          "value": "4020 Linz"
+        },
+        {
+          "kind": "name",
+          "start": 148,
+          "end": 154,
+          "value": "Wimmer"
+        },
+        {
+          "kind": "name",
+          "start": 191,
+          "end": 202,
+          "value": "Vesna Radić"
+        },
+        {
+          "kind": "org",
+          "start": 303,
+          "end": 326,
+          "value": "LiftTec Österreich GmbH"
+        },
+        {
+          "kind": "date",
+          "start": 355,
+          "end": 365,
+          "value": "28.02.2026"
+        },
+        {
+          "kind": "name",
+          "start": 370,
+          "end": 382,
+          "value": "Sandra Huber"
+        },
+        {
+          "kind": "phone",
+          "start": 384,
+          "end": 397,
+          "value": "0732 77 88 99"
+        },
+        {
+          "kind": "org",
+          "start": 412,
+          "end": 434,
+          "value": "Ostmark Haftpflicht AG"
+        },
+        {
+          "kind": "org",
+          "start": 447,
+          "end": 467,
+          "value": "Glanz Reinigung e.U."
+        },
+        {
+          "kind": "org",
+          "start": 477,
+          "end": 500,
+          "value": "Grünraum Gartenbau GmbH"
+        }
+      ]
+    },
+    {
+      "id": "b_mail_wohnung",
+      "text": "Von: Tim Berger <tim.berger@example.com>\nAn: Svetlana Petrowa <s.petrowa@example.de>\nCc: Gemeindeverwaltung Sommer & Söhne GmbH\nDatum: 12.03.2026\nBetreff: Wohnung Lindenallee 14, 2. OG in 28195 Bremen\n\nHallo Frau Petrowa,\n\ndie Übergabe ist für den 30. April 2026 geplant. Herr Sommer von der Gemeindeverwaltung Sommer & Söhne GmbH bringt die Schlüssel mit. Bitte schicken Sie die Kaution an die Sparkasse Weserbogen, IBAN DE89 3704 0044 0532 0130 00.\nDie alte Adresse war Hafenstr. 3, 28217 Bremen. Raum 204 im Keller bleibt leer.\n\nGruß\nTim",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 5,
+          "end": 15,
+          "value": "Tim Berger"
+        },
+        {
+          "kind": "email",
+          "start": 17,
+          "end": 39,
+          "value": "tim.berger@example.com"
+        },
+        {
+          "kind": "name",
+          "start": 45,
+          "end": 61,
+          "value": "Svetlana Petrowa"
+        },
+        {
+          "kind": "email",
+          "start": 63,
+          "end": 83,
+          "value": "s.petrowa@example.de"
+        },
+        {
+          "kind": "org",
+          "start": 89,
+          "end": 127,
+          "value": "Gemeindeverwaltung Sommer & Söhne GmbH"
+        },
+        {
+          "kind": "date",
+          "start": 135,
+          "end": 145,
+          "value": "12.03.2026"
+        },
+        {
+          "kind": "street",
+          "start": 163,
+          "end": 184,
+          "value": "Lindenallee 14, 2. OG"
+        },
+        {
+          "kind": "postal_city",
+          "start": 188,
+          "end": 200,
+          "value": "28195 Bremen"
+        },
+        {
+          "kind": "name",
+          "start": 213,
+          "end": 220,
+          "value": "Petrowa"
+        },
+        {
+          "kind": "date",
+          "start": 248,
+          "end": 262,
+          "value": "30. April 2026"
+        },
+        {
+          "kind": "name",
+          "start": 277,
+          "end": 283,
+          "value": "Sommer"
+        },
+        {
+          "kind": "org",
+          "start": 292,
+          "end": 330,
+          "value": "Gemeindeverwaltung Sommer & Söhne GmbH"
+        },
+        {
+          "kind": "org",
+          "start": 395,
+          "end": 415,
+          "value": "Sparkasse Weserbogen"
+        },
+        {
+          "kind": "iban",
+          "start": 422,
+          "end": 449,
+          "value": "DE89 3704 0044 0532 0130 00"
+        },
+        {
+          "kind": "street",
+          "start": 472,
+          "end": 483,
+          "value": "Hafenstr. 3"
+        },
+        {
+          "kind": "postal_city",
+          "start": 485,
+          "end": 497,
+          "value": "28217 Bremen"
+        },
+        {
+          "kind": "name",
+          "start": 537,
+          "end": 540,
+          "value": "Tim"
+        }
+      ]
+    },
+    {
+      "id": "b_chat_kollegen",
+      "text": "[09:12] Jule: hab mit frau yilmaz telefoniert, sie will den termin verschieben\n[09:13] Basti: wann denn? wir haben am 05.05.2026 schon Tischlerei Vogel im haus\n[09:14] Jule: sie sagt der Vogel kommt eh erst nach 10\n[09:15] Basti: ok. ihre nummer ist 0171 5550123, oder?\n[09:15] Jule: ja, und die adresse Gartenweg 9 in 50667 Köln\n[09:16] Basti: top, sag Dr. Lange bescheid, der sitzt in der Praxis Dr. Lange & Kollegen\n[09:17] Jule: mach ich, kapitel 5 vom handbuch passt dazu\n[09:18] Basti: und die rechnung geht an Hoffmann Bürotechnik GmbH, Industriestr. 9, 50829 Köln",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 8,
+          "end": 12,
+          "value": "Jule"
+        },
+        {
+          "kind": "name",
+          "start": 27,
+          "end": 33,
+          "value": "yilmaz"
+        },
+        {
+          "kind": "name",
+          "start": 87,
+          "end": 92,
+          "value": "Basti"
+        },
+        {
+          "kind": "date",
+          "start": 118,
+          "end": 128,
+          "value": "05.05.2026"
+        },
+        {
+          "kind": "org",
+          "start": 135,
+          "end": 151,
+          "value": "Tischlerei Vogel"
+        },
+        {
+          "kind": "name",
+          "start": 168,
+          "end": 172,
+          "value": "Jule"
+        },
+        {
+          "kind": "name",
+          "start": 187,
+          "end": 192,
+          "value": "Vogel"
+        },
+        {
+          "kind": "name",
+          "start": 223,
+          "end": 228,
+          "value": "Basti"
+        },
+        {
+          "kind": "phone",
+          "start": 250,
+          "end": 262,
+          "value": "0171 5550123"
+        },
+        {
+          "kind": "name",
+          "start": 278,
+          "end": 282,
+          "value": "Jule"
+        },
+        {
+          "kind": "street",
+          "start": 304,
+          "end": 315,
+          "value": "Gartenweg 9"
+        },
+        {
+          "kind": "postal_city",
+          "start": 319,
+          "end": 329,
+          "value": "50667 Köln"
+        },
+        {
+          "kind": "name",
+          "start": 338,
+          "end": 343,
+          "value": "Basti"
+        },
+        {
+          "kind": "name",
+          "start": 358,
+          "end": 363,
+          "value": "Lange"
+        },
+        {
+          "kind": "org",
+          "start": 391,
+          "end": 418,
+          "value": "Praxis Dr. Lange & Kollegen"
+        },
+        {
+          "kind": "name",
+          "start": 427,
+          "end": 431,
+          "value": "Jule"
+        },
+        {
+          "kind": "name",
+          "start": 485,
+          "end": 490,
+          "value": "Basti"
+        },
+        {
+          "kind": "org",
+          "start": 517,
+          "end": 542,
+          "value": "Hoffmann Bürotechnik GmbH"
+        },
+        {
+          "kind": "street",
+          "start": 544,
+          "end": 559,
+          "value": "Industriestr. 9"
+        },
+        {
+          "kind": "postal_city",
+          "start": 561,
+          "end": 571,
+          "value": "50829 Köln"
+        }
+      ]
+    },
+    {
+      "id": "b_kundenservice_1",
+      "text": "Gesprächsnotiz Kundenservice, 02.02.2026\nAnrufer: Herr Mehmet Öztürk, Kd-Nr 448812\nAnliegen: Rechnung falsch, wohnt laut Vertrag Kantstraße 21, 10625 Berlin, will aber Lieferung an Rungestr. 5, 10179 Berlin.\nHat Mail an m.oeztuerk@example.com gewünscht.\nRückruf unter 030 5550177 am 04.02.2026.\nBearbeiter: P. Wolf, Stadtwerke Havelland GmbH\nHinweis: Zähler steht an der Hauptstraße, kein Zugang über Gleis 3.\nAlternativadresse Arbeitgeber: Bäckerei Krämer, Turmstr. 17, 10559 Berlin.",
+      "expected": [
+        {
+          "kind": "date",
+          "start": 30,
+          "end": 40,
+          "value": "02.02.2026"
+        },
+        {
+          "kind": "name",
+          "start": 55,
+          "end": 68,
+          "value": "Mehmet Öztürk"
+        },
+        {
+          "kind": "street",
+          "start": 129,
+          "end": 142,
+          "value": "Kantstraße 21"
+        },
+        {
+          "kind": "postal_city",
+          "start": 144,
+          "end": 156,
+          "value": "10625 Berlin"
+        },
+        {
+          "kind": "street",
+          "start": 181,
+          "end": 192,
+          "value": "Rungestr. 5"
+        },
+        {
+          "kind": "postal_city",
+          "start": 194,
+          "end": 206,
+          "value": "10179 Berlin"
+        },
+        {
+          "kind": "email",
+          "start": 220,
+          "end": 242,
+          "value": "m.oeztuerk@example.com"
+        },
+        {
+          "kind": "phone",
+          "start": 268,
+          "end": 279,
+          "value": "030 5550177"
+        },
+        {
+          "kind": "date",
+          "start": 283,
+          "end": 293,
+          "value": "04.02.2026"
+        },
+        {
+          "kind": "name",
+          "start": 307,
+          "end": 314,
+          "value": "P. Wolf"
+        },
+        {
+          "kind": "org",
+          "start": 316,
+          "end": 341,
+          "value": "Stadtwerke Havelland GmbH"
+        },
+        {
+          "kind": "org",
+          "start": 441,
+          "end": 456,
+          "value": "Bäckerei Krämer"
+        },
+        {
+          "kind": "street",
+          "start": 458,
+          "end": 469,
+          "value": "Turmstr. 17"
+        },
+        {
+          "kind": "postal_city",
+          "start": 471,
+          "end": 483,
+          "value": "10559 Berlin"
+        }
+      ]
+    },
+    {
+      "id": "b_aktennotiz_jobcenter",
+      "text": "Aktennotiz\nBetrifft: Kowalski, Anna, geb. 14.07.1988\nVorsprache im Jobcenter Bremen-Nord am 18.09.2025.\nFrau Kowalski lebt mit Sohn Jakub in Vegesacker Str. 40, 28757 Bremen.\nSachbearbeiter: Herr Hartmut Schmied. Weiterleitung an den Verein Neue Wege e.V..\nParagraf 7 geprüft, kein Anspruch auf Mehrbedarf. Termin bei Frau Nowak vereinbart.\nBeratung zusätzlich durch Caritas Beratungsstelle Bremen, Findorffstr. 12, 28215 Bremen.",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 21,
+          "end": 35,
+          "value": "Kowalski, Anna"
+        },
+        {
+          "kind": "date",
+          "start": 42,
+          "end": 52,
+          "value": "14.07.1988"
+        },
+        {
+          "kind": "org",
+          "start": 67,
+          "end": 88,
+          "value": "Jobcenter Bremen-Nord"
+        },
+        {
+          "kind": "date",
+          "start": 92,
+          "end": 102,
+          "value": "18.09.2025"
+        },
+        {
+          "kind": "name",
+          "start": 109,
+          "end": 117,
+          "value": "Kowalski"
+        },
+        {
+          "kind": "name",
+          "start": 132,
+          "end": 137,
+          "value": "Jakub"
+        },
+        {
+          "kind": "street",
+          "start": 141,
+          "end": 159,
+          "value": "Vegesacker Str. 40"
+        },
+        {
+          "kind": "postal_city",
+          "start": 161,
+          "end": 173,
+          "value": "28757 Bremen"
+        },
+        {
+          "kind": "name",
+          "start": 196,
+          "end": 211,
+          "value": "Hartmut Schmied"
+        },
+        {
+          "kind": "org",
+          "start": 234,
+          "end": 255,
+          "value": "Verein Neue Wege e.V."
+        },
+        {
+          "kind": "name",
+          "start": 323,
+          "end": 328,
+          "value": "Nowak"
+        },
+        {
+          "kind": "org",
+          "start": 367,
+          "end": 397,
+          "value": "Caritas Beratungsstelle Bremen"
+        },
+        {
+          "kind": "street",
+          "start": 399,
+          "end": 414,
+          "value": "Findorffstr. 12"
+        },
+        {
+          "kind": "postal_city",
+          "start": 416,
+          "end": 428,
+          "value": "28215 Bremen"
+        }
+      ]
+    },
+    {
+      "id": "b_lebenslauf_1",
+      "text": "Lebenslauf (Auszug)\nNguyen Thi Lan\nSchillerstraße 88, 04109 Leipzig\nTel. +49 341 5550166, lan.nguyen@example.de\n\n2019 bis 2022: Ausbildung bei der Bäckerei Krämer in Leipzig\n2022 bis heute: Büroleiterin, Nordlicht Logistik GmbH & Co. KG\nPraktikum 2018: Universitätsklinikum Leipzig\nReferenz: Dr. Matthias Zu Eltz, Tel. 0341 5550102\nStudium: Hochschule für Wirtschaft Leipzig, Stipendium der Stiftung Lernen Heute\nVorherige Adresse: Karl-Heine-Str. 5, 04229 Leipzig",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 20,
+          "end": 34,
+          "value": "Nguyen Thi Lan"
+        },
+        {
+          "kind": "street",
+          "start": 35,
+          "end": 52,
+          "value": "Schillerstraße 88"
+        },
+        {
+          "kind": "postal_city",
+          "start": 54,
+          "end": 67,
+          "value": "04109 Leipzig"
+        },
+        {
+          "kind": "phone",
+          "start": 73,
+          "end": 88,
+          "value": "+49 341 5550166"
+        },
+        {
+          "kind": "email",
+          "start": 90,
+          "end": 111,
+          "value": "lan.nguyen@example.de"
+        },
+        {
+          "kind": "org",
+          "start": 147,
+          "end": 162,
+          "value": "Bäckerei Krämer"
+        },
+        {
+          "kind": "org",
+          "start": 204,
+          "end": 236,
+          "value": "Nordlicht Logistik GmbH & Co. KG"
+        },
+        {
+          "kind": "org",
+          "start": 253,
+          "end": 281,
+          "value": "Universitätsklinikum Leipzig"
+        },
+        {
+          "kind": "name",
+          "start": 296,
+          "end": 312,
+          "value": "Matthias Zu Eltz"
+        },
+        {
+          "kind": "phone",
+          "start": 319,
+          "end": 331,
+          "value": "0341 5550102"
+        },
+        {
+          "kind": "org",
+          "start": 341,
+          "end": 374,
+          "value": "Hochschule für Wirtschaft Leipzig"
+        },
+        {
+          "kind": "org",
+          "start": 391,
+          "end": 412,
+          "value": "Stiftung Lernen Heute"
+        },
+        {
+          "kind": "street",
+          "start": 432,
+          "end": 449,
+          "value": "Karl-Heine-Str. 5"
+        },
+        {
+          "kind": "postal_city",
+          "start": 451,
+          "end": 464,
+          "value": "04229 Leipzig"
+        }
+      ]
+    },
+    {
+      "id": "b_zeugnis_1",
+      "text": "Arbeitszeugnis\nHerr Dominik van der Heyden, geboren am 03.11.1990, war vom 01.04.2018 bis zum 31.12.2024 bei der Maschinenbau Brandt AG in 70173 Stuttgart beschäftigt.\nHerr van der Heyden erledigte seine Aufgaben stets zu unserer vollsten Zufriedenheit.\nEr verlässt uns auf eigenen Wunsch. Wir danken ihm und wünschen alles Gute.\nStuttgart, den 31. Dezember 2024\nIngrid Brandt, Geschäftsführerin\nMaschinenbau Brandt AG, Königsstraße 120\nNeuer Arbeitgeber laut Herrn van der Heyden: Technik Holm GmbH, Heilbronner Str. 4, 70191 Stuttgart.",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 20,
+          "end": 42,
+          "value": "Dominik van der Heyden"
+        },
+        {
+          "kind": "date",
+          "start": 55,
+          "end": 65,
+          "value": "03.11.1990"
+        },
+        {
+          "kind": "date",
+          "start": 75,
+          "end": 85,
+          "value": "01.04.2018"
+        },
+        {
+          "kind": "date",
+          "start": 94,
+          "end": 104,
+          "value": "31.12.2024"
+        },
+        {
+          "kind": "org",
+          "start": 113,
+          "end": 135,
+          "value": "Maschinenbau Brandt AG"
+        },
+        {
+          "kind": "postal_city",
+          "start": 139,
+          "end": 154,
+          "value": "70173 Stuttgart"
+        },
+        {
+          "kind": "name",
+          "start": 173,
+          "end": 187,
+          "value": "van der Heyden"
+        },
+        {
+          "kind": "date",
+          "start": 345,
+          "end": 362,
+          "value": "31. Dezember 2024"
+        },
+        {
+          "kind": "name",
+          "start": 363,
+          "end": 376,
+          "value": "Ingrid Brandt"
+        },
+        {
+          "kind": "org",
+          "start": 396,
+          "end": 418,
+          "value": "Maschinenbau Brandt AG"
+        },
+        {
+          "kind": "street",
+          "start": 420,
+          "end": 436,
+          "value": "Königsstraße 120"
+        },
+        {
+          "kind": "name",
+          "start": 466,
+          "end": 480,
+          "value": "van der Heyden"
+        },
+        {
+          "kind": "org",
+          "start": 482,
+          "end": 499,
+          "value": "Technik Holm GmbH"
+        },
+        {
+          "kind": "street",
+          "start": 501,
+          "end": 519,
+          "value": "Heilbronner Str. 4"
+        },
+        {
+          "kind": "postal_city",
+          "start": 521,
+          "end": 536,
+          "value": "70191 Stuttgart"
+        }
+      ]
+    },
+    {
+      "id": "b_angebot_dach",
+      "text": "ANGEBOT Nr. 2026-117\nDachdeckerei Schneider & Sohn\nAm Mühlenfeld 6, 31134 Hildesheim\n\nKunde: Familie Abdelrahman, Birkenweg 17, 31137 Hildesheim\nAnsprechpartner: Karim Abdelrahman, 0176 5550141\nPosition 1: Dachziegel Modell Rubin, 120 m2, 4.800 EUR\nPosition 2: Gerüst, 950 EUR\nGültig bis 30.06.2026. Bei Rückfragen fragen Sie nach Herrn Schneider.",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 21,
+          "end": 50,
+          "value": "Dachdeckerei Schneider & Sohn"
+        },
+        {
+          "kind": "street",
+          "start": 51,
+          "end": 66,
+          "value": "Am Mühlenfeld 6"
+        },
+        {
+          "kind": "postal_city",
+          "start": 68,
+          "end": 84,
+          "value": "31134 Hildesheim"
+        },
+        {
+          "kind": "name",
+          "start": 101,
+          "end": 112,
+          "value": "Abdelrahman"
+        },
+        {
+          "kind": "street",
+          "start": 114,
+          "end": 126,
+          "value": "Birkenweg 17"
+        },
+        {
+          "kind": "postal_city",
+          "start": 128,
+          "end": 144,
+          "value": "31137 Hildesheim"
+        },
+        {
+          "kind": "name",
+          "start": 162,
+          "end": 179,
+          "value": "Karim Abdelrahman"
+        },
+        {
+          "kind": "phone",
+          "start": 181,
+          "end": 193,
+          "value": "0176 5550141"
+        },
+        {
+          "kind": "date",
+          "start": 288,
+          "end": 298,
+          "value": "30.06.2026"
+        },
+        {
+          "kind": "name",
+          "start": 337,
+          "end": 346,
+          "value": "Schneider"
+        }
+      ]
+    },
+    {
+      "id": "b_lieferschein",
+      "text": "LIEFERSCHEIN 90321\nAbsender: Getränke Wiesner OHG, Industriering 4, D-93047 Regensburg\nEmpfänger: Gasthaus Zum Hirschen, z. H. Franz Obermaier\nMarktplatz 2, 93049 Regensburg\nLieferdatum: 21.08.2026\n20 Kisten Bier, 5 Fass Radler\nFahrer: Lukas Wolf, angenommen von F. Obermaier\nRechnungsadresse: Brauerei Wiesner KG, Hopfengasse 1, 93051 Regensburg",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 29,
+          "end": 49,
+          "value": "Getränke Wiesner OHG"
+        },
+        {
+          "kind": "street",
+          "start": 51,
+          "end": 66,
+          "value": "Industriering 4"
+        },
+        {
+          "kind": "postal_city",
+          "start": 68,
+          "end": 86,
+          "value": "D-93047 Regensburg"
+        },
+        {
+          "kind": "org",
+          "start": 98,
+          "end": 119,
+          "value": "Gasthaus Zum Hirschen"
+        },
+        {
+          "kind": "name",
+          "start": 127,
+          "end": 142,
+          "value": "Franz Obermaier"
+        },
+        {
+          "kind": "street",
+          "start": 143,
+          "end": 155,
+          "value": "Marktplatz 2"
+        },
+        {
+          "kind": "postal_city",
+          "start": 157,
+          "end": 173,
+          "value": "93049 Regensburg"
+        },
+        {
+          "kind": "date",
+          "start": 187,
+          "end": 197,
+          "value": "21.08.2026"
+        },
+        {
+          "kind": "name",
+          "start": 236,
+          "end": 246,
+          "value": "Lukas Wolf"
+        },
+        {
+          "kind": "name",
+          "start": 263,
+          "end": 275,
+          "value": "F. Obermaier"
+        },
+        {
+          "kind": "org",
+          "start": 294,
+          "end": 313,
+          "value": "Brauerei Wiesner KG"
+        },
+        {
+          "kind": "street",
+          "start": 315,
+          "end": 328,
+          "value": "Hopfengasse 1"
+        },
+        {
+          "kind": "postal_city",
+          "start": 330,
+          "end": 346,
+          "value": "93051 Regensburg"
+        }
+      ]
+    },
+    {
+      "id": "b_elternbrief",
+      "text": "Gesamtschule Am Lindenpark\nSchulweg 1, 44135 Dortmund\n\nLiebe Eltern der Klasse 6b,\nam 10. Juni 2026 findet der Wandertag statt. Treffpunkt ist Gleis 3 am Hauptbahnhof.\nKlassenlehrerin ist Frau Mierzwa, Vertretung Herr Bohlen.\nBitte melden Sie Ihr Kind bei Krankheit unter 0231 5550188 ab.\nElternsprecherin: Sandra Kühn, elternrat@example.de\nMit freundlichen Grüßen, Thomas Brinkmann, Schulleiter",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 0,
+          "end": 26,
+          "value": "Gesamtschule Am Lindenpark"
+        },
+        {
+          "kind": "street",
+          "start": 27,
+          "end": 37,
+          "value": "Schulweg 1"
+        },
+        {
+          "kind": "postal_city",
+          "start": 39,
+          "end": 53,
+          "value": "44135 Dortmund"
+        },
+        {
+          "kind": "date",
+          "start": 86,
+          "end": 99,
+          "value": "10. Juni 2026"
+        },
+        {
+          "kind": "name",
+          "start": 193,
+          "end": 200,
+          "value": "Mierzwa"
+        },
+        {
+          "kind": "name",
+          "start": 218,
+          "end": 224,
+          "value": "Bohlen"
+        },
+        {
+          "kind": "phone",
+          "start": 272,
+          "end": 284,
+          "value": "0231 5550188"
+        },
+        {
+          "kind": "name",
+          "start": 307,
+          "end": 318,
+          "value": "Sandra Kühn"
+        },
+        {
+          "kind": "email",
+          "start": 320,
+          "end": 340,
+          "value": "elternrat@example.de"
+        },
+        {
+          "kind": "name",
+          "start": 366,
+          "end": 382,
+          "value": "Thomas Brinkmann"
+        }
+      ]
+    },
+    {
+      "id": "b_vereinsprotokoll",
+      "text": "Protokoll der Mitgliederversammlung\nTSV Grünwiesen 1908 e.V., 15.03.2026\nAnwesend: Peter Hoppe (1. Vorsitzender), Gül Aksoy, Rolf Dietz, Maria Grazia Conti\nTOP 1: Kassenbericht durch Aksoy. Konto bei der Volksbank Grünwiesen eG.\nTOP 2: Sanierung Vereinsheim, Sportplatzstr. 11, 82041 Oberhaching\nTOP 3: Ehrung von Wolf, Heinz für 50 Jahre.\nDer Wirt vom Sportheim, Uli, stiftet ein Fass.\nProtokoll: R. Dietz\nNächste Sitzung im Gasthof Alter Fritz, Dorfplatz 3, 82041 Oberhaching.",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 36,
+          "end": 60,
+          "value": "TSV Grünwiesen 1908 e.V."
+        },
+        {
+          "kind": "date",
+          "start": 62,
+          "end": 72,
+          "value": "15.03.2026"
+        },
+        {
+          "kind": "name",
+          "start": 83,
+          "end": 94,
+          "value": "Peter Hoppe"
+        },
+        {
+          "kind": "name",
+          "start": 114,
+          "end": 123,
+          "value": "Gül Aksoy"
+        },
+        {
+          "kind": "name",
+          "start": 125,
+          "end": 135,
+          "value": "Rolf Dietz"
+        },
+        {
+          "kind": "name",
+          "start": 137,
+          "end": 155,
+          "value": "Maria Grazia Conti"
+        },
+        {
+          "kind": "name",
+          "start": 183,
+          "end": 188,
+          "value": "Aksoy"
+        },
+        {
+          "kind": "org",
+          "start": 204,
+          "end": 227,
+          "value": "Volksbank Grünwiesen eG"
+        },
+        {
+          "kind": "street",
+          "start": 259,
+          "end": 276,
+          "value": "Sportplatzstr. 11"
+        },
+        {
+          "kind": "postal_city",
+          "start": 278,
+          "end": 295,
+          "value": "82041 Oberhaching"
+        },
+        {
+          "kind": "name",
+          "start": 314,
+          "end": 325,
+          "value": "Wolf, Heinz"
+        },
+        {
+          "kind": "name",
+          "start": 364,
+          "end": 367,
+          "value": "Uli"
+        },
+        {
+          "kind": "name",
+          "start": 398,
+          "end": 406,
+          "value": "R. Dietz"
+        },
+        {
+          "kind": "org",
+          "start": 426,
+          "end": 445,
+          "value": "Gasthof Alter Fritz"
+        },
+        {
+          "kind": "street",
+          "start": 447,
+          "end": 458,
+          "value": "Dorfplatz 3"
+        },
+        {
+          "kind": "postal_city",
+          "start": 460,
+          "end": 477,
+          "value": "82041 Oberhaching"
+        }
+      ]
+    },
+    {
+      "id": "b_kuendigung_1",
+      "text": "Hasan Çelik\nRoonstraße 33\n50674 Köln\n\nFitness-Studio Vital Plus GmbH\nHohenzollernring 70\n50672 Köln\n\nKöln, 01.10.2026\nKündigung meiner Mitgliedschaft Nr. 55120\nHiermit kündige ich fristgerecht zum nächstmöglichen Termin. Bitte bestätigen Sie an hasan.celik@example.com.\nMit freundlichen Grüßen\nH. Çelik",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 0,
+          "end": 11,
+          "value": "Hasan Çelik"
+        },
+        {
+          "kind": "street",
+          "start": 12,
+          "end": 25,
+          "value": "Roonstraße 33"
+        },
+        {
+          "kind": "postal_city",
+          "start": 26,
+          "end": 36,
+          "value": "50674 Köln"
+        },
+        {
+          "kind": "org",
+          "start": 38,
+          "end": 68,
+          "value": "Fitness-Studio Vital Plus GmbH"
+        },
+        {
+          "kind": "street",
+          "start": 69,
+          "end": 88,
+          "value": "Hohenzollernring 70"
+        },
+        {
+          "kind": "postal_city",
+          "start": 89,
+          "end": 99,
+          "value": "50672 Köln"
+        },
+        {
+          "kind": "date",
+          "start": 107,
+          "end": 117,
+          "value": "01.10.2026"
+        },
+        {
+          "kind": "email",
+          "start": 245,
+          "end": 268,
+          "value": "hasan.celik@example.com"
+        },
+        {
+          "kind": "name",
+          "start": 294,
+          "end": 302,
+          "value": "H. Çelik"
+        }
+      ]
+    },
+    {
+      "id": "b_mahnung",
+      "text": "2. MAHNUNG\nElektro Lehmann e.K.\nPostfach 1042, 99084 Erfurt\n\nAn Herrn Patrick Zimmermann\nAnger 22, 99084 Erfurt\n\nRechnung 4471 vom 11.05.2026 über 312,40 EUR ist noch offen.\nZahlen Sie bis 25.06.2026 auf IBAN DE89370400440532013000.\nSonst übergeben wir an die Inkasso Nord GmbH. Rückfragen an Frau Lehmann, 0361 5550133.",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 11,
+          "end": 31,
+          "value": "Elektro Lehmann e.K."
+        },
+        {
+          "kind": "street",
+          "start": 32,
+          "end": 45,
+          "value": "Postfach 1042"
+        },
+        {
+          "kind": "postal_city",
+          "start": 47,
+          "end": 59,
+          "value": "99084 Erfurt"
+        },
+        {
+          "kind": "name",
+          "start": 70,
+          "end": 88,
+          "value": "Patrick Zimmermann"
+        },
+        {
+          "kind": "street",
+          "start": 89,
+          "end": 97,
+          "value": "Anger 22"
+        },
+        {
+          "kind": "postal_city",
+          "start": 99,
+          "end": 111,
+          "value": "99084 Erfurt"
+        },
+        {
+          "kind": "date",
+          "start": 131,
+          "end": 141,
+          "value": "11.05.2026"
+        },
+        {
+          "kind": "date",
+          "start": 189,
+          "end": 199,
+          "value": "25.06.2026"
+        },
+        {
+          "kind": "iban",
+          "start": 209,
+          "end": 231,
+          "value": "DE89370400440532013000"
+        },
+        {
+          "kind": "org",
+          "start": 260,
+          "end": 277,
+          "value": "Inkasso Nord GmbH"
+        },
+        {
+          "kind": "name",
+          "start": 298,
+          "end": 305,
+          "value": "Lehmann"
+        },
+        {
+          "kind": "phone",
+          "start": 307,
+          "end": 319,
+          "value": "0361 5550133"
+        }
+      ]
+    },
+    {
+      "id": "b_ticket_1",
+      "text": "Ticket #88213 | Priorität: hoch | Status: offen\nErstellt: 09.01.2026 von Anke Roth (Autohaus Reimers GmbH)\nBetreff: Kunde kann Termin nicht buchen\nKunde: Reimers, Jan, jan.reimers@example.com\nBeschreibung: Fehlermeldung beim Buchen in der App ProTermin 3.2, Werkstatt Bahnhofstr. 8, 26122 Oldenburg.\nKommentar Marc: Cache gelöscht, ohne Erfolg.\nZugewiesen an: S. Ivanov\nWerkstattpartner: Reifen Schröder, Ofener Str. 31, 26121 Oldenburg.",
+      "expected": [
+        {
+          "kind": "date",
+          "start": 58,
+          "end": 68,
+          "value": "09.01.2026"
+        },
+        {
+          "kind": "name",
+          "start": 73,
+          "end": 82,
+          "value": "Anke Roth"
+        },
+        {
+          "kind": "org",
+          "start": 84,
+          "end": 105,
+          "value": "Autohaus Reimers GmbH"
+        },
+        {
+          "kind": "name",
+          "start": 154,
+          "end": 166,
+          "value": "Reimers, Jan"
+        },
+        {
+          "kind": "email",
+          "start": 168,
+          "end": 191,
+          "value": "jan.reimers@example.com"
+        },
+        {
+          "kind": "street",
+          "start": 268,
+          "end": 281,
+          "value": "Bahnhofstr. 8"
+        },
+        {
+          "kind": "postal_city",
+          "start": 283,
+          "end": 298,
+          "value": "26122 Oldenburg"
+        },
+        {
+          "kind": "name",
+          "start": 310,
+          "end": 314,
+          "value": "Marc"
+        },
+        {
+          "kind": "name",
+          "start": 360,
+          "end": 369,
+          "value": "S. Ivanov"
+        },
+        {
+          "kind": "org",
+          "start": 388,
+          "end": 403,
+          "value": "Reifen Schröder"
+        },
+        {
+          "kind": "street",
+          "start": 405,
+          "end": 419,
+          "value": "Ofener Str. 31"
+        },
+        {
+          "kind": "postal_city",
+          "start": 421,
+          "end": 436,
+          "value": "26121 Oldenburg"
+        }
+      ]
+    },
+    {
+      "id": "b_ticket_2",
+      "text": "#4402 neuer kunde tel\nanrufer: frau schulz von Pflegedienst Sonnenschein\nsagt drucker im büro Ahornstr. 5 38100 Braunschweig geht nicht\nruf zurück 0531 5550144\nwollte erst mit herrn lange sprechen der ist aber bis 20.07.2026 weg\nhab ihr Tanja gegeben\nraum 204 hat auch kein wlan",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 31,
+          "end": 42,
+          "value": "frau schulz"
+        },
+        {
+          "kind": "org",
+          "start": 47,
+          "end": 72,
+          "value": "Pflegedienst Sonnenschein"
+        },
+        {
+          "kind": "street",
+          "start": 94,
+          "end": 105,
+          "value": "Ahornstr. 5"
+        },
+        {
+          "kind": "postal_city",
+          "start": 106,
+          "end": 124,
+          "value": "38100 Braunschweig"
+        },
+        {
+          "kind": "phone",
+          "start": 147,
+          "end": 159,
+          "value": "0531 5550144"
+        },
+        {
+          "kind": "name",
+          "start": 176,
+          "end": 187,
+          "value": "herrn lange"
+        },
+        {
+          "kind": "date",
+          "start": 214,
+          "end": 224,
+          "value": "20.07.2026"
+        },
+        {
+          "kind": "name",
+          "start": 237,
+          "end": 242,
+          "value": "Tanja"
+        }
+      ]
+    },
+    {
+      "id": "b_mail_verlauf",
+      "text": "Von: Oksana Kovalenko <o.kovalenko@example.com>\nAn: Dr. Jens Hoffmann <j.hoffmann@example.de>\nDatum: 07.04.2026\n\nSehr geehrter Herr Dr. Hoffmann,\nanbei die Unterlagen für die Beratungsstelle Hoffmann & Partner.\n\n-----Ursprüngliche Nachricht-----\nVon: Jens Hoffmann <j.hoffmann@example.de>\nAn: Oksana Kovalenko\nBitte senden Sie die Vollmacht an Goethestr. 19, 60313 Frankfurt.\nMandant: KOWALCZYK, ADAM",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 5,
+          "end": 21,
+          "value": "Oksana Kovalenko"
+        },
+        {
+          "kind": "email",
+          "start": 23,
+          "end": 46,
+          "value": "o.kovalenko@example.com"
+        },
+        {
+          "kind": "name",
+          "start": 56,
+          "end": 69,
+          "value": "Jens Hoffmann"
+        },
+        {
+          "kind": "email",
+          "start": 71,
+          "end": 92,
+          "value": "j.hoffmann@example.de"
+        },
+        {
+          "kind": "date",
+          "start": 101,
+          "end": 111,
+          "value": "07.04.2026"
+        },
+        {
+          "kind": "name",
+          "start": 136,
+          "end": 144,
+          "value": "Hoffmann"
+        },
+        {
+          "kind": "org",
+          "start": 175,
+          "end": 209,
+          "value": "Beratungsstelle Hoffmann & Partner"
+        },
+        {
+          "kind": "name",
+          "start": 251,
+          "end": 264,
+          "value": "Jens Hoffmann"
+        },
+        {
+          "kind": "email",
+          "start": 266,
+          "end": 287,
+          "value": "j.hoffmann@example.de"
+        },
+        {
+          "kind": "name",
+          "start": 293,
+          "end": 309,
+          "value": "Oksana Kovalenko"
+        },
+        {
+          "kind": "street",
+          "start": 344,
+          "end": 357,
+          "value": "Goethestr. 19"
+        },
+        {
+          "kind": "postal_city",
+          "start": 359,
+          "end": 374,
+          "value": "60313 Frankfurt"
+        },
+        {
+          "kind": "name",
+          "start": 385,
+          "end": 400,
+          "value": "KOWALCZYK, ADAM"
+        }
+      ]
+    },
+    {
+      "id": "b_whatsapp_familie",
+      "text": "[18:02] Mama: hat jemand Opa Karl angerufen? er ist ab 14.08.2026 in der Rehaklinik Bad Wiessee\n[18:04] Leon: ich ruf an, nummer ist +49 8022 5550150\n[18:05] Mama: schick die post an Seestr. 6, 83707 Bad Wiessee\n[18:06] Nele: ich hol Tante Ayşe vom bahnhof ab, gleis 3\n[18:07] Leon: ok, Sommer-opa fährt mit\n[18:09] Mama: die AOK Bayern zahlt nur bei Antrag, Reisebüro Sonnenklar hat Formular",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 29,
+          "end": 33,
+          "value": "Karl"
+        },
+        {
+          "kind": "date",
+          "start": 55,
+          "end": 65,
+          "value": "14.08.2026"
+        },
+        {
+          "kind": "org",
+          "start": 73,
+          "end": 95,
+          "value": "Rehaklinik Bad Wiessee"
+        },
+        {
+          "kind": "name",
+          "start": 104,
+          "end": 108,
+          "value": "Leon"
+        },
+        {
+          "kind": "phone",
+          "start": 133,
+          "end": 149,
+          "value": "+49 8022 5550150"
+        },
+        {
+          "kind": "street",
+          "start": 183,
+          "end": 192,
+          "value": "Seestr. 6"
+        },
+        {
+          "kind": "postal_city",
+          "start": 194,
+          "end": 211,
+          "value": "83707 Bad Wiessee"
+        },
+        {
+          "kind": "name",
+          "start": 220,
+          "end": 224,
+          "value": "Nele"
+        },
+        {
+          "kind": "name",
+          "start": 240,
+          "end": 244,
+          "value": "Ayşe"
+        },
+        {
+          "kind": "name",
+          "start": 277,
+          "end": 281,
+          "value": "Leon"
+        },
+        {
+          "kind": "name",
+          "start": 287,
+          "end": 293,
+          "value": "Sommer"
+        },
+        {
+          "kind": "org",
+          "start": 326,
+          "end": 336,
+          "value": "AOK Bayern"
+        },
+        {
+          "kind": "org",
+          "start": 359,
+          "end": 379,
+          "value": "Reisebüro Sonnenklar"
+        }
+      ]
+    },
+    {
+      "id": "b_handwerker_mail",
+      "text": "Von: Wojciech Zielinski <w.zielinski@example.com>\nAn: Katrin Vogel <k.vogel@example.de>\nBetreff: Badsanierung\n\nGuten Tag Frau Vogel,\nwir starten am 02.11.2026 in der Dorfstr. 15a in 24103 Kiel.\nFliesen kommen von Fliesen-Mertens GmbH.\nWenn Herr Mertens liefert, sind wir Freitag fertig.\nViele Grüße\nWojciech / Sanitär Zielinski",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 5,
+          "end": 23,
+          "value": "Wojciech Zielinski"
+        },
+        {
+          "kind": "email",
+          "start": 25,
+          "end": 48,
+          "value": "w.zielinski@example.com"
+        },
+        {
+          "kind": "name",
+          "start": 54,
+          "end": 66,
+          "value": "Katrin Vogel"
+        },
+        {
+          "kind": "email",
+          "start": 68,
+          "end": 86,
+          "value": "k.vogel@example.de"
+        },
+        {
+          "kind": "name",
+          "start": 126,
+          "end": 131,
+          "value": "Vogel"
+        },
+        {
+          "kind": "date",
+          "start": 148,
+          "end": 158,
+          "value": "02.11.2026"
+        },
+        {
+          "kind": "street",
+          "start": 166,
+          "end": 178,
+          "value": "Dorfstr. 15a"
+        },
+        {
+          "kind": "postal_city",
+          "start": 182,
+          "end": 192,
+          "value": "24103 Kiel"
+        },
+        {
+          "kind": "org",
+          "start": 213,
+          "end": 233,
+          "value": "Fliesen-Mertens GmbH"
+        },
+        {
+          "kind": "name",
+          "start": 245,
+          "end": 252,
+          "value": "Mertens"
+        },
+        {
+          "kind": "name",
+          "start": 299,
+          "end": 307,
+          "value": "Wojciech"
+        },
+        {
+          "kind": "org",
+          "start": 310,
+          "end": 327,
+          "value": "Sanitär Zielinski"
+        }
+      ]
+    },
+    {
+      "id": "b_kundenservice_2",
+      "text": "kunde: Hoang Minh Duc aus 90402 Nürnberg, Königstr. 45\nwill vertrag bei Funkwelle Nord Mobilfunk GmbH kündigen\nhat nummer 0911 5550166 angegeben, mail duc.hoang@example.com\nich: ruf frau böhm an, die macht rückgewinnung\ner sagt, seit 10.12.2025 kein netz in der Südstadt\nNotiz: Duc ist sauer, bitte freundlich",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 7,
+          "end": 21,
+          "value": "Hoang Minh Duc"
+        },
+        {
+          "kind": "postal_city",
+          "start": 26,
+          "end": 40,
+          "value": "90402 Nürnberg"
+        },
+        {
+          "kind": "street",
+          "start": 42,
+          "end": 54,
+          "value": "Königstr. 45"
+        },
+        {
+          "kind": "org",
+          "start": 72,
+          "end": 101,
+          "value": "Funkwelle Nord Mobilfunk GmbH"
+        },
+        {
+          "kind": "phone",
+          "start": 122,
+          "end": 134,
+          "value": "0911 5550166"
+        },
+        {
+          "kind": "email",
+          "start": 151,
+          "end": 172,
+          "value": "duc.hoang@example.com"
+        },
+        {
+          "kind": "name",
+          "start": 182,
+          "end": 191,
+          "value": "frau böhm"
+        },
+        {
+          "kind": "date",
+          "start": 234,
+          "end": 244,
+          "value": "10.12.2025"
+        },
+        {
+          "kind": "name",
+          "start": 278,
+          "end": 281,
+          "value": "Duc"
+        }
+      ]
+    },
+    {
+      "id": "b_zeugnis_2",
+      "text": "Zwischenzeugnis\nFrau Fatma Yıldız ist seit dem 15.02.2020 als Pflegefachkraft im Seniorenzentrum Rosengarten, Rosenstr. 2, 45127 Essen tätig.\nFrau Yıldız führte die Station 3 verantwortungsvoll und freundlich.\nIhre Vorgesetzte war Petra Wunderlich.\nEssen, 28.02.2026\ngez. Dr. Albrecht zu Stolberg, Heimleitung",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 21,
+          "end": 33,
+          "value": "Fatma Yıldız"
+        },
+        {
+          "kind": "date",
+          "start": 47,
+          "end": 57,
+          "value": "15.02.2020"
+        },
+        {
+          "kind": "org",
+          "start": 81,
+          "end": 108,
+          "value": "Seniorenzentrum Rosengarten"
+        },
+        {
+          "kind": "street",
+          "start": 110,
+          "end": 121,
+          "value": "Rosenstr. 2"
+        },
+        {
+          "kind": "postal_city",
+          "start": 123,
+          "end": 134,
+          "value": "45127 Essen"
+        },
+        {
+          "kind": "name",
+          "start": 147,
+          "end": 153,
+          "value": "Yıldız"
+        },
+        {
+          "kind": "name",
+          "start": 231,
+          "end": 247,
+          "value": "Petra Wunderlich"
+        },
+        {
+          "kind": "date",
+          "start": 256,
+          "end": 266,
+          "value": "28.02.2026"
+        },
+        {
+          "kind": "name",
+          "start": 276,
+          "end": 296,
+          "value": "Albrecht zu Stolberg"
+        }
+      ]
+    },
+    {
+      "id": "b_vereinsliste",
+      "text": "Teilnehmerliste Kegelabend, Kegelclub Alle Neune e.V.\nSchulz, Petra | Bergstr. 12 | 35390 Gießen\nMÜLLER, HANS | Lahnweg 3 | 35392 Gießen\nBauer, Ilse | Am Alten Bach 7 | 35398 Gießen\nFischer, Jörg | Nordanlage 14, 3. OG | 35390 Gießen\nKasse führt Hans. Treffpunkt: Gaststätte an der Marktstraße.\nDatum: 06.09.2026",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 28,
+          "end": 53,
+          "value": "Kegelclub Alle Neune e.V."
+        },
+        {
+          "kind": "name",
+          "start": 54,
+          "end": 67,
+          "value": "Schulz, Petra"
+        },
+        {
+          "kind": "street",
+          "start": 70,
+          "end": 81,
+          "value": "Bergstr. 12"
+        },
+        {
+          "kind": "postal_city",
+          "start": 84,
+          "end": 96,
+          "value": "35390 Gießen"
+        },
+        {
+          "kind": "name",
+          "start": 97,
+          "end": 109,
+          "value": "MÜLLER, HANS"
+        },
+        {
+          "kind": "street",
+          "start": 112,
+          "end": 121,
+          "value": "Lahnweg 3"
+        },
+        {
+          "kind": "postal_city",
+          "start": 124,
+          "end": 136,
+          "value": "35392 Gießen"
+        },
+        {
+          "kind": "name",
+          "start": 137,
+          "end": 148,
+          "value": "Bauer, Ilse"
+        },
+        {
+          "kind": "street",
+          "start": 151,
+          "end": 166,
+          "value": "Am Alten Bach 7"
+        },
+        {
+          "kind": "postal_city",
+          "start": 169,
+          "end": 181,
+          "value": "35398 Gießen"
+        },
+        {
+          "kind": "name",
+          "start": 182,
+          "end": 195,
+          "value": "Fischer, Jörg"
+        },
+        {
+          "kind": "street",
+          "start": 198,
+          "end": 218,
+          "value": "Nordanlage 14, 3. OG"
+        },
+        {
+          "kind": "postal_city",
+          "start": 221,
+          "end": 233,
+          "value": "35390 Gießen"
+        },
+        {
+          "kind": "name",
+          "start": 246,
+          "end": 250,
+          "value": "Hans"
+        },
+        {
+          "kind": "date",
+          "start": 302,
+          "end": 312,
+          "value": "06.09.2026"
+        }
+      ]
+    },
+    {
+      "id": "b_mail_schule",
+      "text": "Von: Sabine Kruse <s.kruse@example.de>\nAn: sekretariat@beispiel.invalid\nBetreff: Entschuldigung Mia\n\nHallo,\nmeine Tochter Mia Kruse aus der 4a ist bis 13.03.2026 krank (Windpocken).\nBitte geben Sie Frau Brandstetter Bescheid.\nWir wohnen Eichenweg 4, 72070 Tübingen.\nLg\nS. Kruse\nGrundschule Am Neckar",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 5,
+          "end": 17,
+          "value": "Sabine Kruse"
+        },
+        {
+          "kind": "email",
+          "start": 19,
+          "end": 37,
+          "value": "s.kruse@example.de"
+        },
+        {
+          "kind": "email",
+          "start": 43,
+          "end": 71,
+          "value": "sekretariat@beispiel.invalid"
+        },
+        {
+          "kind": "name",
+          "start": 96,
+          "end": 99,
+          "value": "Mia"
+        },
+        {
+          "kind": "name",
+          "start": 122,
+          "end": 131,
+          "value": "Mia Kruse"
+        },
+        {
+          "kind": "date",
+          "start": 151,
+          "end": 161,
+          "value": "13.03.2026"
+        },
+        {
+          "kind": "name",
+          "start": 203,
+          "end": 215,
+          "value": "Brandstetter"
+        },
+        {
+          "kind": "street",
+          "start": 237,
+          "end": 248,
+          "value": "Eichenweg 4"
+        },
+        {
+          "kind": "postal_city",
+          "start": 250,
+          "end": 264,
+          "value": "72070 Tübingen"
+        },
+        {
+          "kind": "name",
+          "start": 269,
+          "end": 277,
+          "value": "S. Kruse"
+        },
+        {
+          "kind": "org",
+          "start": 278,
+          "end": 299,
+          "value": "Grundschule Am Neckar"
+        }
+      ]
+    },
+    {
+      "id": "b_aktennotiz_hr",
+      "text": "Interne Notiz Personal\nBetr.: Aleksander Wiśniewski, Lager, Spedition Küstenfracht GmbH\nGespräch am 19.06.2026 mit Schichtleiter Uwe Sander.\nAleks kam dreimal zu spät, Abmahnung vorbereitet.\nAdresse laut Akte: Hafenstr. 77, 20457 Hamburg.\nBetriebsrat (Frau Demir) informiert.\nGehalt auf IBAN DE89 3704 0044 0532 0130 00, nicht ändern.",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 30,
+          "end": 51,
+          "value": "Aleksander Wiśniewski"
+        },
+        {
+          "kind": "org",
+          "start": 60,
+          "end": 87,
+          "value": "Spedition Küstenfracht GmbH"
+        },
+        {
+          "kind": "date",
+          "start": 100,
+          "end": 110,
+          "value": "19.06.2026"
+        },
+        {
+          "kind": "name",
+          "start": 129,
+          "end": 139,
+          "value": "Uwe Sander"
+        },
+        {
+          "kind": "name",
+          "start": 141,
+          "end": 146,
+          "value": "Aleks"
+        },
+        {
+          "kind": "street",
+          "start": 210,
+          "end": 222,
+          "value": "Hafenstr. 77"
+        },
+        {
+          "kind": "postal_city",
+          "start": 224,
+          "end": 237,
+          "value": "20457 Hamburg"
+        },
+        {
+          "kind": "name",
+          "start": 257,
+          "end": 262,
+          "value": "Demir"
+        },
+        {
+          "kind": "iban",
+          "start": 292,
+          "end": 319,
+          "value": "DE89 3704 0044 0532 0130 00"
+        }
+      ]
+    },
+    {
+      "id": "b_lieferschein_2",
+      "text": "Lieferschein L-5520\nvon: Möbelhaus Wagner & Töchter, Gewerbepark 3, 88212 Ravensburg\nan: Arne Sommer, Seeblick 11, 88079 Kressbronn\nWare: Sofa Modell Fjord, 2 Sessel\nMontage durch Rudi Weiß, Tel. 0751 5550129\nTermin 27.01.2027\nHinweis: Zufahrt nur über die Dorfstraße, Aufzug fehlt.",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 25,
+          "end": 51,
+          "value": "Möbelhaus Wagner & Töchter"
+        },
+        {
+          "kind": "street",
+          "start": 53,
+          "end": 66,
+          "value": "Gewerbepark 3"
+        },
+        {
+          "kind": "postal_city",
+          "start": 68,
+          "end": 84,
+          "value": "88212 Ravensburg"
+        },
+        {
+          "kind": "name",
+          "start": 89,
+          "end": 100,
+          "value": "Arne Sommer"
+        },
+        {
+          "kind": "street",
+          "start": 102,
+          "end": 113,
+          "value": "Seeblick 11"
+        },
+        {
+          "kind": "postal_city",
+          "start": 115,
+          "end": 131,
+          "value": "88079 Kressbronn"
+        },
+        {
+          "kind": "name",
+          "start": 180,
+          "end": 189,
+          "value": "Rudi Weiß"
+        },
+        {
+          "kind": "phone",
+          "start": 196,
+          "end": 208,
+          "value": "0751 5550129"
+        },
+        {
+          "kind": "date",
+          "start": 216,
+          "end": 226,
+          "value": "27.01.2027"
+        }
+      ]
+    },
+    {
+      "id": "b_kuendigung_2",
+      "text": "Von: Lena Hartmann <lena.hartmann@example.com>\nAn: Stromkontor Süd AG\nDatum: 08.11.2026\n\nSehr geehrte Damen und Herren,\nich kündige meinen Stromvertrag (Kd-Nr 77120) zum 31.12.2026.\nLieferstelle: Wilhelmstr. 90, 65183 Wiesbaden.\nNeuer Anbieter: Ökostrom Kurpfalz eG.\nBitte Bestätigung an obige Adresse.\nGruß\nL. Hartmann",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 5,
+          "end": 18,
+          "value": "Lena Hartmann"
+        },
+        {
+          "kind": "email",
+          "start": 20,
+          "end": 45,
+          "value": "lena.hartmann@example.com"
+        },
+        {
+          "kind": "org",
+          "start": 51,
+          "end": 69,
+          "value": "Stromkontor Süd AG"
+        },
+        {
+          "kind": "date",
+          "start": 77,
+          "end": 87,
+          "value": "08.11.2026"
+        },
+        {
+          "kind": "date",
+          "start": 170,
+          "end": 180,
+          "value": "31.12.2026"
+        },
+        {
+          "kind": "street",
+          "start": 196,
+          "end": 210,
+          "value": "Wilhelmstr. 90"
+        },
+        {
+          "kind": "postal_city",
+          "start": 212,
+          "end": 227,
+          "value": "65183 Wiesbaden"
+        },
+        {
+          "kind": "org",
+          "start": 245,
+          "end": 265,
+          "value": "Ökostrom Kurpfalz eG"
+        },
+        {
+          "kind": "name",
+          "start": 308,
+          "end": 319,
+          "value": "L. Hartmann"
+        }
+      ]
+    },
+    {
+      "id": "b_chat_support",
+      "text": "[Support-Chat] 14:30 Kunde: hallo, hier Giuseppe Bianchi\n14:31 Agent Nadine: Guten Tag Herr Bianchi, wie kann ich helfen?\n14:32 Kunde: paket nicht da, bestellt bei Shop Bergfreund GmbH am 22.10.2026\n14:33 Agent: an welche Adresse?\n14:33 Kunde: Kaiserstr. 61, 76133 Karlsruhe\n14:35 Agent: ich seh, Paket liegt beim Nachbarn Familie Fuchs. Zusteller war Dimitri von Paketdienst Rheinblitz.\n14:36 Kunde: danke!\n14:37 Agent: Gern. Ihre Beschwerde leite ich an Verbraucherzentrale Baden-Württemberg nicht weiter, das machen Sie selbst.",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 40,
+          "end": 56,
+          "value": "Giuseppe Bianchi"
+        },
+        {
+          "kind": "name",
+          "start": 69,
+          "end": 75,
+          "value": "Nadine"
+        },
+        {
+          "kind": "name",
+          "start": 92,
+          "end": 99,
+          "value": "Bianchi"
+        },
+        {
+          "kind": "org",
+          "start": 164,
+          "end": 184,
+          "value": "Shop Bergfreund GmbH"
+        },
+        {
+          "kind": "date",
+          "start": 188,
+          "end": 198,
+          "value": "22.10.2026"
+        },
+        {
+          "kind": "street",
+          "start": 244,
+          "end": 257,
+          "value": "Kaiserstr. 61"
+        },
+        {
+          "kind": "postal_city",
+          "start": 259,
+          "end": 274,
+          "value": "76133 Karlsruhe"
+        },
+        {
+          "kind": "name",
+          "start": 331,
+          "end": 336,
+          "value": "Fuchs"
+        },
+        {
+          "kind": "name",
+          "start": 352,
+          "end": 359,
+          "value": "Dimitri"
+        },
+        {
+          "kind": "org",
+          "start": 364,
+          "end": 386,
+          "value": "Paketdienst Rheinblitz"
+        },
+        {
+          "kind": "org",
+          "start": 456,
+          "end": 493,
+          "value": "Verbraucherzentrale Baden-Württemberg"
+        }
+      ]
+    },
+    {
+      "id": "b_praxis_mail",
+      "text": "Von: Zahnarztpraxis Dr. Sommer <praxis@example.de>\nAn: Cornelia Ostermann <c.ostermann@example.com>\nBetreff: Terminerinnerung\n\nLiebe Frau Ostermann,\nwir erinnern Sie an Ihren Termin am 23. September 2026 um 9 Uhr.\nDie Praxis finden Sie in der Gutenbergstr. 8, 55116 Mainz.\nBitte Versichertenkarte mitbringen. Absagen unter 06131 5550117.\nIhr Team von Dr. Sommer\nBehandlerin heute: Dr. Lea Winkler\nÜberweisung an Radiologie Mainz-Mitte, Kaiserstr. 22, 55116 Mainz.",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 5,
+          "end": 30,
+          "value": "Zahnarztpraxis Dr. Sommer"
+        },
+        {
+          "kind": "email",
+          "start": 32,
+          "end": 49,
+          "value": "praxis@example.de"
+        },
+        {
+          "kind": "name",
+          "start": 55,
+          "end": 73,
+          "value": "Cornelia Ostermann"
+        },
+        {
+          "kind": "email",
+          "start": 75,
+          "end": 98,
+          "value": "c.ostermann@example.com"
+        },
+        {
+          "kind": "name",
+          "start": 138,
+          "end": 147,
+          "value": "Ostermann"
+        },
+        {
+          "kind": "date",
+          "start": 185,
+          "end": 203,
+          "value": "23. September 2026"
+        },
+        {
+          "kind": "street",
+          "start": 243,
+          "end": 258,
+          "value": "Gutenbergstr. 8"
+        },
+        {
+          "kind": "postal_city",
+          "start": 260,
+          "end": 271,
+          "value": "55116 Mainz"
+        },
+        {
+          "kind": "phone",
+          "start": 323,
+          "end": 336,
+          "value": "06131 5550117"
+        },
+        {
+          "kind": "name",
+          "start": 355,
+          "end": 361,
+          "value": "Sommer"
+        },
+        {
+          "kind": "name",
+          "start": 385,
+          "end": 396,
+          "value": "Lea Winkler"
+        },
+        {
+          "kind": "org",
+          "start": 412,
+          "end": 434,
+          "value": "Radiologie Mainz-Mitte"
+        },
+        {
+          "kind": "street",
+          "start": 436,
+          "end": 449,
+          "value": "Kaiserstr. 22"
+        },
+        {
+          "kind": "postal_city",
+          "start": 451,
+          "end": 462,
+          "value": "55116 Mainz"
+        }
+      ]
+    },
+    {
+      "id": "b_mail_bank",
+      "text": "Von: Ralf Nickel <r.nickel@example.com>\nAn: Claudia Berndt <c.berndt@example.de>\nCc: Stefan Lorenz\n\nHi Claudia,\nbitte überweise die Miete für Rathausplatz 4, 01067 Dresden an das Konto von Service Nickel UG, IBAN DE89370400440532013000.\nStefan kontrolliert nach.\nVertrag liegt bei Standesbeamter Lorenz & Kollegen.\nGruß Ralf\nKopie an Hausbank Elbland eG, Prager Str. 8, 01069 Dresden.",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 5,
+          "end": 16,
+          "value": "Ralf Nickel"
+        },
+        {
+          "kind": "email",
+          "start": 18,
+          "end": 38,
+          "value": "r.nickel@example.com"
+        },
+        {
+          "kind": "name",
+          "start": 44,
+          "end": 58,
+          "value": "Claudia Berndt"
+        },
+        {
+          "kind": "email",
+          "start": 60,
+          "end": 79,
+          "value": "c.berndt@example.de"
+        },
+        {
+          "kind": "name",
+          "start": 85,
+          "end": 98,
+          "value": "Stefan Lorenz"
+        },
+        {
+          "kind": "name",
+          "start": 103,
+          "end": 110,
+          "value": "Claudia"
+        },
+        {
+          "kind": "street",
+          "start": 142,
+          "end": 156,
+          "value": "Rathausplatz 4"
+        },
+        {
+          "kind": "postal_city",
+          "start": 158,
+          "end": 171,
+          "value": "01067 Dresden"
+        },
+        {
+          "kind": "org",
+          "start": 189,
+          "end": 206,
+          "value": "Service Nickel UG"
+        },
+        {
+          "kind": "iban",
+          "start": 213,
+          "end": 235,
+          "value": "DE89370400440532013000"
+        },
+        {
+          "kind": "name",
+          "start": 237,
+          "end": 243,
+          "value": "Stefan"
+        },
+        {
+          "kind": "org",
+          "start": 281,
+          "end": 313,
+          "value": "Standesbeamter Lorenz & Kollegen"
+        },
+        {
+          "kind": "name",
+          "start": 320,
+          "end": 324,
+          "value": "Ralf"
+        },
+        {
+          "kind": "org",
+          "start": 334,
+          "end": 353,
+          "value": "Hausbank Elbland eG"
+        },
+        {
+          "kind": "street",
+          "start": 355,
+          "end": 368,
+          "value": "Prager Str. 8"
+        },
+        {
+          "kind": "postal_city",
+          "start": 370,
+          "end": 383,
+          "value": "01069 Dresden"
+        }
+      ]
+    },
+    {
+      "id": "b_elternbrief_kita",
+      "text": "Kita Regenbogen e.V.\nKirchgasse 5, 97070 Würzburg\n\nLiebe Eltern,\nam 24.12.2026 ist die Kita geschlossen. Die Gruppenleitung Marlene Fink und Osman Kaya sind bis 07.01.2027 im Urlaub.\nBitte Fotos von Emma und Noah nicht weitergeben.\nElternbeirat: Dr. Birgit Neumann, beirat@example.de\nFragen an 0931 5550108",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 0,
+          "end": 20,
+          "value": "Kita Regenbogen e.V."
+        },
+        {
+          "kind": "street",
+          "start": 21,
+          "end": 33,
+          "value": "Kirchgasse 5"
+        },
+        {
+          "kind": "postal_city",
+          "start": 35,
+          "end": 49,
+          "value": "97070 Würzburg"
+        },
+        {
+          "kind": "date",
+          "start": 68,
+          "end": 78,
+          "value": "24.12.2026"
+        },
+        {
+          "kind": "name",
+          "start": 124,
+          "end": 136,
+          "value": "Marlene Fink"
+        },
+        {
+          "kind": "name",
+          "start": 141,
+          "end": 151,
+          "value": "Osman Kaya"
+        },
+        {
+          "kind": "date",
+          "start": 161,
+          "end": 171,
+          "value": "07.01.2027"
+        },
+        {
+          "kind": "name",
+          "start": 199,
+          "end": 203,
+          "value": "Emma"
+        },
+        {
+          "kind": "name",
+          "start": 208,
+          "end": 212,
+          "value": "Noah"
+        },
+        {
+          "kind": "name",
+          "start": 250,
+          "end": 264,
+          "value": "Birgit Neumann"
+        },
+        {
+          "kind": "email",
+          "start": 266,
+          "end": 283,
+          "value": "beirat@example.de"
+        },
+        {
+          "kind": "phone",
+          "start": 294,
+          "end": 306,
+          "value": "0931 5550108"
+        }
+      ]
+    },
+    {
+      "id": "b_ticket_3",
+      "text": "Ticket 7001 / Kategorie: Konto\nKunde: ANNA-LENA VON HOHENBERG\nAdresse: Schlossallee 1, 80333 München\nProblem: Passwort-Reset kommt nicht an annalena@example.com\nNotiz Max: Mailserver bei Mailwerk Hosting GmbH hatte Störung am 29.10.2026.\nNotiz Max: Frau von Hohenberg angerufen, 089 5550155, war nicht erreichbar.\nSiehe Kapitel 5 im Handbuch.\nEskalation an Datenschutzbehörde Bayern nicht nötig.",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 38,
+          "end": 61,
+          "value": "ANNA-LENA VON HOHENBERG"
+        },
+        {
+          "kind": "street",
+          "start": 71,
+          "end": 85,
+          "value": "Schlossallee 1"
+        },
+        {
+          "kind": "postal_city",
+          "start": 87,
+          "end": 100,
+          "value": "80333 München"
+        },
+        {
+          "kind": "email",
+          "start": 140,
+          "end": 160,
+          "value": "annalena@example.com"
+        },
+        {
+          "kind": "name",
+          "start": 167,
+          "end": 170,
+          "value": "Max"
+        },
+        {
+          "kind": "org",
+          "start": 187,
+          "end": 208,
+          "value": "Mailwerk Hosting GmbH"
+        },
+        {
+          "kind": "date",
+          "start": 226,
+          "end": 236,
+          "value": "29.10.2026"
+        },
+        {
+          "kind": "name",
+          "start": 244,
+          "end": 247,
+          "value": "Max"
+        },
+        {
+          "kind": "name",
+          "start": 254,
+          "end": 267,
+          "value": "von Hohenberg"
+        },
+        {
+          "kind": "phone",
+          "start": 279,
+          "end": 290,
+          "value": "089 5550155"
+        },
+        {
+          "kind": "org",
+          "start": 357,
+          "end": 382,
+          "value": "Datenschutzbehörde Bayern"
+        }
+      ]
+    },
+    {
+      "id": "b_mahnung_2",
+      "text": "Zahlungserinnerung\nAbsender: Berater Amann & Wolf, Ludwigstr. 30, 86152 Augsburg\nSchuldner: Thorsten Beck, Hauptstr. 7, 86150 Augsburg\nGläubiger: Autohaus Reimers GmbH\nOffener Betrag 1.250,00 EUR, fällig seit 01.08.2026.\nFrist bis 15.09.2026. Sachbearbeiterin: RAin Amann, 0821 5550199",
+      "expected": [
+        {
+          "kind": "org",
+          "start": 29,
+          "end": 49,
+          "value": "Berater Amann & Wolf"
+        },
+        {
+          "kind": "street",
+          "start": 51,
+          "end": 64,
+          "value": "Ludwigstr. 30"
+        },
+        {
+          "kind": "postal_city",
+          "start": 66,
+          "end": 80,
+          "value": "86152 Augsburg"
+        },
+        {
+          "kind": "name",
+          "start": 92,
+          "end": 105,
+          "value": "Thorsten Beck"
+        },
+        {
+          "kind": "street",
+          "start": 107,
+          "end": 118,
+          "value": "Hauptstr. 7"
+        },
+        {
+          "kind": "postal_city",
+          "start": 120,
+          "end": 134,
+          "value": "86150 Augsburg"
+        },
+        {
+          "kind": "org",
+          "start": 146,
+          "end": 167,
+          "value": "Autohaus Reimers GmbH"
+        },
+        {
+          "kind": "date",
+          "start": 209,
+          "end": 219,
+          "value": "01.08.2026"
+        },
+        {
+          "kind": "date",
+          "start": 231,
+          "end": 241,
+          "value": "15.09.2026"
+        },
+        {
+          "kind": "name",
+          "start": 261,
+          "end": 271,
+          "value": "RAin Amann"
+        },
+        {
+          "kind": "phone",
+          "start": 273,
+          "end": 285,
+          "value": "0821 5550199"
+        }
+      ]
+    }
+  ]
+}

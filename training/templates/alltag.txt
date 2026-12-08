@@ -1,0 +1,518 @@
+### ta_arztbrief_01
+⟦org#1⟧
+Abteilung Innere Medizin
+⟦street#1⟧, ⟦postal_city#1⟧
+
+Sehr geehrter Herr Kollege ⟦name#1.last⟧,
+
+wir berichten über Ihren Patienten Herrn ⟦name#2⟧, geboren am 14.03.1962, der vom 02.10. bis 09.10.2026 stationär bei uns war. Die Aufnahme erfolgte wegen Brustschmerzen. Herr ⟦name#2.last⟧ ist bei Entlassung beschwerdefrei. Wir empfehlen die Fortführung der Medikation und eine Kontrolle in Ihrer Ordination in vier Wochen.
+
+Mit freundlichen kollegialen Grüßen
+Dr. ⟦name#3⟧
+Oberärztin
+
+### ta_arztbrief_02
+Befund vom 18.09.2026
+
+Patientin: Frau ⟦name#1⟧, wohnhaft ⟦street#1⟧, ⟦postal_city#1⟧
+Zuweisende Ärztin: Dr. ⟦name#2.initial⟧
+
+Fragestellung: Verdacht auf Gonarthrose rechts. Im Röntgen zeigt sich eine mäßige Verschmälerung des medialen Gelenkspalts. Frau ⟦name#1.last⟧ gibt Belastungsschmerzen seit etwa drei Monaten an. Empfehlung: Physiotherapie und Wiedervorstellung nach acht Wochen.
+
+⟦org#1⟧
+gez. Dr. ⟦name#3.last⟧
+
+### ta_arztbrief_03
+Liebe Frau Kollegin ⟦name#1.last⟧,
+
+danke für die Zuweisung von ⟦name#2⟧. Das Labor war unauffällig, das EKG zeigte einen Sinusrhythmus. Der Blutdruck lag bei 128/82. Ich habe mit ⟦name#2.first⟧ besprochen, dass wir die Therapie unverändert lassen. Bei Fragen erreichen Sie mich unter ordination@example.com.
+
+Herzliche Grüße
+⟦name#3⟧
+⟦org#1⟧, ⟦street#1⟧
+
+### ta_arztbrief_04
+⟦org#1⟧
+Ambulanz für Neurologie
+
+Entlassungsbrief
+Name: ⟦name#1⟧
+Adresse: ⟦street#1⟧
+⟦postal_city#1⟧
+
+Diagnose: Migräne mit Aura. Die Patientin wurde von Prim. Dr. ⟦name#2.last⟧ untersucht. Eine MRT-Untersuchung ergab keinen Hinweis auf eine strukturelle Ursache. Frau ⟦name#1.last⟧ erhält ein Kopfschmerztagebuch und kommt in drei Monaten zur Kontrolle. Hausärztin ist Dr. ⟦name#3⟧.
+
+### ta_arztbrief_05
+Sehr geehrte Damen und Herren,
+
+hiermit überweise ich Herrn ⟦name#1⟧ (geb. 05.11.1975) zur weiteren Abklärung einer Schilddrüsenvergrößerung. Der Patient wohnt in ⟦street#1⟧, ⟦postal_city#1⟧. Bitte um Ultraschall und Szintigraphie. Herr ⟦name#1.last⟧ hat eine Unverträglichkeit gegen Jod-Kontrastmittel angegeben. Die Versicherung ist die ⟦org#1⟧.
+
+Mit freundlichen Grüßen
+i. A. ⟦name#2.initial⟧
+Ordination Dr. ⟦name#3.last⟧
+
+### ta_arztbrief_06
+Kurzbefund Labor
+
+Einsender: ⟦org#1⟧, ⟦street#1⟧, ⟦postal_city#1⟧
+Patient/in: ⟦name#1⟧
+Probenentnahme: 22.10.2026
+
+Die Werte für Cholesterin und HbA1c liegen im Referenzbereich. Das Eisen ist leicht erniedrigt. Wir empfehlen eine Wiederholung in sechs Wochen. Der Befund wurde von Dr. ⟦name#2.last⟧ freigegeben und an Frau Dr. ⟦name#3⟧ übermittelt.
+
+⟦name#2.initial⟧
+Fachärztin für Labormedizin
+
+### ta_arztbrief_07
+Hallo ⟦name#1.first⟧,
+
+der Termin bei Dr. ⟦name#2.last⟧ ist bestätigt, nächsten Dienstag um 9:30 Uhr in der Ordination ⟦street#1⟧. Bitte bring die Überweisung und die e-card mit. Die Ordinationshilfe Frau ⟦name#3.last⟧ meinte, dass du nüchtern kommen sollst. Wenn etwas dazwischenkommt, ruf unter 0664 1234567 an.
+
+Alles Gute
+⟦name#4.first⟧
+
+### ta_therapie_01
+Therapiebericht
+
+Klient: ⟦name#1⟧, geboren 1988
+Therapeutin: Mag. ⟦name#2⟧, ⟦org#1⟧
+Zeitraum: Jänner bis Juni 2026, 22 Einheiten
+
+Herr ⟦name#1.last⟧ kam wegen anhaltender Schlafstörungen und Grübeln. Im Verlauf wurden Entspannungsverfahren geübt. Seine Partnerin ⟦name#3.first⟧ nahm an zwei Sitzungen teil. Die Symptomatik hat sich deutlich gebessert. Weitere Termine sind nicht nötig.
+
+Mag. ⟦name#2.last⟧
+
+### ta_therapie_02
+Verlaufsdokumentation Logopädie
+
+Kind: ⟦name#1⟧, 6 Jahre
+Eltern: ⟦name#2⟧ und ⟦name#3⟧
+Adresse: ⟦street#1⟧, ⟦postal_city#1⟧
+
+⟦name#1.first⟧ spricht das „sch“ noch nicht sicher aus. In der heutigen Stunde haben wir Wortpaare geübt. Frau ⟦name#2.last⟧ berichtet, dass er zu Hause gern mitmacht. Nächster Termin in zwei Wochen. Zuweisung durch Kinderärztin Dr. ⟦name#4.last⟧.
+
+### ta_therapie_03
+Sehr geehrte Frau ⟦name#1.last⟧,
+
+nach unserem Erstgespräch möchte ich Ihnen die Rahmenbedingungen schriftlich bestätigen. Die Sitzungen finden wöchentlich in der ⟦org#1⟧, ⟦street#1⟧, ⟦postal_city#1⟧ statt. Die Stunde kostet 90 Euro. Eine Rückerstattung durch die ⟦org#2⟧ können Sie selbst beantragen. Absagen sind bis 24 Stunden vorher kostenlos möglich.
+
+Freundliche Grüße
+⟦name#2⟧
+Psychotherapeutin
+
+### ta_therapie_04
+Ergotherapie, Zwischenbericht
+
+Patient: Herr ⟦name#1⟧
+Verordnung durch: Dr. ⟦name#2⟧
+Therapeut: ⟦name#3.initial⟧
+
+Nach der Handoperation hat Herr ⟦name#1.last⟧ die Beweglichkeit der Finger bereits gut zurückgewonnen. Der Faustschluss ist fast vollständig. Zu Hause setzt er die Übungen konsequent um. Wir empfehlen weitere zehn Einheiten. Der Bericht geht an ⟦org#1⟧ zur Bewilligung.
+
+⟦name#3⟧
+
+### ta_therapie_05
+Liebe Frau ⟦name#1.last⟧,
+
+heute fasse ich kurz zusammen, was wir in der Stunde besprochen haben. Ihre Tochter ⟦name#2.first⟧ hat große Angst vor der Schule, seit sie die Klasse bei Lehrerin ⟦name#3.last⟧ wechseln musste. Wir üben kleine Schritte. Als Hausaufgabe soll ⟦name#2.first⟧ ein Bild von ihrem Schulweg zeichnen.
+
+Bis nächste Woche
+⟦name#4⟧
+Kinder- und Jugendpsychologin, ⟦org#1⟧
+
+### ta_versicherung_01
+Schadensmeldung Kfz
+
+Versicherungsnehmer: ⟦name#1⟧
+Anschrift: ⟦street#1⟧, ⟦postal_city#1⟧
+Polizzennummer: 4455-7788-12
+
+Am 12.09.2026 gegen 17:40 Uhr wurde mein Fahrzeug beim Ausparken von einem anderen Auto touchiert. Der Unfallgegner, Herr ⟦name#2⟧, hat seine Daten angegeben. Zeugin war Frau ⟦name#3.last⟧. Der Schaden beträgt laut ⟦org#1⟧ rund 1.800 Euro. Die Versicherung wurde informiert.
+
+⟦name#1.initial⟧
+
+### ta_versicherung_02
+⟦org#1⟧
+Abteilung Schadenregulierung
+⟦street#1⟧
+⟦postal_city#1⟧
+
+Betreff: Ihr Schaden vom 03.08.2026
+
+Sehr geehrter Herr ⟦name#1.last⟧,
+
+wir bestätigen den Eingang Ihrer Meldung. Ihr Sachbearbeiter ist Herr ⟦name#2.last⟧. Bitte senden Sie uns die Rechnung der Firma ⟦org#2⟧ nach. Nach Prüfung überweisen wir den Betrag auf Ihr Konto AT61 1904 3002 3457 3201.
+
+Mit freundlichen Grüßen
+i. A. ⟦name#2.initial⟧
+
+### ta_versicherung_03
+Guten Tag Frau ⟦name#1.last⟧,
+
+leider ist bei uns im Keller ein Wasserschaden entstanden. Das Rohr in der Wohnung von Familie ⟦name#2.last⟧ im ersten Stock war undicht. Wir wohnen in ⟦street#1⟧, ⟦postal_city#1⟧ und haben eine Haushaltsversicherung bei der ⟦org#1⟧. Können Sie bitte einen Gutachter schicken? Fotos hängen an.
+
+Danke und beste Grüße
+⟦name#3⟧
+Tel. 0699 8765432
+
+### ta_versicherung_04
+Reisekrankenversicherung, Leistungsabrechnung
+
+Versicherte Person: ⟦name#1⟧
+Reisebegleitung: ⟦name#2⟧
+Reiseziel: Kroatien, Aufenthalt 1. bis 15. August 2026
+
+Während der Reise wurde Herr ⟦name#1.last⟧ in einer Klinik behandelt. Die Rechnung über 640 Euro wurde bei ⟦org#1⟧ eingereicht. Rückfragen richten Sie bitte an die Bearbeiterin Frau ⟦name#3.last⟧. Das Schreiben ging auch an ⟦street#1⟧, ⟦postal_city#1⟧.
+
+### ta_versicherung_05
+Protokoll Schadenaufnahme
+
+Aufgenommen von Sachverständigem ⟦name#1.last⟧ am 28.07.2026 in ⟦street#1⟧, ⟦postal_city#1⟧.
+
+Geschädigter: Herr ⟦name#2⟧
+Anwesend: Frau ⟦name#3⟧ (Ehefrau), Nachbar ⟦name#4.last⟧
+
+Ein Sturm hat Dachziegel abgetragen, das Wasser ist in das Dachgeschoss eingedrungen. Die Firma ⟦org#1⟧ hat das Dach notdürftig abgedeckt. Die Schadenhöhe wird auf 7.500 Euro geschätzt. Die Versicherung erhält eine Kopie.
+
+### ta_versicherung_06
+Betreff: Unfallmeldung Arbeitsunfall
+
+Sehr geehrte Damen und Herren,
+
+am 5. Oktober ist unser Mitarbeiter ⟦name#1⟧ auf dem Betriebsgelände gestürzt und hat sich das Handgelenk verletzt. Er wurde von Kollegin ⟦name#2.last⟧ zur Ambulanz gebracht. Wir melden den Vorfall an die ⟦org#1⟧.
+
+Mit besten Grüßen
+⟦name#3⟧
+Personalleitung
+⟦org#2⟧, ⟦street#1⟧, ⟦postal_city#1⟧
+
+### ta_schule_01
+Liebe Eltern der 3b,
+
+am Freitag, den 20. November, findet der Elternsprechtag statt. Bitte tragen Sie sich in die Liste vor dem Klassenzimmer ein. Klassenlehrerin ⟦name#1.last⟧ steht von 14 bis 18 Uhr zur Verfügung, Religionslehrer ⟦name#2.last⟧ ab 15 Uhr. Die ⟦org#1⟧ bietet auch Gespräche per Telefon an.
+
+Herzliche Grüße
+⟦name#1⟧
+und Direktorin ⟦name#3.last⟧
+
+### ta_schule_02
+⟦org#1⟧
+Volksschule
+⟦street#1⟧, ⟦postal_city#1⟧
+
+Zeugnis
+Schuljahr 2025/26
+
+Schüler: ⟦name#1⟧
+Klasse: 4a
+
+⟦name#1.first⟧ hat sich im Lauf des Jahres in allen Fächern erfreulich entwickelt. Besonders in Sachunterricht zeigt er großes Interesse. Sein Verhalten gegenüber Mitschülern ist vorbildlich.
+
+Klassenvorstand ⟦name#2⟧
+Direktor ⟦name#3.last⟧
+
+### ta_schule_03
+Sehr geehrte Frau ⟦name#1.last⟧, sehr geehrter Herr ⟦name#2.last⟧,
+
+⟦name#3.first⟧ war in den letzten zwei Wochen an vier Tagen nicht in der Schule. Bitte reichen Sie uns die Entschuldigungen schriftlich nach. Falls es Schwierigkeiten gibt, melden Sie sich gerne bei Schulsozialarbeiterin ⟦name#4⟧. Sie erreichen sie im Sekretariat.
+
+Mit freundlichen Grüßen
+Oberstudienrat ⟦name#5.last⟧
+⟦org#1⟧
+
+### ta_schule_04
+Elterninfo Kindergarten
+
+Liebe Eltern,
+
+unser Sommerfest findet am 27. Juni im Garten des ⟦org#1⟧ statt. Pädagogin ⟦name#1.last⟧ sucht noch Helfer für das Buffet. Frau ⟦name#2.last⟧ vom Elternverein bringt die Getränke. Bitte melden Sie sich bis Freitag bei Assistentin ⟦name#3.first⟧ oder in der Gruppe der Marienkäfer.
+
+Liebe Grüße
+⟦name#1.first⟧, ⟦name#3.first⟧ und das ganze Team
+
+### ta_schule_05
+Betreff: Anmeldung ⟦name#1⟧
+
+Sehr geehrte Frau Direktorin ⟦name#2.last⟧,
+
+hiermit möchten wir unseren Sohn ⟦name#1.first⟧ für die erste Klasse an Ihrer Schule anmelden. Wir wohnen in ⟦street#1⟧, ⟦postal_city#1⟧. Der ⟦org#1⟧ bestätigt die Schulreife. Die Geburtsurkunde legen wir bei.
+
+Hochachtungsvoll
+⟦name#3⟧ und ⟦name#4⟧
+
+### ta_schule_06
+Arbeitszeugnis Schulwart / Reinigung
+
+⟦org#1⟧
+
+Hiermit bestätigen wir, dass Frau ⟦name#1⟧ vom 1. September 2020 bis 31. Juli 2026 an unserer Schule als Reinigungskraft tätig war. Sie arbeitete zuverlässig und freundlich. Sowohl Direktor ⟦name#2.last⟧ als auch Hausmeister ⟦name#3.last⟧ schätzten sie sehr. Wir danken Frau ⟦name#1.last⟧ und wünschen ihr alles Gute.
+
+⟦postal_city#1⟧, im Juli 2026
+⟦name#2.initial⟧
+
+### ta_schule_07
+Hallo zusammen,
+
+kurze Info aus der Elternvertretung: Die Klassenfahrt der 7c nach Salzburg ist bestätigt. Abfahrt ist am Montag um 7:15 Uhr beim Schultor in der ⟦street#1⟧. Begleitet werden die Kinder von Frau ⟦name#1.last⟧ und Herrn ⟦name#2.last⟧. Fragen bitte an mich.
+
+Danke und lg
+⟦name#3.first⟧ (Mama von ⟦name#4.first⟧)
+
+### ta_schule_08
+Zeugnisbemerkung / Beurteilung
+
+Schülerin: ⟦name#1⟧, Klasse 2c, ⟦org#1⟧
+
+Frau ⟦name#2.last⟧, die Klassenlehrerin, beurteilt ⟦name#1.first⟧ als aufmerksame und hilfsbereite Schülerin. In Mathematik sind Fortschritte erkennbar, in Englisch sollte sie mehr üben. Die Eltern, ⟦name#3⟧ und ⟦name#4.last⟧, wurden im Gespräch am 11. Februar informiert.
+
+⟦name#2.initial⟧
+
+### ta_verein_01
+Protokoll der Generalversammlung
+
+⟦org#1⟧, 14. März 2026, Gasthaus Adler
+
+Anwesend: Obfrau ⟦name#1⟧, Obmann-Stellvertreter ⟦name#2.last⟧, Kassier ⟦name#3⟧, Schriftführer ⟦name#4⟧ sowie 23 Mitglieder.
+
+Obfrau ⟦name#1.last⟧ eröffnet um 19 Uhr die Sitzung. Kassier ⟦name#3.last⟧ legt den Bericht vor. Die Rechnungsprüfer ⟦name#5.last⟧ und ⟦name#6.last⟧ bestätigen die Richtigkeit.
+
+Protokoll: ⟦name#4.initial⟧
+
+### ta_verein_02
+Einladung zur Jahreshauptversammlung
+
+Liebe Mitglieder des ⟦org#1⟧,
+
+hiermit laden wir euch zur Jahreshauptversammlung am Samstag, den 21. November, um 18 Uhr ins Vereinsheim ⟦street#1⟧ ein. Tagesordnung: Bericht der Obfrau, Bericht des Kassiers, Neuwahl des Vorstands, Allfälliges. Anträge bitte bis Mittwoch an Schriftführer ⟦name#1.last⟧.
+
+Mit sportlichen Grüßen
+⟦name#2⟧, Obfrau
+⟦name#3⟧, Kassier
+
+### ta_verein_03
+Sitzungsprotokoll Vorstand
+
+Ort: Vereinslokal, ⟦street#1⟧, ⟦postal_city#1⟧
+Beginn: 19:30 Uhr
+
+Anwesend: ⟦name#1⟧ (Obmann), ⟦name#2⟧ (Kassierin), Kollege ⟦name#3.last⟧, Frau ⟦name#4.last⟧ entschuldigt.
+
+TOP 1: Die Subvention der ⟦org#1⟧ wurde bewilligt. TOP 2: ⟦name#2.first⟧ übernimmt die Abrechnung des Festes. TOP 3: Das Vereinskonto bleibt bei der Bank unverändert.
+
+Schriftführer ⟦name#3.initial⟧
+
+### ta_verein_04
+Hallo ⟦name#1.first⟧,
+
+danke für deine Mail. Ich habe die Mitgliederliste aktualisiert: ⟦name#2⟧ ist ausgetreten, ⟦name#3⟧ neu dazugekommen. Der Jahresbeitrag von 35 Euro ist bei ⟦name#4.last⟧ noch offen. Kannst du ihn als Kassier kurz erinnern? Die Adresse für den Versand ist ⟦street#1⟧, ⟦postal_city#1⟧.
+
+Liebe Grüße
+⟦name#5.first⟧
+
+### ta_verein_05
+Einladung Kameradschaftsabend
+
+Die ⟦org#1⟧ lädt zum Kameradschaftsabend ein. Kommandant ⟦name#1.last⟧ und sein Stellvertreter ⟦name#2.last⟧ freuen sich über zahlreiches Kommen. Ehrung langjähriger Mitglieder: Hauptbrandmeister ⟦name#3⟧ erhält die Medaille für 40 Jahre. Anmeldung bei Feuerwehrkassier ⟦name#4⟧.
+
+Gut Wehr!
+Kommandant ⟦name#1.initial⟧
+
+### ta_verein_06
+Kassabericht 2025
+
+⟦org#1⟧
+
+Einnahmen aus Mitgliedsbeiträgen: 4.200 Euro. Ausgaben für Miete und Material: 3.150 Euro. Die Überweisungen gingen auf das Konto AT61 1904 3002 3457 3201. Kassier ⟦name#1.last⟧ bedankt sich bei Spenderin Frau ⟦name#2⟧ und bei der Gemeinde ⟦postal_city#1⟧. Geprüft von ⟦name#3⟧ und ⟦name#4.last⟧.
+
+Erstellt von ⟦name#1⟧
+
+### ta_verein_07
+Betreff: Chorprobe am Donnerstag fällt aus
+
+Liebe Sängerinnen und Sänger,
+
+unsere Chorleiterin ⟦name#1.last⟧ ist krank. Die Probe am Donnerstag entfällt, die nächste ist am 12. November. Obfrau ⟦name#2⟧ bittet alle, die Noten für das Adventkonzert abzuholen. Sie liegen bei ⟦name#3.first⟧ in der ⟦street#1⟧.
+
+Herzliche Grüße
+⟦name#4⟧
+Schriftführerin, ⟦org#1⟧
+
+### ta_verein_08
+WhatsApp-Verlauf Fußballtraining
+
+⟦name#1.first⟧: Wer bringt am Samstag die Trikots?
+⟦name#2.first⟧: Ich, Trainer ⟦name#3.last⟧ hat sie mir mitgegeben.
+⟦name#1.first⟧: Super. Spielort ist beim ⟦org#1⟧, ⟦street#1⟧.
+⟦name#4.first⟧: Mein Sohn ⟦name#5.first⟧ ist krank, wir kommen nicht.
+⟦name#3.first⟧: Gute Besserung an ⟦name#5.first⟧ und liebe Grüße an Familie ⟦name#4.last⟧!
+
+### ta_haus_01
+⟦org#1⟧
+Abteilung Betriebskosten
+⟦street#1⟧
+⟦postal_city#1⟧
+
+Sehr geehrte Frau ⟦name#1.last⟧,
+
+anbei erhalten Sie die Betriebskostenabrechnung 2025 für Ihre Wohnung. Es ergibt sich ein Guthaben von 212 Euro, das wir auf Ihr Konto überweisen. Bei Fragen wenden Sie sich bitte an Herrn ⟦name#2.last⟧ unter verwaltung@example.com.
+
+Mit freundlichen Grüßen
+i. A. ⟦name#3.initial⟧
+
+### ta_haus_02
+Aushang
+
+Liebe Hausbewohner,
+
+am Mittwoch, den 18. November, wird zwischen 8 und 12 Uhr das Wasser abgestellt. Die Firma ⟦org#1⟧ tauscht die Steigleitungen. Hausbesorger ⟦name#1.last⟧ hat die Schlüssel für die Kellerabteile. Bitte informieren Sie auch Frau ⟦name#2.last⟧ im dritten Stock, sie ist schwer erreichbar.
+
+Die Gemeindeverwaltung
+⟦name#3.initial⟧
+
+### ta_haus_03
+Hallo Frau ⟦name#1.last⟧,
+
+leider ist es in letzter Zeit abends sehr laut in der Wohnung über uns. Wir haben schon mit Herrn ⟦name#2.last⟧ gesprochen, aber es hat sich nichts geändert. Wir wohnen in ⟦street#1⟧, ⟦postal_city#1⟧. Könnten Sie als Vereinsobfrau bitte vermitteln?
+
+Danke und freundliche Grüße
+⟦name#3⟧ und ⟦name#4⟧
+
+### ta_haus_04
+Mietvertrag, Auszug
+
+Vermieter: Herr ⟦name#1⟧, ⟦street#1⟧, ⟦postal_city#1⟧
+Mieterin: Frau ⟦name#2⟧
+Mitmieter: ⟦name#3⟧
+
+Das Objekt liegt in ⟦street#2⟧, ⟦postal_city#2⟧. Die Miete beträgt monatlich 780 Euro inklusive Betriebskosten. Die Kaution wird von Frau ⟦name#2.last⟧ auf das Konto von Herrn ⟦name#1.last⟧ überwiesen. Verwaltet wird das Haus durch ⟦org#1⟧.
+
+### ta_haus_05
+Liebe Nachbarn,
+
+wir ziehen am 30. November aus und möchten uns für die schöne Zeit bedanken. Die neue Mieterin, Frau ⟦name#1⟧, kommt aus Linz und wird im Februar einziehen. Bitte seid nett zu ihr. Den Schlüssel für den Fahrradkeller habe ich Frau ⟦name#2.last⟧ gegeben.
+
+Alles Gute
+Familie ⟦name#3.last⟧
+⟦name#3.first⟧, ⟦name#4.first⟧ und die Kinder
+
+### ta_haus_06
+Betreff: Mängel im Treppenhaus
+
+Sehr geehrter Herr ⟦name#1.last⟧,
+
+im Stiegenhaus des Hauses ⟦street#1⟧ ist seit drei Wochen das Licht im zweiten Stock defekt. Außerdem ist das Geländer locker. Die ⟦org#1⟧ hat den Mangel bereits notiert. Verwalter ⟦name#2⟧ hat Reparatur zugesagt, aber nichts geschehen.
+
+Mit freundlichen Grüßen
+Dr. ⟦name#3⟧
+Wohnungseigentümer
+
+### ta_haus_07
+Protokoll Eigentümerversammlung
+
+Haus: ⟦street#1⟧, ⟦postal_city#1⟧
+Verwaltung: ⟦org#1⟧
+
+Anwesend: Verwalterin ⟦name#1⟧, Eigentümer ⟦name#2⟧, Eigentümerin ⟦name#3⟧ und Vertreter ⟦name#4.last⟧. Beschluss 1: Die Fassade wird 2027 saniert. Beschluss 2: Die Rücklage wird um 5 Prozent erhöht. Herr ⟦name#2.last⟧ stimmte dagegen.
+
+Die nächste Versammlung findet im Herbst 2027 statt. Das Protokoll wird allen Eigentümern per Post zugestellt.
+
+Protokoll: ⟦name#1.initial⟧
+
+### ta_bewerbung_01
+⟦name#1⟧
+⟦street#1⟧
+⟦postal_city#1⟧
+
+⟦org#1⟧
+Personalabteilung
+Frau ⟦name#2⟧
+
+Bewerbung als Buchhalterin
+
+Sehr geehrte Frau ⟦name#2.last⟧,
+
+mit großem Interesse habe ich Ihre Anzeige gelesen. Seit sechs Jahren arbeite ich in der Buchhaltung und möchte mich gerne verändern. Über eine Einladung zum Gespräch freue ich mich.
+
+Mit freundlichen Grüßen
+⟦name#1⟧
+
+### ta_bewerbung_02
+Arbeitszeugnis
+
+Herr ⟦name#1⟧, geboren am 3. Mai 1990, war vom 1. April 2019 bis 30. September 2026 in unserem Unternehmen ⟦org#1⟧ als Projektleiter beschäftigt. Herr ⟦name#1.last⟧ erledigte seine Aufgaben stets zu unserer vollsten Zufriedenheit. Er war bei Kollegen und Kunden sehr beliebt. Wir bedauern sein Ausscheiden und wünschen ihm alles Gute.
+
+⟦postal_city#1⟧, 30. September 2026
+Geschäftsführer ⟦name#2⟧
+Personalleiterin ⟦name#3.last⟧
+
+### ta_bewerbung_03
+Lebenslauf
+
+Name: ⟦name#1⟧
+Adresse: ⟦street#1⟧, ⟦postal_city#1⟧
+E-Mail: bewerber@example.com
+
+2022 bis heute: Sachbearbeiterin bei ⟦org#1⟧
+2018 bis 2022: Assistentin bei ⟦org#2⟧
+2015 bis 2018: Lehre zur Bürokauffrau
+
+Sprachen: Deutsch (Muttersprache), Englisch (verhandlungssicher), Französisch (Grundkenntnisse). Kenntnisse: SAP, Excel, Lohnverrechnung.
+
+Referenzen auf Anfrage: Frau ⟦name#2⟧ (Abteilungsleiterin) und Herr ⟦name#3.last⟧.
+
+### ta_bewerbung_04
+Hallo ⟦name#1.first⟧,
+
+danke für deine Bewerbung als Pflegeassistent. Wir würden dich gerne zu einem Gespräch einladen. Es findet am Donnerstag, 10 Uhr, im ⟦org#1⟧ in der ⟦street#1⟧ statt. Dort triffst du Pflegedienstleiterin ⟦name#2.last⟧ und Kollegen ⟦name#3.last⟧. Bitte bring Zeugnisse mit.
+
+Bis dann
+⟦name#4⟧
+Personalabteilung
+
+### ta_bewerbung_05
+Zwischenzeugnis
+
+Frau ⟦name#1⟧ ist seit 2021 als Verkäuferin in unserem Geschäft ⟦org#1⟧ tätig. Sie berät Kunden freundlich und zeigt viel Eigeninitiative. Ihre Vorgesetzte, Filialleiterin ⟦name#2.last⟧, schätzt besonders ihre Zuverlässigkeit. Frau ⟦name#1.last⟧ verlässt uns auf eigenen Wunsch.
+
+Bei Fragen erreichen Sie uns unter ⟦street#1⟧, ⟦postal_city#1⟧.
+
+gez. ⟦name#2.initial⟧
+
+### ta_bewerbung_06
+Sehr geehrter Herr Dr. ⟦name#1.last⟧,
+
+ich bewerbe mich um die ausgeschriebene Stelle als Assistenzarzt an Ihrer Abteilung. Mein Doktorvater, Professor ⟦name#2⟧, hat mich bei der Bewerbung unterstützt. Meine Famulatur absolvierte ich bei ⟦org#1⟧. Lebenslauf und Zeugnisse liegen bei.
+
+Mit freundlichen Grüßen
+Mag. ⟦name#3⟧
+⟦street#1⟧, ⟦postal_city#1⟧
+
+### ta_bewerbung_07
+Referenzschreiben
+
+Hiermit bestätige ich, dass ich Frau ⟦name#1⟧ seit drei Jahren als Praktikantin und später als Mitarbeiterin in meiner Abteilung bei ⟦org#1⟧ kenne. Frau ⟦name#1.last⟧ arbeitet selbstständig und hat Kollegen wie ⟦name#2.first⟧ und ⟦name#3.first⟧ stets unterstützt. Ich empfehle sie uneingeschränkt.
+
+Abteilungsleiter ⟦name#4.last⟧
+⟦org#1⟧
+
+### ta_bewerbung_08
+Kündigung
+
+Sehr geehrter Herr ⟦name#1.last⟧,
+
+hiermit kündige ich mein Dienstverhältnis zum 31. Dezember 2026. Ich bedanke mich für die gute Zusammenarbeit mit Ihnen und den Kolleginnen ⟦name#2.first⟧ und ⟦name#3.first⟧. Bitte stellen Sie mir ein Dienstzeugnis aus und senden Sie es an ⟦street#1⟧, ⟦postal_city#1⟧.
+
+Freundliche Grüße
+⟦name#4⟧
+Mitarbeiterin ⟦org#1⟧
+
+### ta_bewerbung_09
+Betreff: Praktikum Sommer 2027
+
+Liebe Frau ⟦name#1.last⟧,
+
+ich bin Schüler der HTL ⟦org#1⟧ und suche einen Praktikumsplatz für Juli. Mein Lehrer, Professor ⟦name#2.last⟧, hat mir Ihre Firma ⟦org#2⟧ empfohlen. Meine Eltern, ⟦name#3⟧ und ⟦name#4⟧, sind einverstanden.
+
+Mit freundlichen Grüßen
+⟦name#5⟧
+Telefon 0660 1112223

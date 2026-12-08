@@ -1,0 +1,1462 @@
+{
+  "description": "Invented test set of personal data for pattern marking. All names, numbers and addresses are fictitious; IBANs are standard documentation examples, other numbers have valid check digits but are made up. Names (kind \"name\") cover each mention separately, first and last name together as one span, without salutation or title (\"Herr\", \"Dr.\"); companies and authorities are not names. Addresses have two parts: \"street\" (street with house number, stair, door or Top, or a P.O. box) and \"postal_city\" (postal code with city, including a country prefix such as \"A-\"); prepositions like \"in der\" are not part of the street, a city alone is not marked, and company addresses are marked too.",
+  "cases": [
+    {
+      "id": "email_simple",
+      "text": "Bitte antworten Sie an erika.musterfrau@beispiel.invalid bis Freitag.",
+      "expected": [
+        {
+          "kind": "email",
+          "start": 23,
+          "end": 56,
+          "value": "erika.musterfrau@beispiel.invalid"
+        }
+      ]
+    },
+    {
+      "id": "email_two_with_umlaut_local_part",
+      "text": "Kopie an max.mustermann@test.invalid und an büro-info@test.invalid",
+      "expected": [
+        {
+          "kind": "email",
+          "start": 9,
+          "end": 36,
+          "value": "max.mustermann@test.invalid"
+        },
+        {
+          "kind": "email",
+          "start": 44,
+          "end": 66,
+          "value": "büro-info@test.invalid"
+        }
+      ]
+    },
+    {
+      "id": "email_umlaut_domain",
+      "text": "Bestellung an info@bäckerei-muster.invalid senden",
+      "expected": [
+        {
+          "kind": "email",
+          "start": 14,
+          "end": 42,
+          "value": "info@bäckerei-muster.invalid"
+        }
+      ]
+    },
+    {
+      "id": "iban_at_spaced",
+      "text": "Bitte überweisen Sie auf AT61 1904 3002 3457 3201.",
+      "expected": [
+        {
+          "kind": "iban",
+          "start": 25,
+          "end": 49,
+          "value": "AT61 1904 3002 3457 3201"
+        }
+      ]
+    },
+    {
+      "id": "iban_de_compact",
+      "text": "Konto DE89370400440532013000, Verwendungszweck Rechnung 4711",
+      "expected": [
+        {
+          "kind": "iban",
+          "start": 6,
+          "end": 28,
+          "value": "DE89370400440532013000"
+        }
+      ]
+    },
+    {
+      "id": "iban_de_spaced_no_phone_inside",
+      "text": "IBAN: DE89 3704 0044 0532 0130 00",
+      "expected": [
+        {
+          "kind": "iban",
+          "start": 6,
+          "end": 33,
+          "value": "DE89 3704 0044 0532 0130 00"
+        }
+      ]
+    },
+    {
+      "id": "phone_at_mobile",
+      "text": "Rückruf unter +43 664 1234567 erbeten.",
+      "expected": [
+        {
+          "kind": "phone",
+          "start": 14,
+          "end": 29,
+          "value": "+43 664 1234567"
+        }
+      ]
+    },
+    {
+      "id": "phone_at_landline",
+      "text": "Tel. 0043 1 234 56 78 oder 0664/1234567",
+      "expected": [
+        {
+          "kind": "phone",
+          "start": 5,
+          "end": 21,
+          "value": "0043 1 234 56 78"
+        },
+        {
+          "kind": "phone",
+          "start": 27,
+          "end": 39,
+          "value": "0664/1234567"
+        }
+      ]
+    },
+    {
+      "id": "phone_de",
+      "text": "Büro Berlin: +49 (0)30 1234-5678",
+      "expected": [
+        {
+          "kind": "phone",
+          "start": 13,
+          "end": 32,
+          "value": "+49 (0)30 1234-5678"
+        }
+      ]
+    },
+    {
+      "id": "date_numeric",
+      "text": "Der Bescheid vom 12.03.2026 ist rechtskräftig.",
+      "expected": [
+        {
+          "kind": "date",
+          "start": 17,
+          "end": 27,
+          "value": "12.03.2026"
+        }
+      ]
+    },
+    {
+      "id": "date_spelled_austrian",
+      "text": "Geboren am 3. Jänner 1985 in Graz, Termin am 1. Feber 2026",
+      "expected": [
+        {
+          "kind": "date",
+          "start": 11,
+          "end": 25,
+          "value": "3. Jänner 1985"
+        },
+        {
+          "kind": "date",
+          "start": 45,
+          "end": 58,
+          "value": "1. Feber 2026"
+        }
+      ]
+    },
+    {
+      "id": "svnr_spaced",
+      "text": "Versicherungsnummer 1237 010180 laut Bescheid",
+      "expected": [
+        {
+          "kind": "svnr",
+          "start": 20,
+          "end": 31,
+          "value": "1237 010180"
+        }
+      ]
+    },
+    {
+      "id": "svnr_compact",
+      "text": "SV-Nr. 4563150385.",
+      "expected": [
+        {
+          "kind": "svnr",
+          "start": 7,
+          "end": 17,
+          "value": "4563150385"
+        }
+      ]
+    },
+    {
+      "id": "mixed_letter",
+      "text": "Sehr geehrte Frau Musterfrau, Ihre Zahlung vom 15. März 2026 auf AT61 1904 3002 3457 3201 ist eingelangt. Rückfragen an service@beispiel.invalid oder 0664 1234567.",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 18,
+          "end": 28,
+          "value": "Musterfrau"
+        },
+        {
+          "kind": "date",
+          "start": 47,
+          "end": 60,
+          "value": "15. März 2026"
+        },
+        {
+          "kind": "iban",
+          "start": 65,
+          "end": 89,
+          "value": "AT61 1904 3002 3457 3201"
+        },
+        {
+          "kind": "email",
+          "start": 120,
+          "end": 144,
+          "value": "service@beispiel.invalid"
+        },
+        {
+          "kind": "phone",
+          "start": 150,
+          "end": 162,
+          "value": "0664 1234567"
+        }
+      ]
+    },
+    {
+      "id": "negatives",
+      "text": "Betrag 1.234,56 EUR, Rest 0,50 EUR, Zimmer 0123, am 31.02.2026, Code AB12, Konto DE88370400440532013000, SV-Nr. 1238 010180",
+      "expected": []
+    },
+    {
+      "id": "fixture_kundenschreiben_1",
+      "fixture": "kundenschreiben_1.txt",
+      "text": "Erika Musterfrau\nMusterweg 12\n1010 Wien\n\nWien, 4. Oktober 2026\n\nBetreff: Änderung meiner Bankverbindung\n\nSehr geehrte Damen und Herren,\n\nbitte buchen Sie die Beiträge ab sofort von meinem neuen Konto AT59 2011 1000 0012 3456 ab.\nFür Rückfragen erreichen Sie mich unter 0664 2345678 oder erika.musterfrau@beispiel.invalid.\n\nMit freundlichen Grüßen\nErika Musterfrau\n",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 0,
+          "end": 16,
+          "value": "Erika Musterfrau"
+        },
+        {
+          "kind": "street",
+          "start": 17,
+          "end": 29,
+          "value": "Musterweg 12"
+        },
+        {
+          "kind": "postal_city",
+          "start": 30,
+          "end": 39,
+          "value": "1010 Wien"
+        },
+        {
+          "kind": "date",
+          "start": 47,
+          "end": 62,
+          "value": "4. Oktober 2026"
+        },
+        {
+          "kind": "iban",
+          "start": 200,
+          "end": 224,
+          "value": "AT59 2011 1000 0012 3456"
+        },
+        {
+          "kind": "phone",
+          "start": 269,
+          "end": 281,
+          "value": "0664 2345678"
+        },
+        {
+          "kind": "email",
+          "start": 287,
+          "end": 320,
+          "value": "erika.musterfrau@beispiel.invalid"
+        },
+        {
+          "kind": "name",
+          "start": 347,
+          "end": 363,
+          "value": "Erika Musterfrau"
+        }
+      ]
+    },
+    {
+      "id": "fixture_kundenschreiben_2",
+      "fixture": "kundenschreiben_2.txt",
+      "text": "Max Mustermann\nBeispielgasse 3/7\n8010 Graz\n\nGraz, am 17.09.2026\n\nSehr geehrte Frau Beispiel,\n\nwie telefonisch besprochen, sende ich Ihnen meine Versicherungsnummer 2819 140772.\nMein Geburtsdatum ist der 14. Juli 1972. Den Betrag von 1.250,00 EUR habe ich bereits überwiesen.\n\nFreundliche Grüße\nMax Mustermann\nTel. +43 316 555 12 34\n",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 0,
+          "end": 14,
+          "value": "Max Mustermann"
+        },
+        {
+          "kind": "street",
+          "start": 15,
+          "end": 32,
+          "value": "Beispielgasse 3/7"
+        },
+        {
+          "kind": "postal_city",
+          "start": 33,
+          "end": 42,
+          "value": "8010 Graz"
+        },
+        {
+          "kind": "date",
+          "start": 53,
+          "end": 63,
+          "value": "17.09.2026"
+        },
+        {
+          "kind": "name",
+          "start": 83,
+          "end": 91,
+          "value": "Beispiel"
+        },
+        {
+          "kind": "svnr",
+          "start": 164,
+          "end": 175,
+          "value": "2819 140772"
+        },
+        {
+          "kind": "date",
+          "start": 203,
+          "end": 216,
+          "value": "14. Juli 1972"
+        },
+        {
+          "kind": "name",
+          "start": 294,
+          "end": 308,
+          "value": "Max Mustermann"
+        },
+        {
+          "kind": "phone",
+          "start": 314,
+          "end": 331,
+          "value": "+43 316 555 12 34"
+        }
+      ]
+    },
+    {
+      "id": "fixture_kundenschreiben_3",
+      "fixture": "kundenschreiben_3.txt",
+      "text": "Sehr geehrtes Team,\n\nich ziehe am 1. Dezember 2026 nach München um und bitte um Umstellung meines Vertrags.\nMeine neue Rufnummer lautet +49 89 1234567, die Bankverbindung bleibt DE50 5001 0517 0648 4890 12.\nBitte bestätigen Sie die Änderung an jonas.beispiel@test.invalid.\n\nDanke und Grüße\nJonas Beispiel, Kundennummer KD-48213\n",
+      "expected": [
+        {
+          "kind": "date",
+          "start": 34,
+          "end": 50,
+          "value": "1. Dezember 2026"
+        },
+        {
+          "kind": "phone",
+          "start": 136,
+          "end": 150,
+          "value": "+49 89 1234567"
+        },
+        {
+          "kind": "iban",
+          "start": 178,
+          "end": 205,
+          "value": "DE50 5001 0517 0648 4890 12"
+        },
+        {
+          "kind": "email",
+          "start": 244,
+          "end": 271,
+          "value": "jonas.beispiel@test.invalid"
+        },
+        {
+          "kind": "name",
+          "start": 290,
+          "end": 304,
+          "value": "Jonas Beispiel"
+        }
+      ]
+    },
+    {
+      "id": "fixture_rechnung_1",
+      "fixture": "rechnung_1.txt",
+      "text": "RECHNUNG RE-2026-0042\n\nMusterfirma GmbH, Hauptplatz 1, 4020 Linz\nRechnungsdatum: 02.10.2026\nLeistungszeitraum: September 2026\n\nPos. 1  Beratung, 6 Stunden à 95,00 EUR      570,00 EUR\nPos. 2  Fahrtkosten                           42,50 EUR\nSumme netto                                  612,50 EUR\nUSt. 20 %                                    122,50 EUR\nGesamtbetrag                                 735,00 EUR\n\nZahlbar bis 16.10.2026 auf AT31 1200 0000 1234 5678.\nFragen zur Rechnung: buchhaltung@musterfirma.invalid\n",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 41,
+          "end": 53,
+          "value": "Hauptplatz 1"
+        },
+        {
+          "kind": "postal_city",
+          "start": 55,
+          "end": 64,
+          "value": "4020 Linz"
+        },
+        {
+          "kind": "date",
+          "start": 81,
+          "end": 91,
+          "value": "02.10.2026"
+        },
+        {
+          "kind": "date",
+          "start": 420,
+          "end": 430,
+          "value": "16.10.2026"
+        },
+        {
+          "kind": "iban",
+          "start": 435,
+          "end": 459,
+          "value": "AT31 1200 0000 1234 5678"
+        },
+        {
+          "kind": "email",
+          "start": 482,
+          "end": 513,
+          "value": "buchhaltung@musterfirma.invalid"
+        }
+      ]
+    },
+    {
+      "id": "fixture_rechnung_2",
+      "fixture": "rechnung_2.txt",
+      "text": "Beispiel Handwerk KG\nRechnung Nr. 2026/117 vom 21. Jänner 2026\n\nKunde: Erika Musterfrau, Kundennummer 30418\n\nReparatur Heizung               380,00 EUR\nMaterial                        126,40 EUR\nGesamt inkl. USt.               607,68 EUR\n\nBitte überweisen Sie den Betrag innerhalb von 14 Tagen auf DE29100100100987654321.\nTelefon Büro: 0043 2742 55 66 77\n",
+      "expected": [
+        {
+          "kind": "date",
+          "start": 47,
+          "end": 62,
+          "value": "21. Jänner 2026"
+        },
+        {
+          "kind": "name",
+          "start": 71,
+          "end": 87,
+          "value": "Erika Musterfrau"
+        },
+        {
+          "kind": "iban",
+          "start": 298,
+          "end": 320,
+          "value": "DE29100100100987654321"
+        },
+        {
+          "kind": "phone",
+          "start": 336,
+          "end": 354,
+          "value": "0043 2742 55 66 77"
+        }
+      ]
+    },
+    {
+      "id": "fixture_email_1",
+      "fixture": "email_1.txt",
+      "text": "Von: anna.muster@beispiel.invalid\nAn: kundendienst@musterfirma.invalid\nDatum: 08.10.2026 14:30\nBetreff: Termin verschieben\n\nHallo,\n\nleider kann ich den Termin am 12. Oktober 2026 nicht wahrnehmen.\nKönnen wir auf die Woche darauf ausweichen? Sie erreichen mich unter 0676 9876543.\n\nViele Grüße\nAnna Muster\n",
+      "expected": [
+        {
+          "kind": "email",
+          "start": 5,
+          "end": 33,
+          "value": "anna.muster@beispiel.invalid"
+        },
+        {
+          "kind": "email",
+          "start": 38,
+          "end": 70,
+          "value": "kundendienst@musterfirma.invalid"
+        },
+        {
+          "kind": "date",
+          "start": 78,
+          "end": 88,
+          "value": "08.10.2026"
+        },
+        {
+          "kind": "date",
+          "start": 162,
+          "end": 178,
+          "value": "12. Oktober 2026"
+        },
+        {
+          "kind": "phone",
+          "start": 266,
+          "end": 278,
+          "value": "0676 9876543"
+        },
+        {
+          "kind": "name",
+          "start": 293,
+          "end": 304,
+          "value": "Anna Muster"
+        }
+      ]
+    },
+    {
+      "id": "fixture_email_2",
+      "fixture": "email_2.txt",
+      "text": "Von: jürgen.größl@test.invalid\nAn: büro@bäckerei-muster.invalid\nBetreff: Bestellung für Samstag\n\nGrüß Gott,\n\nfür Samstag, 24. Oktober 2026 bestelle ich 3 Torten (Nr. 12, 15 und 21).\nDie Anzahlung von 50,00 EUR kommt heute von AT67 3400 0000 9876 5432.\n\nLg Jürgen Größl\n",
+      "expected": [
+        {
+          "kind": "email",
+          "start": 5,
+          "end": 30,
+          "value": "jürgen.größl@test.invalid"
+        },
+        {
+          "kind": "email",
+          "start": 35,
+          "end": 63,
+          "value": "büro@bäckerei-muster.invalid"
+        },
+        {
+          "kind": "date",
+          "start": 122,
+          "end": 138,
+          "value": "24. Oktober 2026"
+        },
+        {
+          "kind": "iban",
+          "start": 226,
+          "end": 250,
+          "value": "AT67 3400 0000 9876 5432"
+        },
+        {
+          "kind": "name",
+          "start": 256,
+          "end": 268,
+          "value": "Jürgen Größl"
+        }
+      ]
+    },
+    {
+      "id": "fixture_email_3",
+      "fixture": "email_3.txt",
+      "text": "Von: lena.beispiel@test.invalid\nAn: personal@musterfirma.invalid\nBetreff: Unterlagen Anmeldung\n\nHallo Frau Muster,\n\nanbei meine Daten für die Anmeldung zum 1. November 2026:\nSozialversicherungsnummer: 7329051163\nKonto: AT59 2011 1000 0012 3456\nMobil: +43 699 11223344\n\nDanke!\nLena Beispiel\n",
+      "expected": [
+        {
+          "kind": "email",
+          "start": 5,
+          "end": 31,
+          "value": "lena.beispiel@test.invalid"
+        },
+        {
+          "kind": "email",
+          "start": 36,
+          "end": 64,
+          "value": "personal@musterfirma.invalid"
+        },
+        {
+          "kind": "name",
+          "start": 107,
+          "end": 113,
+          "value": "Muster"
+        },
+        {
+          "kind": "date",
+          "start": 156,
+          "end": 172,
+          "value": "1. November 2026"
+        },
+        {
+          "kind": "svnr",
+          "start": 201,
+          "end": 211,
+          "value": "7329051163"
+        },
+        {
+          "kind": "iban",
+          "start": 219,
+          "end": 243,
+          "value": "AT59 2011 1000 0012 3456"
+        },
+        {
+          "kind": "phone",
+          "start": 251,
+          "end": 267,
+          "value": "+43 699 11223344"
+        },
+        {
+          "kind": "name",
+          "start": 276,
+          "end": 289,
+          "value": "Lena Beispiel"
+        }
+      ]
+    },
+    {
+      "id": "fixture_bescheid_1",
+      "fixture": "bescheid_1.txt",
+      "text": "Musterstadt, Magistrat\nGZ: MA 99/2026/0815\n\nBESCHEID\n\nHerr Max Mustermann, geboren am 05.11.1963, SV-Nr. 6048 300448,\nwird für den Zeitraum vom 1. März 2026 bis 31.08.2026 eine Beihilfe von 240,00 EUR monatlich gewährt.\n\nDie Auszahlung erfolgt auf das Konto AT31 1200 0000 1234 5678.\n\nBegründung: Die Voraussetzungen nach § 4 Abs. 2 sind erfüllt.\n\nRechtsmittelbelehrung: Gegen diesen Bescheid kann binnen vier Wochen Beschwerde erhoben werden.\nAuskünfte: Tel. +43 1 5550 1234, post@musterstadt.invalid\n",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 59,
+          "end": 73,
+          "value": "Max Mustermann"
+        },
+        {
+          "kind": "date",
+          "start": 86,
+          "end": 96,
+          "value": "05.11.1963"
+        },
+        {
+          "kind": "svnr",
+          "start": 105,
+          "end": 116,
+          "value": "6048 300448"
+        },
+        {
+          "kind": "date",
+          "start": 144,
+          "end": 156,
+          "value": "1. März 2026"
+        },
+        {
+          "kind": "date",
+          "start": 161,
+          "end": 171,
+          "value": "31.08.2026"
+        },
+        {
+          "kind": "iban",
+          "start": 258,
+          "end": 282,
+          "value": "AT31 1200 0000 1234 5678"
+        },
+        {
+          "kind": "phone",
+          "start": 460,
+          "end": 475,
+          "value": "+43 1 5550 1234"
+        },
+        {
+          "kind": "email",
+          "start": 477,
+          "end": 501,
+          "value": "post@musterstadt.invalid"
+        }
+      ]
+    },
+    {
+      "id": "fixture_bescheid_2",
+      "fixture": "bescheid_2.txt",
+      "text": "Beispielamt für Abgaben\nGeschäftszahl 2026-AB-3391\n\nAbgabenbescheid vom 30. September 2026\n\nFrau Erika Musterfrau, Musterweg 12, 1010 Wien\n\nDie Abgabe für das Jahr 2025 wird mit 1.874,20 EUR festgesetzt.\nDer Betrag ist bis 15.11.2026 auf DE50 5001 0517 0648 4890 12 einzuzahlen.\nBei Fragen: abgaben@beispielamt.invalid\n",
+      "expected": [
+        {
+          "kind": "date",
+          "start": 72,
+          "end": 90,
+          "value": "30. September 2026"
+        },
+        {
+          "kind": "name",
+          "start": 97,
+          "end": 113,
+          "value": "Erika Musterfrau"
+        },
+        {
+          "kind": "street",
+          "start": 115,
+          "end": 127,
+          "value": "Musterweg 12"
+        },
+        {
+          "kind": "postal_city",
+          "start": 129,
+          "end": 138,
+          "value": "1010 Wien"
+        },
+        {
+          "kind": "date",
+          "start": 223,
+          "end": 233,
+          "value": "15.11.2026"
+        },
+        {
+          "kind": "iban",
+          "start": 238,
+          "end": 265,
+          "value": "DE50 5001 0517 0648 4890 12"
+        },
+        {
+          "kind": "email",
+          "start": 291,
+          "end": 318,
+          "value": "abgaben@beispielamt.invalid"
+        }
+      ]
+    },
+    {
+      "id": "name_with_title",
+      "text": "Termin mit Dr. Anna Muster am Montag.",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 15,
+          "end": 26,
+          "value": "Anna Muster"
+        }
+      ]
+    },
+    {
+      "id": "name_adjective_surname",
+      "text": "Herr Klein hat heute angerufen.",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 5,
+          "end": 10,
+          "value": "Klein"
+        }
+      ]
+    },
+    {
+      "id": "name_noun_surname",
+      "text": "Sehr geehrte Frau Sommer, danke für Ihre Nachricht.",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 18,
+          "end": 24,
+          "value": "Sommer"
+        }
+      ]
+    },
+    {
+      "id": "name_first_name_only",
+      "text": "Danke, Erika, für die schnelle Antwort.",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 7,
+          "end": 12,
+          "value": "Erika"
+        }
+      ]
+    },
+    {
+      "id": "name_double_names",
+      "text": "Frau Anna-Lena Muster-Beispiel ist neu im Team.",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 5,
+          "end": 30,
+          "value": "Anna-Lena Muster-Beispiel"
+        }
+      ]
+    },
+    {
+      "id": "name_month_as_surname",
+      "text": "Frau Mai hat am 3. Mai 2026 angerufen.",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 5,
+          "end": 8,
+          "value": "Mai"
+        },
+        {
+          "kind": "date",
+          "start": 16,
+          "end": 27,
+          "value": "3. Mai 2026"
+        }
+      ]
+    },
+    {
+      "id": "name_lookalike_words_only",
+      "text": "Im Mai bleibt es klein und fein, der Winter kommt später.",
+      "expected": []
+    },
+    {
+      "id": "name_dative_herrn",
+      "text": "Bitte an Herrn Max Mustermann weiterleiten.",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 15,
+          "end": 29,
+          "value": "Max Mustermann"
+        }
+      ]
+    },
+    {
+      "id": "name_abbreviated_salutations",
+      "text": "Hr. Mustermann und Fr. Musterfrau kommen.",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 4,
+          "end": 14,
+          "value": "Mustermann"
+        },
+        {
+          "kind": "name",
+          "start": 23,
+          "end": 33,
+          "value": "Musterfrau"
+        }
+      ]
+    },
+    {
+      "id": "name_three_words",
+      "text": "z. Hd. Frau Anna Maria Muster",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 12,
+          "end": 29,
+          "value": "Anna Maria Muster"
+        }
+      ]
+    },
+    {
+      "id": "name_surname_comma_first_name",
+      "text": "Antragsteller: Mustermann, Max",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 15,
+          "end": 30,
+          "value": "Mustermann, Max"
+        }
+      ]
+    },
+    {
+      "id": "name_after_field_label",
+      "text": "Name: Erika Musterfrau",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 6,
+          "end": 22,
+          "value": "Erika Musterfrau"
+        }
+      ]
+    },
+    {
+      "id": "name_free_text_surname",
+      "text": "Ich habe gestern mit Huber telefoniert.",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 21,
+          "end": 26,
+          "value": "Huber"
+        }
+      ]
+    },
+    {
+      "id": "name_after_familie",
+      "text": "Familie Muster zieht um.",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 8,
+          "end": 14,
+          "value": "Muster"
+        }
+      ]
+    },
+    {
+      "id": "name_accents",
+      "text": "Frau Zoë Lefèvre hat geschrieben.",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 5,
+          "end": 16,
+          "value": "Zoë Lefèvre"
+        }
+      ]
+    },
+    {
+      "id": "name_polish_letters",
+      "text": "Herr Łukasz Wiśniewski ruft an.",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 5,
+          "end": 22,
+          "value": "Łukasz Wiśniewski"
+        }
+      ]
+    },
+    {
+      "id": "name_particles",
+      "text": "Herr van der Berg und Frau von Muster",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 5,
+          "end": 17,
+          "value": "van der Berg"
+        },
+        {
+          "kind": "name",
+          "start": 27,
+          "end": 37,
+          "value": "von Muster"
+        }
+      ]
+    },
+    {
+      "id": "name_uppercase_letterhead",
+      "text": "MAX MUSTERMANN\nMusterweg 12\n1010 Wien",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 0,
+          "end": 14,
+          "value": "MAX MUSTERMANN"
+        },
+        {
+          "kind": "street",
+          "start": 15,
+          "end": 27,
+          "value": "Musterweg 12"
+        },
+        {
+          "kind": "postal_city",
+          "start": 28,
+          "end": 37,
+          "value": "1010 Wien"
+        }
+      ]
+    },
+    {
+      "id": "name_initial_signature",
+      "text": "Gruß, M. Mustermann",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 6,
+          "end": 19,
+          "value": "M. Mustermann"
+        }
+      ]
+    },
+    {
+      "id": "name_email_header",
+      "text": "Von: Anna Muster <anna.muster@beispiel.invalid>",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 5,
+          "end": 16,
+          "value": "Anna Muster"
+        },
+        {
+          "kind": "email",
+          "start": 18,
+          "end": 46,
+          "value": "anna.muster@beispiel.invalid"
+        }
+      ]
+    },
+    {
+      "id": "name_genitive",
+      "text": "Musterfraus Antrag ist da, Frau Musterfrau wartet.",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 0,
+          "end": 10,
+          "value": "Musterfrau"
+        },
+        {
+          "kind": "name",
+          "start": 32,
+          "end": 42,
+          "value": "Musterfrau"
+        }
+      ]
+    },
+    {
+      "id": "name_pronoun_after_greeting",
+      "text": "Liebe Grüße\nDein Team",
+      "expected": []
+    },
+    {
+      "id": "name_title_after_salutation",
+      "text": "Sehr geehrter Herr Dr. Mustermann,",
+      "expected": [
+        {
+          "kind": "name",
+          "start": 23,
+          "end": 33,
+          "value": "Mustermann"
+        }
+      ]
+    },
+    {
+      "id": "address_inline",
+      "text": "Bitte senden Sie die Unterlagen an Musterweg 12, 1010 Wien.",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 35,
+          "end": 47,
+          "value": "Musterweg 12"
+        },
+        {
+          "kind": "postal_city",
+          "start": 49,
+          "end": 58,
+          "value": "1010 Wien"
+        }
+      ]
+    },
+    {
+      "id": "address_country_prefix",
+      "text": "Lieferadresse: Beispielstraße 5a, A-1010 Wien",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 15,
+          "end": 32,
+          "value": "Beispielstraße 5a"
+        },
+        {
+          "kind": "postal_city",
+          "start": 34,
+          "end": 45,
+          "value": "A-1010 Wien"
+        }
+      ]
+    },
+    {
+      "id": "address_german_postal_code",
+      "text": "Neue Anschrift: Musterallee 14-16, 80331 München",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 16,
+          "end": 33,
+          "value": "Musterallee 14-16"
+        },
+        {
+          "kind": "postal_city",
+          "start": 35,
+          "end": 48,
+          "value": "80331 München"
+        }
+      ]
+    },
+    {
+      "id": "address_stair_and_door",
+      "text": "Wohnhaft in der Musterzeile 3/2/7, 1100 Wien.",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 16,
+          "end": 33,
+          "value": "Musterzeile 3/2/7"
+        },
+        {
+          "kind": "postal_city",
+          "start": 35,
+          "end": 44,
+          "value": "1100 Wien"
+        }
+      ]
+    },
+    {
+      "id": "address_top_number",
+      "text": "Beispielgasse 8/Top 5\n8020 Graz",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 0,
+          "end": 21,
+          "value": "Beispielgasse 8/Top 5"
+        },
+        {
+          "kind": "postal_city",
+          "start": 22,
+          "end": 31,
+          "value": "8020 Graz"
+        }
+      ]
+    },
+    {
+      "id": "address_preposition_street",
+      "text": "Am Hang 5, 6020 Innsbruck",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 0,
+          "end": 9,
+          "value": "Am Hang 5"
+        },
+        {
+          "kind": "postal_city",
+          "start": 11,
+          "end": 25,
+          "value": "6020 Innsbruck"
+        }
+      ]
+    },
+    {
+      "id": "address_abbreviated_street",
+      "text": "Musterstr. 7, 50667 Köln",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 0,
+          "end": 12,
+          "value": "Musterstr. 7"
+        },
+        {
+          "kind": "postal_city",
+          "start": 14,
+          "end": 24,
+          "value": "50667 Köln"
+        }
+      ]
+    },
+    {
+      "id": "address_postbox",
+      "text": "Postfach 1234, 1010 Wien",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 0,
+          "end": 13,
+          "value": "Postfach 1234"
+        },
+        {
+          "kind": "postal_city",
+          "start": 15,
+          "end": 24,
+          "value": "1010 Wien"
+        }
+      ]
+    },
+    {
+      "id": "address_multiword_city",
+      "text": "Hauptstraße 1, 2700 Wiener Neustadt",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 0,
+          "end": 13,
+          "value": "Hauptstraße 1"
+        },
+        {
+          "kind": "postal_city",
+          "start": 15,
+          "end": 35,
+          "value": "2700 Wiener Neustadt"
+        }
+      ]
+    },
+    {
+      "id": "address_city_with_am",
+      "text": "Musterweg 3, 60311 Frankfurt am Main",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 0,
+          "end": 11,
+          "value": "Musterweg 3"
+        },
+        {
+          "kind": "postal_city",
+          "start": 13,
+          "end": 36,
+          "value": "60311 Frankfurt am Main"
+        }
+      ]
+    },
+    {
+      "id": "address_street_without_postal_code",
+      "text": "Treffpunkt ist die Musterstraße 4.",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 19,
+          "end": 33,
+          "value": "Musterstraße 4"
+        }
+      ]
+    },
+    {
+      "id": "address_lookalikes_only",
+      "text": "Siehe Seite 12, Zimmer 12 und Pos. 1. Betrag 1234 EUR, seit 2026 Kunde. Wien, 4. Oktober 2026",
+      "expected": [
+        {
+          "kind": "date",
+          "start": 78,
+          "end": 93,
+          "value": "4. Oktober 2026"
+        }
+      ]
+    },
+    {
+      "id": "address_street_without_suffix",
+      "text": "Graben 12, 1010 Wien",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 0,
+          "end": 9,
+          "value": "Graben 12"
+        },
+        {
+          "kind": "postal_city",
+          "start": 11,
+          "end": 20,
+          "value": "1010 Wien"
+        }
+      ]
+    },
+    {
+      "id": "address_two_word_street",
+      "text": "Kärntner Straße 5\n1010 Wien",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 0,
+          "end": 17,
+          "value": "Kärntner Straße 5"
+        },
+        {
+          "kind": "postal_city",
+          "start": 18,
+          "end": 27,
+          "value": "1010 Wien"
+        }
+      ]
+    },
+    {
+      "id": "address_two_word_weak_suffix",
+      "text": "Hoher Markt 8, 1010 Wien",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 0,
+          "end": 13,
+          "value": "Hoher Markt 8"
+        },
+        {
+          "kind": "postal_city",
+          "start": 15,
+          "end": 24,
+          "value": "1010 Wien"
+        }
+      ]
+    },
+    {
+      "id": "address_unter_den",
+      "text": "Unter den Linden 1, 10117 Berlin",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 0,
+          "end": 18,
+          "value": "Unter den Linden 1"
+        },
+        {
+          "kind": "postal_city",
+          "start": 20,
+          "end": 32,
+          "value": "10117 Berlin"
+        }
+      ]
+    },
+    {
+      "id": "address_platz_der",
+      "text": "Platz der Republik 1, 11011 Berlin",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 0,
+          "end": 20,
+          "value": "Platz der Republik 1"
+        },
+        {
+          "kind": "postal_city",
+          "start": 22,
+          "end": 34,
+          "value": "11011 Berlin"
+        }
+      ]
+    },
+    {
+      "id": "address_stiege_tuer",
+      "text": "Beispielgasse 4/Stiege 2/Tür 7, 1030 Wien",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 0,
+          "end": 30,
+          "value": "Beispielgasse 4/Stiege 2/Tür 7"
+        },
+        {
+          "kind": "postal_city",
+          "start": 32,
+          "end": 41,
+          "value": "1030 Wien"
+        }
+      ]
+    },
+    {
+      "id": "address_village_house_number",
+      "text": "Musterdorf 45\n4866 Musterdorf am See",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 0,
+          "end": 13,
+          "value": "Musterdorf 45"
+        },
+        {
+          "kind": "postal_city",
+          "start": 14,
+          "end": 36,
+          "value": "4866 Musterdorf am See"
+        }
+      ]
+    },
+    {
+      "id": "address_house_letter_with_space",
+      "text": "Musterstraße 12 a, 50667 Köln",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 0,
+          "end": 17,
+          "value": "Musterstraße 12 a"
+        },
+        {
+          "kind": "postal_city",
+          "start": 19,
+          "end": 29,
+          "value": "50667 Köln"
+        }
+      ]
+    },
+    {
+      "id": "address_after_label",
+      "text": "Anschrift: Lindenweg 7, 3100 St. Pölten",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 11,
+          "end": 22,
+          "value": "Lindenweg 7"
+        },
+        {
+          "kind": "postal_city",
+          "start": 24,
+          "end": 39,
+          "value": "3100 St. Pölten"
+        }
+      ]
+    },
+    {
+      "id": "address_city_district",
+      "text": "Musterweg 1, 1210 Wien-Floridsdorf",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 0,
+          "end": 11,
+          "value": "Musterweg 1"
+        },
+        {
+          "kind": "postal_city",
+          "start": 13,
+          "end": 34,
+          "value": "1210 Wien-Floridsdorf"
+        }
+      ]
+    },
+    {
+      "id": "address_city_an_der",
+      "text": "Hauptplatz 2, 8600 Bruck an der Mur",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 0,
+          "end": 12,
+          "value": "Hauptplatz 2"
+        },
+        {
+          "kind": "postal_city",
+          "start": 14,
+          "end": 35,
+          "value": "8600 Bruck an der Mur"
+        }
+      ]
+    },
+    {
+      "id": "address_german_country_prefix",
+      "text": "Musterweg 5, D-80331 München",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 0,
+          "end": 11,
+          "value": "Musterweg 5"
+        },
+        {
+          "kind": "postal_city",
+          "start": 13,
+          "end": 28,
+          "value": "D-80331 München"
+        }
+      ]
+    },
+    {
+      "id": "address_swiss",
+      "text": "Bahnhofstrasse 10, CH-8001 Zürich",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 0,
+          "end": 17,
+          "value": "Bahnhofstrasse 10"
+        },
+        {
+          "kind": "postal_city",
+          "start": 19,
+          "end": 33,
+          "value": "CH-8001 Zürich"
+        }
+      ]
+    },
+    {
+      "id": "address_weak_suffix_alone",
+      "text": "Treffpunkt am Hauptplatz 3.",
+      "expected": [
+        {
+          "kind": "street",
+          "start": 14,
+          "end": 26,
+          "value": "Hauptplatz 3"
+        }
+      ]
+    },
+    {
+      "id": "address_postal_city_alone",
+      "text": "Wir liefern nach 1010 Wien.",
+      "expected": [
+        {
+          "kind": "postal_city",
+          "start": 17,
+          "end": 26,
+          "value": "1010 Wien"
+        }
+      ]
+    },
+    {
+      "id": "address_lookalike_places",
+      "text": "Parkplatz 3 und Bahnsteig 4 sind frei, Innenhof 2 gesperrt.",
+      "expected": []
+    },
+    {
+      "id": "address_years_before_nouns",
+      "text": "Im Jahr 2026 Kunde geworden, seit 2020 Mitglied.",
+      "expected": []
+    }
+  ]
+}

@@ -1,0 +1,674 @@
+### ges_01_rechnung_tischlerei
+Rechnung Nr. 2026-0418
+
+⟦org|Tischlerei Wimmer e.U.⟧
+⟦street|Gewerbestraße 12⟧, ⟦postal_city|A-4600 Wels⟧
+Tel. ⟦phone|+43 7242 556677⟧
+
+Rechnungsempfängerin:
+Frau Katharina ⟦name|Reindl⟧
+⟦street|Lindenweg 5/2⟧
+⟦postal_city|4020 Linz⟧
+
+Rechnungsdatum: ⟦date|14.10.2026⟧
+
+Sehr geehrte Frau ⟦name|Reindl⟧,
+
+für die Anfertigung und Montage der Einbauküche in Eiche berechnen wir Ihnen laut Auftrag vom ⟦date|2. September 2026⟧ einen Gesamtbetrag von 8.940,00 Euro inklusive 20 % USt. Die Arbeitsplatte (Modell Nordland) wurde wie besprochen von der ⟦org|Steinmetz Kofler OG⟧ zugeschnitten.
+
+Bitte überweisen Sie den Betrag innerhalb von 14 Tagen auf unser Konto bei der ⟦org|Sparkasse Almtal⟧:
+IBAN ⟦iban|AT61 1904 3002 3457 3201⟧
+
+Bei Fragen erreichen Sie meinen Mitarbeiter Herrn ⟦name|Dominik Aigner⟧ unter ⟦email|aigner@tischlerei-wimmer.example.com⟧.
+
+Mit freundlichen Grüßen
+⟦name|Josef Wimmer⟧
+
+### ges_02_mahnung_erste
+Zahlungserinnerung
+
+⟦org|Schneider Haustechnik GmbH⟧
+⟦street|Postfach 112⟧
+⟦postal_city|D-90402 Nürnberg⟧
+
+An
+⟦org|Bauer & Koch Bürobedarf OHG⟧
+⟦street|Industriering 44⟧
+⟦postal_city|D-91052 Erlangen⟧
+
+Nürnberg, den ⟦date|9. November 2026⟧
+
+Sehr geehrter Herr ⟦name|Bauer⟧,
+
+leider konnten wir zu unserer Rechnung Nr. 88123 vom ⟦date|30.09.2026⟧ bisher keinen Zahlungseingang feststellen. Vermutlich ist die Zahlung nur übersehen worden. Bitte überweisen Sie den offenen Betrag von 1.284,50 Euro bis spätestens ⟦date|20.11.2026⟧ auf das Konto
+
+IBAN ⟦iban|DE89 3704 0044 0532 0130 00⟧
+
+Sollten Sie bereits bezahlt haben, betrachten Sie dieses Schreiben bitte als gegenstandslos. Rückfragen richten Sie gern an Frau ⟦name|Petra Lindner⟧ in unserer Buchhaltung, Durchwahl ⟦phone|0911 4455-23⟧.
+
+Freundliche Grüße
+i. A. ⟦name|P. Lindner⟧
+
+### ges_03_kuendigung_versicherung
+Von: ⟦name|Marlene Gruber⟧
+An: ⟦email|service@alpenschutz.example.com⟧
+
+Betreff: Kündigung Haushaltsversicherung, Polizze 5521-889
+
+Sehr geehrte Damen und Herren der ⟦org|Alpenschutz Versicherung AG⟧,
+
+hiermit kündige ich meine Haushaltsversicherung zum nächstmöglichen Termin. Bitte bestätigen Sie mir das Ende des Vertrags schriftlich.
+
+Meine Daten:
+⟦name|Marlene Gruber⟧
+⟦street|Hauptplatz 4, Top 5⟧
+⟦postal_city|3100 St. Pölten⟧
+
+Ich habe bereits bei einem anderen Anbieter abgeschlossen, daher ist ein Gegenangebot nicht nötig. Die Prämie für die Zeit bis zum Vertragsende wird wie bisher von meinem Konto abgebucht.
+
+Danke und freundliche Grüße
+⟦name|Marlene Gruber⟧
+
+### ges_04_lieferschein_gross
+Lieferschein 7741
+
+Absender: ⟦org|Obsthof Hinterleitner KG⟧, ⟦street|Dorfstraße 9⟧, ⟦postal_city|8330 Feldbach⟧
+Empfänger: ⟦org|Gasthaus zum Löwen GmbH⟧, ⟦street|Marktplatz 3⟧, ⟦postal_city|8010 Graz⟧
+
+Lieferdatum: ⟦date|5.11.2026⟧
+
+Pos. 1: Äpfel Gala, 12 Kisten
+Pos. 2: Birnen, 6 Kisten
+Pos. 3: Kürbis, 20 Stück
+
+Übernommen von: ⟦name|Nadir Yilmaz⟧
+Fahrer: ⟦name|Gerhard Pichler⟧
+
+Hinweis: Rampe 3 war besetzt, die Ware wurde bei Parkplatz 7 abgestellt. Seite 2 des Frachtbriefs liegt bei.
+
+### ges_05_angebot_dachdecker
+Angebot Nr. A-2026-117
+
+⟦org|Dachdeckerei Berger & Söhne GmbH⟧
+⟦street|Mühlgasse 21⟧
+⟦postal_city|A-5020 Salzburg⟧
+⟦email|office@berger-soehne.example.com⟧
+
+Herrn
+Mag. ⟦name|Thomas Eberharter⟧
+⟦street|Sonnenhang 8⟧
+⟦postal_city|A-5082 Grödig⟧
+
+Salzburg, ⟦date|12.10.2026⟧
+
+Sehr geehrter Herr Mag. ⟦name|Eberharter⟧,
+
+danke für Ihre Anfrage und den Termin vor Ort. Gerne bieten wir Ihnen die Sanierung Ihres Satteldachs wie folgt an:
+
+1. Abdecken der alten Eternitplatten und fachgerechte Entsorgung
+2. Neue Lattung und Unterspannbahn
+3. Eindeckung mit Tondachziegeln, Farbe Anthrazit
+4. Spenglerarbeiten (Dachrinne, Ortgang) durch unseren Partner ⟦org|Spenglerei Hödlmoser e.U.⟧
+5. Gerüststellung durch die ⟦org|Gerüstbau Pühringer GmbH⟧
+
+Der Gesamtpreis beträgt 31.480,00 Euro brutto. Für die Förderung beim Land hilft Ihnen gerne unser Herr ⟦name|Matthias Berger⟧, der Juniorchef. Sie erreichen ihn unter ⟦phone|+43 662 874512⟧.
+
+Alle Preise verstehen sich inklusive der Entsorgungskosten für den Bauschutt. Sollte sich beim Abdecken herausstellen, dass einzelne Sparren morsch sind, melden wir uns umgehend und besprechen mit Ihnen die zusätzlichen Kosten, bevor wir weiterarbeiten. Eine Pauschale für solche Fälle haben wir bewusst nicht aufgenommen, damit Sie nicht für etwas zahlen, das gar nicht nötig wird. Eine Fotodokumentation vor, während und nach den Arbeiten gehört selbstverständlich zu unserem Service und wird Ihnen als Datei übergeben, die Sie auch für die Förderstelle verwenden können.
+
+Zum Ablauf: Nach Auftragserteilung bestellen wir die Ziegel, die Lieferzeit beträgt derzeit etwa vier Wochen. Mit den Arbeiten beginnen wir, sobald das Wetter es zulässt, voraussichtlich in der zweiten Märzhälfte. Während der Bauzeit bleibt die Einfahrt für Lieferfahrzeuge frei, bitte stellen Sie keine Fahrzeuge dort ab. Ihre Nachbarn informieren wir vorab schriftlich. Die Bauaufsicht liegt bei unserem Vorarbeiter, der Sie täglich über den Stand informiert. Auf alle Arbeiten gewähren wir fünf Jahre Gewährleistung, auf das Material gelten die Herstellergarantien.
+
+Das Angebot gilt bis ⟦date|30.11.2026⟧. Die Zahlung erfolgt zu 30 % bei Auftragserteilung, der Rest nach Fertigstellung. Bei Annahme bitten wir um Unterschrift und Rücksendung.
+
+Mit freundlichen Grüßen
+⟦name|Stefan Berger⟧
+Geschäftsführer
+
+### ges_06_gemeindeverwaltung_abrechnung
+⟦org|Gemeindeverwaltung Kaltenbrunner & Partner GmbH⟧
+⟦street|Ringstraße 18⟧, ⟦postal_city|4400 Steyr⟧
+
+Betriebskostenabrechnung 2025
+Objekt: Wohnanlage Am Anger, ⟦street|Am Anger 3a⟧, ⟦postal_city|4400 Steyr⟧
+
+Sehr geehrte Frau ⟦name|Okafor⟧,
+
+anbei erhalten Sie die Abrechnung der Betriebskosten für Ihre Wohnung Top 7. Es ergibt sich eine Nachzahlung von 212,40 Euro, fällig zum ⟦date|15.12.2026⟧.
+
+Die Kosten für Müllabfuhr, Hausbetreuung und Lift entnehmen Sie bitte den Seiten 2 bis 4. Die Gartenpflege wurde von der ⟦org|Grünraum Hofstätter OG⟧ ausgeführt, den Winterdienst übernahm die ⟦org|Stadtservice Steyr⟧.
+
+Einsprüche richten Sie bitte innerhalb von sechs Wochen an Herrn ⟦name|Rudolf Kaltenbrunner⟧ oder an ⟦email|verwaltung@kaltenbrunner-hv.example.com⟧.
+
+Freundliche Grüße
+⟦name|Ines Kaltenbrunner⟧, Prokuristin
+
+### ges_07_berater_mandat
+Mandatsbestätigung
+
+Zwischen der ⟦org|Beratung Weinhofer & Partner KG⟧, ⟦street|Kärntner Straße 77⟧, ⟦postal_city|A-1010 Wien⟧ (im Folgenden Beratungsstelle) und der ⟦org|Pizzeria Da Marco OG⟧, ⟦street|Neubaugasse 14⟧, ⟦postal_city|A-1070 Wien⟧ (im Folgenden Mandantin) wird Folgendes vereinbart:
+
+1. Die Beratungsstelle übernimmt die laufende Buchhaltung sowie die Lohnverrechnung für derzeit vier Mitarbeiter.
+2. Die Jahresabschlüsse und die Steuererklärungen werden gegenüber dem ⟦org|Finanzamt Wien 1/23⟧ eingereicht.
+3. Ansprechperson auf Seite der Beratungsstelle ist Mag. ⟦name|Claudia Weinhofer⟧, auf Seite der Mandantin der Gesellschafter ⟦name|Marco Esposito⟧.
+
+Das Honorar beträgt monatlich pauschal 640 Euro. Die Mandatsbestätigung gilt ab ⟦date|1. Jänner 2027⟧.
+
+Wien, ⟦date|3.11.2026⟧
+
+____________________    ____________________
+⟦name|C. Weinhofer⟧         ⟦name|M. Esposito⟧
+
+### ges_08_geschaeftsbrief_kooperation
+Betreff: Kooperation Frühjahrsmesse
+
+Hallo Herr ⟦name|Winter⟧,
+
+wie telefonisch besprochen schicke ich Ihnen die Eckdaten. Unser Stand auf der Messe in Dornbirn hat 24 Quadratmeter, Sie bekommen Zimmer 3 im Messehaus für Ihre Gespräche. Die Standmiete teilen wir uns, Ihr Anteil beträgt 1.800 Euro.
+
+Die Rechnung stellt Ihnen die ⟦org|Vorarlberger Messebau GmbH⟧ direkt aus. Bitte melden Sie sich bis ⟦date|20.11.2026⟧ bei Frau ⟦name|Sabine Fink⟧ ⟦email|fink@vmb.example.com⟧.
+
+Beste Grüße
+⟦name|Lukas Hagen⟧
+⟦org|Hagen Werbetechnik e.U.⟧
+⟦phone|+43 5572 331144⟧
+
+### ges_09_mietvertrag_auszug
+Auszug aus dem Mietvertrag
+
+Vermieter: ⟦org|Service Fuchs & Söhne GmbH⟧, ⟦street|Bahnhofstraße 2⟧, ⟦postal_city|D-72764 Reutlingen⟧, vertreten durch Herrn ⟦name|Andreas Fuchs⟧
+
+Mieter: Herr ⟦name|Burak Demir⟧ und Frau ⟦name|Elif Demir⟧, bisher wohnhaft ⟦street|Gartenweg 6⟧, ⟦postal_city|D-72768 Reutlingen⟧
+
+§ 1 Mietsache
+Vermietet wird die Wohnung im 2. Obergeschoss des Hauses ⟦street|Uhlandstraße 31⟧, ⟦postal_city|D-72764 Reutlingen⟧ samt Kellerabteil und Stellplatz 7.
+
+§ 2 Mietzeit
+Das Mietverhältnis beginnt am ⟦date|1. Dezember 2026⟧ und läuft auf unbestimmte Zeit.
+
+§ 3 Miete
+Die Kaltmiete beträgt 890 Euro, die Vorauszahlung auf die Nebenkosten 210 Euro. Die Zahlung erfolgt auf das Konto des Vermieters bei der ⟦org|Kreissparkasse Reutlingen⟧, IBAN ⟦iban|DE89 3704 0044 0532 0130 00⟧.
+
+§ 3a Nebenkosten
+Zu den Nebenkosten zählen Wasser, Abwasser, Müllabfuhr, Hausmeisterdienste, Gartenpflege, Gebäudeversicherung und Allgemeinstrom. Die Heizkosten werden nach Verbrauch abgerechnet, ausgeführt von einem Messdienst, den der Vermieter bestimmt. Der Mieter erhält die Abrechnung spätestens zwölf Monate nach Ende des Abrechnungszeitraums. Einwände sind innerhalb von vier Wochen schriftlich zu erheben.
+
+§ 3b Schönheitsreparaturen und Haustiere
+Die Wohnung wird renoviert übergeben. Kleinreparaturen trägt der Mieter bis zu einem Betrag von 100 Euro je Einzelfall. Die Haltung von Katzen ist erlaubt, die Haltung von Hunden bedarf der Zustimmung. Eine Untervermietung ist nur mit schriftlicher Erlaubnis zulässig.
+
+§ 3c Betreten der Wohnung
+Der Vermieter oder ein von ihm Beauftragter darf die Wohnung nach vorheriger Ankündigung betreten, wenn ein sachlicher Grund vorliegt, zum Beispiel zur Ablesung von Zählern, zur Behebung von Schäden oder zur Besichtigung durch Kaufinteressenten. Die Ankündigung erfolgt mindestens 48 Stunden vorher. In dringenden Fällen, etwa bei einem Wasserschaden, ist der Zutritt auch ohne Ankündigung gestattet. Der Mieter hinterlässt dem Hausmeister einen Zweitschlüssel für den Notfall, der in einem versiegelten Umschlag aufbewahrt wird.
+
+§ 4 Kaution
+Die Kaution beträgt drei Monatsmieten.
+
+§ 5 Schlussbestimmungen
+Änderungen und Ergänzungen dieses Vertrags bedürfen der Schriftform. Sollte eine Bestimmung unwirksam sein, bleibt der Rest des Vertrags davon unberührt. Gerichtsstand ist Reutlingen.
+
+Reutlingen, ⟦date|2.11.2026⟧
+
+### ges_10_kuendigung_fitness
+Sehr geehrte Damen und Herren,
+
+ich kündige meine Mitgliedschaft im ⟦org|FitPoint Fitnessclub GmbH⟧ fristgerecht zum Ende der Laufzeit. Mitgliedsnummer 40-7731.
+
+Name: ⟦name|Tamara Schütz⟧
+Anschrift: ⟦street|Rosenstraße 14⟧, ⟦postal_city|D-04109 Leipzig⟧
+Geburtstag und weitere Angaben finden Sie in Ihrem System.
+
+Bitte schicken Sie mir die Bestätigung per Mail an ⟦email|tamara.schuetz@example.org⟧.
+
+Gruß
+T. ⟦name|Schütz⟧
+
+### ges_11_vertrag_werkvertrag
+Werkvertrag
+
+zwischen der ⟦org|Elektro Strasser GmbH⟧, ⟦street|Wiener Straße 140⟧, ⟦postal_city|A-3100 St. Pölten⟧, im Folgenden Auftragnehmer, und der ⟦org|Genossenschaft Wohnen Mariazell eGen⟧, ⟦street|Hauptstraße 5⟧, ⟦postal_city|A-8630 Mariazell⟧, im Folgenden Auftraggeber.
+
+Gegenstand: Erneuerung der Elektroinstallation in den Stiegen 1 bis 3.
+
+Der Auftragnehmer verpflichtet sich, die Arbeiten bis ⟦date|28.02.2027⟧ fertigzustellen. Bauleiter ist Herr DI ⟦name|Florian Strasser⟧. Für den Auftraggeber zeichnet Frau ⟦name|Gabriele Zottl⟧ verantwortlich.
+
+Die Abnahme erfolgt gemeinsam. ⟦name|Strasser⟧ haftet für Mängel nach den gesetzlichen Bestimmungen.
+
+### ges_12_chat_installateur
+[09:14] ⟦name|julia⟧: Guten Morgen, kommt der Installateur heute noch?
+[09:16] herr ⟦name|kramer⟧: Ja, ab 13 Uhr. Er heißt ⟦name|Ismail⟧, von der ⟦org|Kramer Sanitär e.U.⟧
+[09:17] ⟦name|julia⟧: Super. Adresse ist ⟦street|Schubertgasse 9/12⟧, ⟦postal_city|1090 Wien⟧
+[09:20] herr ⟦name|kramer⟧: Passt. Ruf an unter ⟦phone|0664 2233441⟧ wenn niemand aufmacht
+
+### ges_13_rechnung_it
+RECHNUNG
+
+⟦org|Pixelwerk Digital GmbH⟧
+⟦street|Lessingstraße 23⟧
+⟦postal_city|D-60325 Frankfurt am Main⟧
+
+Kunde: ⟦org|Autohaus Bergmann & Töchter KG⟧
+Ansprechpartnerin: Frau ⟦name|Lena Bergmann⟧
+
+Datum: ⟦date|25.10.2026⟧
+
+Leistungen:
+- Relaunch der Firmenwebsite, 42 Stunden
+- Einrichtung der Mailkonten, u. a. ⟦email|verkauf@autohaus-bergmann.example.com⟧
+- Schulung für zwei Mitarbeiter (⟦name|Bergmann⟧ und Frau ⟦name|Öztürk⟧)
+
+Summe: 4.760,00 Euro inkl. MwSt.
+
+Zahlbar an IBAN ⟦iban|DE89370400440532013000⟧.
+
+Vielen Dank für Ihren Auftrag!
+⟦name|Oliver Pixner⟧
+
+### ges_14_verein_schreiben
+Betreff: Ihre Unfallversicherung, Jahresgespräch
+
+Sehr geehrter Herr Dr. ⟦name|Hartmann⟧,
+
+im Namen der ⟦org|Vermittler Lechner GmbH⟧ bedanke ich mich für das Gespräch. Wie besprochen habe ich Angebote bei der ⟦org|Isartal Versicherung AG⟧ und der ⟦org|Kamptal Assekuranz⟧ eingeholt.
+
+Variante 1 kostet 38 Euro monatlich, Variante 2 mit höherer Invaliditätssumme 54 Euro. Für Ihre Frau, ⟦name|Birgit Hartmann⟧, empfehle ich dasselbe Paket.
+
+Rufen Sie mich gerne an: ⟦phone|+43 1 5557788⟧.
+
+Herzliche Grüße
+⟦name|Karl Lechner⟧
+⟦street|Praterstraße 62⟧, ⟦postal_city|1020 Wien⟧
+
+### ges_15_mahnung_zweite_lang
+Zweite Mahnung
+
+⟦org|Möbelhaus Brandstätter GmbH⟧
+Buchhaltung
+⟦street|Industrieweg 31⟧
+⟦postal_city|A-4810 Gmunden⟧
+Tel. ⟦phone|07612/445566⟧
+
+Frau
+⟦name|Sandra Pointner⟧
+⟦street|Seestraße 17⟧
+⟦postal_city|A-4810 Gmunden⟧
+
+Gmunden, ⟦date|4. November 2026⟧
+
+Kundennummer 80441, Rechnung vom ⟦date|2. September 2026⟧
+
+Sehr geehrte Frau ⟦name|Pointner⟧,
+
+trotz unserer Zahlungserinnerung vom ⟦date|6.10.2026⟧ ist die Rechnung über 2.350,00 Euro für Ihr Schlafzimmer (Modell Alpenrose, Lieferung durch die ⟦org|Spedition Reisinger KG⟧) weiterhin offen.
+
+Wir ersuchen Sie, den Betrag samt Mahnspesen von 15 Euro bis spätestens ⟦date|14.11.2026⟧ auf unser Konto zu überweisen:
+
+IBAN ⟦iban|AT61 1904 3002 3457 3201⟧
+
+Sollte der Betrag nicht eingehen, müssen wir die Angelegenheit an die ⟦org|Kreditschutz Inkasso GmbH⟧ übergeben. Dadurch entstehen für Sie zusätzliche Kosten, die wir gerne vermeiden möchten.
+
+Unsere Zahlungsbedingungen haben Sie mit der Auftragsbestätigung erhalten. Danach war die gesamte Summe vierzehn Tage nach Lieferung fällig. Dieser Termin ist seit mehr als sechs Wochen verstrichen, ohne dass wir von Ihnen eine Rückmeldung erhalten haben, obwohl wir mehrfach versucht haben, Sie telefonisch zu erreichen.
+
+Wir weisen darauf hin, dass die Ware bis zur vollständigen Bezahlung in unserem Eigentum bleibt. Das Schlafzimmer wurde am ⟦date|18.09.2026⟧ durch zwei Mitarbeiter unserer Spedition aufgebaut, die Abnahme hat Ihr Mann, Herr ⟦name|Christoph Pointner⟧, bestätigt. Beanstandungen sind uns innerhalb der gesetzlichen Frist mitgeteilt worden, es liegen keine vor. Der Zahlungsanspruch ist daher unbestritten. Ein Rückbau oder eine Rücknahme kommt nicht in Betracht, solange die Rechnung offen ist.
+
+Falls es Schwierigkeiten gibt, melden Sie sich bitte. Herr ⟦name|Brandstätter⟧ hat Verständnis für Ratenzahlungen, wenn Sie vorher mit uns Kontakt aufnehmen. Ihre Ansprechpartnerin ist Frau ⟦name|Eva Mayrhofer⟧, erreichbar unter ⟦email|mayrhofer@moebel-brandstaetter.example.com⟧.
+
+Bitte beachten Sie: Zahlungen nach dem ⟦date|14.11.2026⟧ können nicht mehr berücksichtigt werden. Die Sache liegt dann bei der Geschäftsführung, zu der ⟦name|Franz Brandstätter⟧ und ⟦name|Hannelore Brandstätter⟧ gehören.
+
+Wir hoffen sehr, dass sich die Angelegenheit in den nächsten Tagen ohne weitere Schritte erledigen lässt, und danken Ihnen für Ihr Verständnis.
+
+Mit freundlichen Grüßen
+⟦name|Eva Mayrhofer⟧
+Debitorenbuchhaltung
+
+### ges_16_lieferschein_deutschland
+Lieferschein
+
+Von: ⟦org|Getränke Hoffmann GmbH & Co. KG⟧
+Lagerstraße 8, ⟦postal_city|D-45127 Essen⟧
+
+Für: ⟦org|Café Bohne e.V.⟧
+⟦street|Kirchplatz 1⟧
+⟦postal_city|D-45239 Essen⟧
+
+Datum: ⟦date|3.11.2026⟧
+
+20 Kästen Mineralwasser
+10 Kästen Apfelsaftschorle
+4 Fass Pils
+
+Empfangen: ⟦name|Yasemin Kaya⟧
+Der Fahrer, Herr ⟦name|Wolf⟧, hat die Rechnung vorab per Mail an ⟦email|kasse@cafebohne.example.org⟧ geschickt.
+
+### ges_17_angebot_maler
+Angebot Malerarbeiten
+
+⟦org|Malerbetrieb Gollner e.U.⟧
+⟦street|Fischergasse 6⟧, ⟦postal_city|9020 Klagenfurt⟧
+
+Sehr geehrte Frau Dr. ⟦name|Ulrike Moser⟧,
+
+für das Streichen Ihrer Praxisräume bieten wir an:
+- Wände und Decken im Wartezimmer und in Zimmer 3
+- Lackierung der Türen
+- Abdeckarbeiten
+
+Preis: 3.120,00 Euro. Gültig bis ⟦date|15.12.2026⟧.
+
+Ihr ⟦name|Gollner⟧
+
+### ges_18_vertragsauszug_dienstleistung
+Auszug Rahmenvertrag Reinigung
+
+Auftraggeber: ⟦org|Beratungsstelle Dr. Fischer & Kollegen⟧, ⟦street|Tuchlauben 11⟧, ⟦postal_city|A-1010 Wien⟧
+Auftragnehmer: ⟦org|Glanzwerk Gebäudereinigung GmbH⟧, ⟦street|Simmeringer Hauptstraße 90⟧, ⟦postal_city|A-1110 Wien⟧
+
+Laufzeit: Beginn ⟦date|1.1.2027⟧, Dauer zwei Jahre.
+Reinigung: dreimal pro Woche, jeweils ab 17 Uhr.
+Entgelt: 1.150 Euro monatlich netto.
+
+Verantwortlich: Herr Mag. ⟦name|Georg Fischer⟧ (Beratungsstelle) und Frau ⟦name|Mirela Popescu⟧ (Glanzwerk).
+
+### ges_19_chat_kunde
+[14:02] ⟦name|anna⟧: wer war nochmal bei ⟦org|Gartenbau Reiter GmbH⟧ zuständig?
+[14:03] ⟦name|max⟧: der ⟦name|Reiter⟧ selbst, ⟦name|Peter Reiter⟧
+[14:03] ⟦name|anna⟧: ok, ich schreib ihm an ⟦email|p.reiter@gartenbau-reiter.example.com⟧
+[14:05] ⟦name|max⟧: Und frag nach dem Termin am ⟦date|18.11.2026⟧
+
+### ges_20_kuendigung_mietvertrag_gewerbe
+Einschreiben
+
+⟦org|Bäckerei Steiner GmbH⟧
+vertreten durch Frau ⟦name|Hedwig Steiner⟧
+⟦street|Marktgasse 4⟧
+⟦postal_city|A-6020 Innsbruck⟧
+
+An die
+⟦org|Gemeindeverwaltung Tirol Immo GmbH⟧
+⟦street|Maria-Theresien-Straße 30⟧
+⟦postal_city|A-6020 Innsbruck⟧
+
+Innsbruck, ⟦date|5. November 2026⟧
+
+Kündigung des Geschäftslokals
+
+Sehr geehrte Damen und Herren,
+
+wir kündigen das Mietverhältnis über das Geschäftslokal in der Marktgasse zum ⟦date|30.06.2027⟧. Die Kündigungsfrist von sechs Monaten ist damit eingehalten.
+
+Die Übergabe möchten wir gemeinsam mit Herrn ⟦name|Reinhard Egger⟧ durchführen.
+
+Hochachtungsvoll
+⟦name|Hedwig Steiner⟧
+
+### ges_21_rechnung_kfz
+Werkstattrechnung
+
+⟦org|Kfz-Meisterbetrieb Hahn & Sohn⟧
+⟦street|Am Güterbahnhof 3⟧
+⟦postal_city|D-38106 Braunschweig⟧
+Tel. ⟦phone|0531 7788990⟧
+
+Kunde: Herr ⟦name|Ahmet Çelik⟧
+Fahrzeug: Kombi, Baujahr 2017
+
+Arbeiten:
+- Ölwechsel und Inspektion
+- Bremsbeläge vorn
+- Hauptuntersuchung bei der ⟦org|Prüfstelle Südost e.V.⟧
+
+Gesamt: 612,30 Euro.
+
+Datum: ⟦date|29.10.2026⟧
+
+Danke, Herr ⟦name|Çelik⟧. Bis zum nächsten Mal!
+⟦name|Torsten Hahn⟧
+
+### ges_22_geschaeftsbrief_neukunde
+Sehr geehrte Frau ⟦name|Vogel⟧,
+
+herzlich willkommen bei der ⟦org|Stadtwerke Hallein GmbH⟧! Ihr Stromliefervertrag beginnt am ⟦date|1. Dezember 2026⟧. Ihre Kundennummer lautet 100-22981.
+
+Der Abschlag beträgt 78 Euro monatlich und wird von Ihrem Konto eingezogen.
+
+Falls Sie Fragen haben, schreiben Sie an ⟦email|kundenservice@stadtwerke-hallein.example.com⟧.
+
+Beste Grüße
+⟦name|Roland Strasser⟧
+Kundenbetreuung
+
+### ges_23_angebot_umzug
+Angebot Umzug
+
+⟦org|Umzüge Kolb & Brunner OG⟧
+⟦street|Hafenstraße 55⟧, ⟦postal_city|4020 Linz⟧
+Telefon ⟦phone|0732 998877⟧
+
+Für Familie ⟦name|Radovanović⟧
+von ⟦street|Wiener Straße 200⟧, ⟦postal_city|4020 Linz⟧
+nach ⟦street|Bergstraße 12⟧, ⟦postal_city|5020 Salzburg⟧
+
+Umzugstermin: ⟦date|12.12.2026⟧
+
+Leistung: drei Mann, ein 7,5-Tonner, Verpackungsmaterial, Möbelmontage.
+Preis: pauschal 1.690 Euro.
+
+Frau ⟦name|Ivana Radovanović⟧ bestätigt bitte bis zum ⟦date|20.11.2026⟧.
+
+### ges_24_beratung_brief_lang
+⟦org|Beratungsstelle Steuer & Recht Dr. Albrecht PartG mbB⟧
+⟦street|Königsallee 92⟧
+⟦postal_city|D-40212 Düsseldorf⟧
+
+Herrn ⟦name|Matthias Sommer⟧
+
+Düsseldorf, ⟦date|2. November 2026⟧
+
+Ihre Einkommensteuererklärung 2025
+
+Sehr geehrter Herr ⟦name|Sommer⟧,
+
+wir haben Ihre Unterlagen geprüft und die Erklärung vorbereitet. Aus Ihrer Selbstständigkeit mit der ⟦org|Sommer Grafikdesign UG⟧ ergibt sich ein Gewinn, der nach unserer Berechnung zu einer Nachzahlung führt. Der genaue Betrag steht auf Seite 3 der Anlage.
+
+Drei Punkte möchten wir gesondert ansprechen. Erstens: Die Fahrtkosten zu Ihrem Kunden, der ⟦org|Medienhaus Rhein GmbH⟧ in ⟦street|Rheinuferstraße 4⟧, ⟦postal_city|D-50667 Köln⟧, haben wir nach der Entfernungspauschale angesetzt. Zweitens: Für das Arbeitszimmer fehlt uns noch der Grundriss. Drittens: Die Beiträge zur Altersvorsorge bei der ⟦org|Rheinland Vorsorge AG⟧ haben wir berücksichtigt, hierzu benötigen wir jedoch die Bescheinigung.
+
+Ihre Frau ⟦name|Katja Sommer⟧ hat uns telefonisch mitgeteilt, dass sie gemeinsam veranlagt werden möchte. Wir haben das so vorbereitet; bitte bestätigen Sie es kurz, weil beide Ehegatten unterschreiben müssen. ⟦name|Sommers⟧ Zusammenveranlagung bringt in Ihrem Fall einen Vorteil von mehreren hundert Euro.
+
+Die Erklärung geht erst an das ⟦org|Finanzamt Düsseldorf-Altstadt⟧, wenn wir von Ihnen die unterschriebene Vollmacht und die fehlenden Belege haben. Die Frist läuft bis ⟦date|31.07.2027⟧, es besteht also kein Zeitdruck.
+
+Zur Vorbereitung des Gesprächs am ⟦date|19.11.2026⟧ bitten wir Sie, die folgenden Unterlagen mitzubringen: die Belege zu Ihren Betriebsausgaben, den Mietvertrag Ihres Ateliers, die Kontoauszüge der Geschäftskonten sowie die Rechnungen an Ihre drei größten Auftraggeber. Falls Sie im Laufe des Jahres Geräte angeschafft haben, genügt jeweils eine Kopie der Rechnung. Wir prüfen dann gemeinsam, ob sich ein Investitionsabzugsbetrag lohnt. Zimmer 3 in unserer Beratungsstelle ist für Sie reserviert, Parkplätze finden Sie im Hof.
+
+Bitte beachten Sie außerdem, dass Belege, die Sie nur digital vorliegen haben, als PDF reichen. Ein Ausdruck ist nicht nötig, solange der Absender erkennbar ist.
+
+Unser Honorar richtet sich nach der Gebührenordnung. Eine Rechnung erhalten Sie getrennt von unserer Mitarbeiterin ⟦name|Dagmar Voss⟧, die auch Ihre Rückfragen beantwortet: ⟦phone|0211 8899-12⟧ oder ⟦email|voss@steuer-recht-albrecht.example.com⟧.
+
+Mit freundlichen Grüßen
+Dr. ⟦name|Jürgen Albrecht⟧
+Berater
+
+### ges_25_versicherung_police
+Versicherungsbestätigung
+
+Versicherer: ⟦org|Bergland Versicherung VVaG⟧
+Versicherungsnehmer: ⟦org|Sattler Bau GmbH⟧, ⟦street|Gewerbepark 1⟧, ⟦postal_city|A-6330 Kufstein⟧
+Mitversicherte Person: ⟦name|Wolfgang Sattler⟧
+
+Betriebshaftpflicht, Deckungssumme 3 Mio. Euro.
+Beginn: ⟦date|1. November 2026⟧
+
+Vermittelt durch Kassier ⟦name|Heinz Obermoser⟧, ⟦phone|+43 5372 66221⟧.
+
+### ges_26_rechnung_catering
+Rechnung
+
+⟦org|Festtafel Catering Schmid e.U.⟧, ⟦street|Gaisbergstraße 18⟧, ⟦postal_city|5020 Salzburg⟧
+
+An: ⟦org|Sportverein Union Anif⟧
+z. H. Frau ⟦name|Monika Huber⟧
+⟦street|Vereinsweg 2⟧
+⟦postal_city|5081 Anif⟧
+
+Veranstaltung am ⟦date|17.10.2026⟧: Buffet für 85 Personen.
+
+Betrag: 2.975,00 Euro.
+
+Überweisung an ⟦iban|AT611904300234573201⟧ binnen 10 Tagen.
+
+⟦name|Schmid⟧ bedankt sich für das Vertrauen.
+Ihre ⟦name|Helga Schmid⟧
+
+### ges_27_vertrag_agentur
+Auszug aus dem Agenturvertrag
+
+§ 1 Vertragsparteien
+Die ⟦org|Möbelmanufaktur Reichl AG⟧ mit Sitz in ⟦street|Werkstraße 10⟧, ⟦postal_city|D-83022 Rosenheim⟧, und Herr ⟦name|Vincent Dubois⟧, Handelsvertreter, wohnhaft ⟦street|Rue-Pasteur-Weg 3⟧, ⟦postal_city|D-79098 Freiburg⟧.
+
+§ 2 Gebiet
+⟦name|Dubois⟧ betreut Süddeutschland und die Schweiz.
+
+§ 3 Provision
+8 % auf den Nettoumsatz. Abrechnung quartalsweise.
+
+§ 4 Laufzeit
+Ab ⟦date|1.1.2027⟧ für drei Jahre. Paragraph 5 regelt die Kündigung.
+
+### ges_28_chat_buero
+[10:30] ⟦name|claudia⟧: Der Kunde von der ⟦org|Pichler Elektrotechnik GmbH⟧ hat angerufen.
+[10:31] ⟦name|ben⟧: Meinst du den ⟦name|Pichler⟧ oder seinen Bruder?
+[10:31] ⟦name|claudia⟧: ⟦name|Walter Pichler⟧, der Ältere. Nummer ⟦phone|0699 1122334⟧
+[10:32] ⟦name|ben⟧: Danke, ich ruf zurück.
+
+### ges_29_kuendigung_abo
+Kündigung
+
+Sehr geehrte Damen und Herren,
+
+hiermit kündige ich mein Zeitungsabonnement beim ⟦org|Tagblatt Verlag GmbH⟧ zum ⟦date|31.12.2026⟧.
+
+⟦name|Friedrich Lang⟧
+⟦street|Gussriegelstraße 4/3/12⟧
+⟦postal_city|A-1100 Wien⟧
+⟦email|f.lang@example.org⟧
+
+### ges_30_gemeindeverwaltung_mitteilung
+Mitteilung an alle Eigentümer
+
+Liebe Eigentümerinnen und Eigentümer,
+
+die Eigentümerversammlung der Anlage ⟦street|Parkallee 14⟧, ⟦postal_city|D-22605 Hamburg⟧ findet am ⟦date|24. November 2026⟧ statt, Beginn 19 Uhr im Gemeindesaal, Raum 3.
+
+Tagesordnung u. a.: Heizungstausch, Fassadenanstrich, Neuwahl des Beirats.
+
+Die Verwalterin ⟦name|Brigitte Hansen⟧ von der ⟦org|Nordhaus Verwaltung GmbH⟧ lädt herzlich ein. Anträge bitte vorab an ⟦email|hansen@nordhaus.example.com⟧.
+
+Beirat bisher: ⟦name|Jens Petersen⟧, ⟦name|Ingrid Petersen⟧ und ⟦name|Olaf Brandt⟧.
+
+### ges_31_angebot_photovoltaik
+Angebot Photovoltaikanlage
+
+⟦org|Sonnenkraft Energietechnik GmbH⟧
+⟦street|Solarstraße 7⟧, ⟦postal_city|A-7000 Eisenstadt⟧
+
+Sehr geehrte Familie ⟦name|Horvath⟧,
+
+vielen Dank für Ihr Interesse. Für Ihr Einfamilienhaus in ⟦street|Weinbergweg 15⟧, ⟦postal_city|7000 Eisenstadt⟧ schlagen wir eine Anlage mit 9,8 kWp samt Speicher vor.
+
+Preis: 17.900,00 Euro netto. Angebot gültig bis ⟦date|31.12.2026⟧.
+
+Ihr Berater ⟦name|Gabor Szabo⟧, ⟦phone|+43 2682 77123⟧
+
+### ges_32_rechnung_architekt
+Honorarnote
+
+⟦org|Architekturbüro Lang ZT GmbH⟧
+⟦street|Burggasse 25⟧
+⟦postal_city|A-8010 Graz⟧
+
+Bauvorhaben: Dachgeschossausbau für ⟦name|Elisabeth Gruber-Wieser⟧
+Planungsleistung bis zur Einreichung bei der ⟦org|Baubehörde Graz⟧
+
+Honorar: 6.400,00 Euro zuzüglich 20 % USt.
+
+Graz, ⟦date|30.10.2026⟧
+DI ⟦name|Martin Lang⟧
+
+### ges_33_lieferschein_kurz
+Lieferschein 912
+⟦org|Fliesen Pohl OG⟧ an ⟦org|Familienunternehmen Winkler GmbH⟧
+Baustelle ⟦street|Talstraße 41⟧, ⟦postal_city|9500 Villach⟧
+Datum ⟦date|4.11.2026⟧
+48 m² Feinsteinzeug, 12 Sack Kleber
+Übernahme: ⟦name|Winkler jun.⟧
+
+### ges_34_verein_angebot_lang
+⟦org|Finanz- und Vermittler Hartl OG⟧
+⟦street|Landstraße 99⟧, ⟦postal_city|A-4020 Linz⟧
+Tel. ⟦phone|0732 6677-0⟧, ⟦email|office@hartl-verein.example.com⟧
+
+Linz, ⟦date|6. November 2026⟧
+
+Frau
+Mag. ⟦name|Sophie Aichinger⟧
+⟦street|Prinz-Eugen-Straße 8⟧
+⟦postal_city|4020 Linz⟧
+
+Betreff: Vergleich Ihrer Rechtsschutzversicherung
+
+Sehr geehrte Frau Mag. ⟦name|Aichinger⟧,
+
+wie in unserem Telefonat vereinbart habe ich Ihre bestehende Rechtsschutzversicherung bei der ⟦org|Pannonia Rechtsschutz⟧ mit zwei Alternativen verglichen. Die Ergebnisse finden Sie auf den Seiten 2 und 3.
+
+Ihr derzeitiger Vertrag kostet jährlich 410 Euro und deckt Privat-, Verkehrs- und Wohnrechtsschutz ab. Bei der ⟦org|Alpenland Versicherung AG⟧ erhalten Sie dieselbe Deckung bereits für 365 Euro, allerdings mit einer Selbstbehaltsgrenze von 150 Euro. Der dritte Anbieter, die ⟦org|Nordstern Schutz AG⟧, bietet den besten Leistungsumfang, ist jedoch mit 470 Euro auch am teuersten.
+
+Meine Empfehlung: Bleiben Sie beim derzeitigen Anbieter und verhandeln Sie über einen Rabatt bei längerer Laufzeit. Ich habe vorab mit Herrn ⟦name|Dietmar Haslinger⟧ gesprochen, dem Gebietsleiter. Er signalisierte Bereitschaft, den Preis auf 380 Euro zu senken.
+
+Zu beachten: Ein Wechsel ist nur zum Hauptfälligkeitstag am ⟦date|1. April 2027⟧ möglich, die Kündigung muss drei Monate vorher bei uns eingehen. Ihre bisherigen Schadensfälle, darunter der Streit mit Ihrem früheren Vermieter ⟦name|Ernst Haidinger⟧, wurden von allen Anbietern berücksichtigt.
+
+Noch ein Hinweis zur Prämienentwicklung: Alle drei Anbieter haben für das kommende Jahr eine Anpassung von rund drei Prozent angekündigt. Das ändert die Reihenfolge der Angebote nicht, sollte aber in Ihre Planung einfließen. Außerdem empfehle ich, die Wartezeit von drei Monaten für Streitigkeiten im Wohnrecht zu beachten, die bei einem Neuabschluss wieder neu zu laufen beginnt. Bei Ihrem bisherigen Vertrag ist sie längst abgelaufen. Auch das spricht für das Verbleiben.
+
+Falls Sie Fragen zu den Bedingungen haben, lese ich Ihnen die wichtigsten Klauseln gern am Telefon vor.
+
+Die Entscheidung liegt bei Ihnen. Gerne kommen wir zu einem Termin in Ihr Büro, oder Sie besuchen uns. Ihre Betreuerin ⟦name|Nicole Hartl⟧ ist ab Montag wieder erreichbar.
+
+Mit besten Grüßen
+⟦name|Alois Hartl⟧
+Geschäftsführer
+
+### ges_35_vertragsauszug_lizenz
+Auszug Lizenzvertrag
+
+Lizenzgeber: ⟦org|Kreativ Studio Brandl KG⟧, ⟦street|Lerchenfelder Gürtel 12⟧, ⟦postal_city|1160 Wien⟧
+Lizenznehmer: ⟦org|Verlag Neuhaus & Co⟧, ⟦street|Verlagsallee 5⟧, ⟦postal_city|D-80331 München⟧
+
+Der Lizenzgeber räumt das Recht ein, die Illustrationen von ⟦name|Anja Brandl⟧ in Printmedien zu nutzen. Das Honorar beträgt 2.400 Euro pauschal, zahlbar auf IBAN ⟦iban|AT61 1904 3002 3457 3201⟧.
+
+Unterzeichnet am ⟦date|27.10.2026⟧ in Wien von ⟦name|Anja Brandl⟧ und ⟦name|Clemens Neuhaus⟧.
+
+### ges_36_geschaeftsbrief_lieferverzug
+Sehr geehrter Herr ⟦name|Meier⟧,
+
+leider verzögert sich die Lieferung Ihrer Bestellung 55012. Unser Zulieferer, die ⟦org|Metallbau Kraus GmbH⟧ aus ⟦postal_city|D-98527 Suhl⟧, hat uns einen neuen Termin genannt: ⟦date|3. Dezember 2026⟧.
+
+Wir bitten um Entschuldigung. Die Rückfragen beantwortet Ihnen gern ⟦name|Rita Sommer⟧ unter ⟦phone|03681 445566⟧.
+
+Freundliche Grüße
+Ihre ⟦org|Büromöbel Franke GmbH⟧
+
+### ges_37_rechnung_berater_klein
+Honorarrechnung
+
+Beratungsstelle ⟦org|Beratung Engel e.U.⟧, ⟦street|Karlsplatz 3⟧, ⟦postal_city|1040 Wien⟧
+Kunde: ⟦name|Selim Arslan⟧
+
+Leistung: Jahresabschluss und Beratung
+Betrag: 1.480,00 Euro
+
+Datum ⟦date|5.11.2026⟧
+Zahlbar an ⟦iban|AT61 1904 3002 3457 3201⟧
+
+### ges_38_kuendigung_wartung
+Betreff: Kündigung des Wartungsvertrags Heizung
+
+Guten Tag Herr Dr. ⟦name|Kuhn⟧,
+
+ich möchte den Wartungsvertrag mit der ⟦org|Heizungsbau Kuhn & Wagner GmbH⟧ beenden. Das Haus an der ⟦street|Eichenallee 22⟧, ⟦postal_city|D-33602 Bielefeld⟧ wurde verkauft, der neue Eigentümer, Herr ⟦name|Nils Wagner⟧, hat bereits einen anderen Betrieb.
+
+Bitte schicken Sie die Bestätigung an ⟦email|j.krause@example.com⟧.
+
+Viele Grüße
+⟦name|Jana Krause⟧

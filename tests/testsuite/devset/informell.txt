@@ -1,0 +1,578 @@
+### inf_01_mail_uebergabe_urlaub
+Betreff: Übergabe bis Urlaub
+
+hi ⟦name|Steffi⟧,
+
+kurze übergabe, bevor ich ab ⟦date|18. August 2026⟧ weg bin:
+
+- Kunde ⟦org|Bäckerei Steiner GmbH⟧ wartet noch auf das Angebot. Ansprechpartner ist ⟦name|Gerhard Steiner⟧, der ruft gern an (⟦phone|+43 664 2345671⟧). Bitte nicht vor 9 Uhr, der ist in der Backstube.
+- Die Rechnung für ⟦org|Autohaus Lindner KG⟧ hängt bei der Buchhaltung, Rechnungsnummer 2026-0417. Frag die ⟦name|Marlene⟧, die weiß Bescheid.
+- Parkplatz 7 ist fürs Auto vom Außendienst reserviert, nicht zuparken lassen.
+- Zimmer 3 ist für die Besprechung gebucht, Seite 12 vom Handbuch erklärt den Beamer.
+
+Falls was brennt: der ⟦name|Huber⟧ aus dem Vertrieb kann vieles entscheiden, ansonsten schreib mir auf ⟦email|e.wallner@example.com⟧, ich schau abends kurz rein.
+
+danke dir und bis bald!
+⟦name|Elke Wallner⟧
+
+### inf_02_chat_mittagessen
+[12:04] lukas: gehst mit zum Italiener?
+[12:05] ⟦name|jasmin⟧: ja, aber nicht zum ⟦org|Ristorante Da Marco⟧, da war ich gestern
+[12:05] lukas: ok, dann zum Griechen in der ⟦street|Gartenstraße 14⟧?
+[12:06] ⟦name|jasmin⟧: passt. sagst du dem ⟦name|Köhler⟧ bescheid?
+[12:07] lukas: der ist heut im Homeoffice. der ⟦name|Dennis⟧ kommt aber mit
+[12:08] ⟦name|jasmin⟧: und die Frau ⟦name|Winter⟧ aus der Personalabteilung?
+[12:08] lukas: ⟦name|Winter⟧ hat Termin beim Zahnarzt, kommt erst um zwei
+[12:09] ⟦name|jasmin⟧: ok, treffen uns um halb eins unten beim Eingang
+[12:10] lukas: bring bitte das Buch mit, das ich dir geliehen hab, sonst vergess ich's wieder
+
+### inf_03_notiz_telefonat_vermieter
+telefonat mit vermieter, ⟦date|03.11.2026⟧, ca. 10 min
+
+herr ⟦name|Brandstätter⟧ hat sich gemeldet, wegen dem Wasserschaden im Keller. Schaden liegt bei der Gemeindeverwaltung ⟦org|Service Kainz & Partner OG⟧, Büro in ⟦street|Bahnhofstraße 22⟧, ⟦postal_city|4600 Wels⟧.
+
+- Gutachter kommt nächste Woche, Name noch offen
+- ⟦name|Brandstätter⟧ schickt Fotos an ⟦email|ben.brandstaetter@example.com⟧
+- Rückruf unter ⟦phone|07242/88 31 55⟧ falls was ist
+- wegen Miete: Daueraufträge nicht ändern, bleibt auf dem Konto bei der Sparkasse
+
+offen: wer gibt der Nachbarin ⟦name|Obermair⟧ den Schlüssel? Vorschlag: ich frag meine Schwester ⟦name|Vroni⟧.
+
+### inf_04_weiterleitung_angebot
+Von: ⟦name|Tobias Reiter⟧ <⟦email|t.reiter@example.com⟧>
+An: ⟦name|Sabine Koch⟧
+Betreff: WG: Angebot Küche
+
+servus ⟦name|Sabine⟧,
+
+schau dir mal den Verlauf unten an, der Kunde will jetzt doch die große Variante. Ruf ihn am besten selber an, er mag das lieber.
+
+lg
+Tobi
+
+-----Ursprüngliche Nachricht-----
+Von: ⟦name|Ferdinand Aigner⟧ <⟦email|f.aigner@example.org⟧>
+Gesendet: ⟦date|27.10.2026⟧
+An: ⟦name|Tobias Reiter⟧
+
+Hallo Herr ⟦name|Reiter⟧,
+
+wir haben uns das Angebot angeschaut. Die Küche soll in die ⟦street|Rosengasse 9/2⟧, ⟦postal_city|5020 Salzburg⟧ geliefert werden. Meine Frau ⟦name|Hildegard⟧ hätte gern die Arbeitsplatte aus Eiche, nicht aus Granit.
+
+Können Sie uns den Aufbau bis Ende November zusagen? Erreichbar bin ich unter ⟦phone|+43 650 9988776⟧.
+
+Freundliche Grüße
+⟦name|F. Aigner⟧
+
+### inf_05_chat_teams_release
+⟦name|Mehmet Yilmaz⟧: moin zusammen, release ist fertig, kann einer von euch gegenlesen?
+⟦name|Katharina Böhm⟧: ich schau drauf, gib mir 20 min
+⟦name|Mehmet Yilmaz⟧: danke dir
+⟦name|Katharina Böhm⟧: die Doku auf Seite 12 stimmt nicht mehr, da steht noch das alte Menü
+⟦name|Mehmet Yilmaz⟧: stimmt, das hat ⟦name|Jonas⟧ nicht angepasst
+⟦name|Jonas Pfeiffer⟧: ich?? das hat doch ⟦name|Yilmaz⟧ gemergt
+⟦name|Mehmet Yilmaz⟧: haha, ok, ich fix es
+⟦name|Katharina Böhm⟧: wenn ihr fertig seid, gebt dem Kunden ⟦org|Stadtwerke Pinzgau AG⟧ Bescheid, die warten seit ⟦date|30.10.2026⟧
+⟦name|Jonas Pfeiffer⟧: mach ich, ich ruf den ⟦name|Egger⟧ an
+
+### inf_06_mail_stammtisch
+Betreff: Stammtisch am Freitag
+
+Hallo zusammen,
+
+der nächste Stammtisch vom ⟦org|Kegelclub Gut Holz Ried⟧ ist am ⟦date|13. November 2026⟧ im Gasthof ⟦org|Zum Goldenen Hirschen⟧, ⟦street|Marktplatz 5⟧, ⟦postal_city|4910 Ried im Innkreis⟧. Beginn ist um 19 Uhr.
+
+Anmelden bitte bei mir oder beim ⟦name|Poldi⟧ (⟦name|Leopold Mayrhofer⟧), der macht die Liste:
+
+- ⟦name|Franz Hinterleitner⟧
+- ⟦name|Anni Hinterleitner⟧
+- ⟦name|Rosi Pointner⟧
+- ⟦name|Karl-Heinz Gruber⟧
+- der ⟦name|Schneider⟧ mit Frau
+
+Wer mitfahren will, meldet sich bei ⟦name|Hinterleitner⟧ (⟦name|Franz⟧, nicht ⟦name|Anni⟧, die fährt nicht gern in der Nacht). Mail an ⟦email|kegler@example.invalid⟧.
+
+Servus und Gut Holz
+⟦name|Ernst⟧
+
+### inf_07_chat_hausarzt_termin
+Mama: hast du schon bei der Praxis angerufen?
+⟦name|Lena⟧: ja, heute früh. Die Praxis ⟦org|Dr. Moser & Kollegen⟧ hat erst am ⟦date|19. November 2026⟧ was frei
+Mama: so spät? und die Praxis ⟦org|Gemeinschaftspraxis Lindenhof⟧?
+⟦name|Lena⟧: da wollen die neue Patienten erst ab Jänner
+Mama: na gut. Papa fährt dich, der ⟦name|Willi⟧ hat eh frei
+⟦name|Lena⟧: Mama, ich kann selber mit dem Zug fahren, der Bahnhof ist gleich ums Eck
+Mama: und die Frau Dr. ⟦name|Moser⟧ kennst du schon?
+⟦name|Lena⟧: nein, ich kenn nur den Dr. ⟦name|Altmann⟧, der war immer so nett
+Mama: ach der ist seit Jahren in Pension
+
+### inf_08_notiz_gespraech_personalrunde
+Gesprächsprotokoll Personalrunde, ⟦date|02.11.2026⟧
+Anwesend: ⟦name|Cornelia Fuchs⟧ (Leitung), ⟦name|Ahmet Demir⟧, ⟦name|Petra Lang⟧, ⟦name|Bernd Hofer⟧
+
+1. Urlaubsplanung: ⟦name|Lang⟧ will die letzte Dezemberwoche, ⟦name|Hofer⟧ auch. Einigung: ⟦name|Hofer⟧ nimmt Weihnachten, ⟦name|Lang⟧ Silvester.
+2. Neue Kollegin: ⟦name|Shirin Rahimi⟧ startet am ⟦date|1. Dezember 2026⟧. Büro: Zimmer 3. Patin wird ⟦name|Petra⟧.
+3. Fortbildung: ⟦name|Demir⟧ geht zur Schulung bei der ⟦org|Wirtschaftskammer Oberösterreich⟧. Kosten übernimmt die Firma.
+4. Betriebsausflug: Vorschlag vom ⟦name|Bernd⟧, Ziel Passau. Abstimmung nächste Runde.
+
+Nächster Termin: ⟦date|07.12.2026⟧.
+
+### inf_09_mail_nachbarschaft_grillfest
+hallo ihr lieben nachbarn,
+
+wir machen am ⟦date|8. August 2026⟧ ein kleines grillfest im hof von ⟦street|Lindenallee 14⟧, ⟦postal_city|D-90402 Nürnberg⟧. Beginn so ab 17 Uhr, bringt bitte was zum trinken mit.
+
+Wer kommt? Bitte kurz zurückschreiben an ⟦email|hof14@example.org⟧ oder an die Frau ⟦name|Kraus⟧ im 2. Stock:
+
+Familie ⟦name|Özdemir⟧ - ja
+⟦name|Jürgen Kraus⟧ - vielleicht
+Oma ⟦name|Hannelore⟧ - bringt kuchen
+⟦name|Tim⟧ und ⟦name|Lisa Brandl⟧ - ja
+der Herr ⟦name|Nowak⟧ - noch offen
+
+Parkplatz 7 muss frei bleiben wegen dem Grill.
+
+liebe grüße
+⟦name|Sigrid Kraus⟧
+
+### inf_10_chat_fahrgemeinschaft
+⟦name|tom⟧: wer fährt morgen nach graz?
+⟦name|berni⟧: ich, abfahrt 6:30 bei mir, ⟦street|Schubertstraße 18⟧
+⟦name|tom⟧: passt. holen wir noch die ⟦name|Sandra⟧ in ⟦street|Karl-Morre-Straße 3⟧ ab?
+⟦name|berni⟧: die fährt heute mit dem ⟦name|Gschwandtner⟧, der hat ein termin bei ⟦org|Rieder Fahrzeugtechnik GmbH⟧
+⟦name|tom⟧: ok. dann nur wir zwei
+⟦name|berni⟧: kannst du dem Hr. ⟦name|Pichler⟧ noch ausrichten dass ich den bericht am ⟦date|12.11.2026⟧ bring?
+⟦name|tom⟧: mach ich
+
+### inf_11_mail_weiterleitung_rechnung
+Von: ⟦name|Ingrid Tauber⟧
+An: ⟦name|Matthias Kogler⟧
+Betreff: WG: Rechnung Druckerpatronen
+
+Hallo ⟦name|Matthias⟧,
+
+kannst du das bitte klären? Die Lieferung ging an die falsche Adresse, bitte an ⟦street|Industriezeile 40⟧, ⟦postal_city|4020 Linz⟧.
+
+Danke und lg
+⟦name|Ingrid⟧
+
+> Von: ⟦name|Walter Pühringer⟧ (⟦org|Bürobedarf Pühringer e.U.⟧)
+> Datum: ⟦date|29.10.2026⟧
+>
+> Sehr geehrte Frau ⟦name|Tauber⟧,
+>
+> anbei die Rechnung. Zahlbar auf ⟦iban|AT61 1904 3002 3457 3201⟧ innerhalb von 14 Tagen. Bei Rückfragen erreichen Sie mich unter ⟦phone|0732/77 44 10⟧.
+>
+> Mit freundlichen Grüßen
+> ⟦name|W. Pühringer⟧
+
+### inf_12_chat_fussballtraining
+Coach ⟦name|Max⟧: Training fällt morgen aus, Platz gesperrt
+Papa von Leo: schade. wann dann?
+Coach ⟦name|Max⟧: am Samstag um 10, am Sportplatz vom ⟦org|SV Union Wörgl⟧
+⟦name|Sabrina Egger⟧: der ⟦name|Luca⟧ ist krank, kommt nicht
+Coach ⟦name|Max⟧: gute besserung an den ⟦name|Luca⟧
+⟦name|Ilir Krasniqi⟧: mein ⟦name|Arben⟧ kommt, bringt aber den ⟦name|Elias⟧ mit
+Coach ⟦name|Max⟧: super, dann haben wir 11
+⟦name|Sabrina Egger⟧: ⟦name|Max⟧, was ist mit dem Trikotgeld? soll ich's überweisen?
+Coach ⟦name|Max⟧: ja bitte auf ⟦iban|DE89 3704 0044 0532 0130 00⟧, Verwendungszweck Trikot
+
+### inf_13_mail_bewerbung_intern
+Betreff: Stelle Teamleitung
+
+hi ⟦name|Frieda⟧,
+
+du hast gefragt wegen der Stelle. Hier mein Stand: Dr. ⟦name|Roth⟧ hat mir gesagt, dass die Entscheidung bis ⟦date|20.11.2026⟧ fällt. Die Bewerbungen laufen über ⟦email|personal@example.com⟧.
+
+Wer sich noch beworben hat, weiß ich nicht ganz sicher, aber ich hab gehört:
+- ⟦name|Oliver Zeman⟧ aus dem Controlling
+- die ⟦name|Zeynep Aksoy⟧ von der IT
+- vielleicht der ⟦name|Fabian Wolf⟧
+
+Und ⟦name|Wolf⟧ hat angeblich schon mit ⟦name|Roth⟧ gesprochen. Naja.
+
+Du schaffst das, du bist die beste. Wir gehen am Donnerstag noch kurz auf einen Kaffee ins Café ⟦org|Café Zentral Innsbruck⟧.
+
+lg ⟦name|Anja⟧
+
+### inf_14_notiz_besichtigung
+Besichtigung Wohnung - Notizen
+
+Adresse: ⟦street|Mariahilfer Straße 101/4⟧, ⟦postal_city|1060 Wien⟧
+Termin: ⟦date|14.11.2026⟧, 15 Uhr
+Kassier: ⟦name|Roman Eder⟧ von ⟦org|Eder Service GmbH⟧, Tel ⟦phone|+43 1 5551234⟧
+
+- 62 m², 3. Stock, Lift
+- Miete 890 Euro, Kaution 3 Monate
+- Vormieterin war die Frau ⟦name|Lackner⟧, soll aber schon ausgezogen sein
+- Vereinsobmann ⟦name|Prohaska⟧, nicht erreichbar bis Montag
+
+Zweite Wohnung: ⟦street|Neubaugasse 33/Stiege 2/Top 8⟧, auch 1070 (Ort nicht notiert). Termin mit ⟦name|Eder⟧ ausmachen.
+
+Fragen an ⟦name|Roman⟧:
+1. Betriebskosten?
+2. Ist ein Parkplatz dabei?
+
+### inf_15_chat_abteilung_geburtstag
+⟦name|Hanna⟧: leute, ⟦name|Gabi⟧ hat nächste woche geburtstag!
+⟦name|Dominik⟧: ich weiß, wir sammeln 5 euro pro person
+⟦name|Hanna⟧: wer macht den kuchen?
+⟦name|Dominik⟧: die ⟦name|Gabi Pirker⟧ mag Schoko, also nimm den Schokokuchen von der ⟦org|Konditorei Hallinger⟧
+⟦name|Hanna⟧: ok. und das geschenk? Gutschein von ⟦org|Buchhandlung Leitgeb⟧?
+⟦name|Dominik⟧: ne, ich glaub sie wollte immer in die Therme ⟦org|Therme Rosenau⟧
+⟦name|Hanna⟧: gute idee. ich frag den ⟦name|Steiner⟧ ob er mitzahlt, der ist ja der Chef
+⟦name|Dominik⟧: der ⟦name|Steiner⟧ gibt immer 20
+⟦name|Hanna⟧: perfekt, dann bestell ich am ⟦date|09.11.2026⟧
+
+### inf_16_mail_kuendigung_fitness
+Betreff: Kündigung Mitgliedschaft
+
+hallo zusammen,
+
+ich hab mit der Leitung vom Studio ⟦org|FitPoint Dornbirn GmbH⟧ gesprochen, die Kündigung geht nur schriftlich. Hier die Adresse: ⟦org|FitPoint Dornbirn GmbH⟧, ⟦street|Postfach 112⟧, ⟦postal_city|A-6850 Dornbirn⟧.
+
+Mein Vertrag läuft seit ⟦date|15. Jänner 2025⟧. Die Frau am Empfang (⟦name|Melanie Sutter⟧) meinte, ich soll "zum Ende der Laufzeit" schreiben, also ⟦date|14. Jänner 2027⟧.
+
+Falls jemand von euch auch kündigen will: Die ⟦name|Sutter⟧ ist nett, aber der Chef Herr ⟦name|Bechter⟧ nicht so.
+
+Beste Grüße
+⟦name|Raphael Dünser⟧
+
+### inf_17_chat_umzug
+⟦name|Niko⟧: samstag um 9 am neuen Platz, ⟦street|Lerchenfelder Gürtel 12⟧
+⟦name|Ana⟧: wer bringt den transporter?
+⟦name|Niko⟧: den hat der ⟦name|Milan Petrović⟧ von seinem Arbeitgeber, ⟦org|Petrovic Transporte⟧ ist das aber nicht, nur gleicher name
+⟦name|Ana⟧: haha, ok
+⟦name|Ana⟧: ich bring die ⟦name|Julia⟧ mit und den ⟦name|Kemal⟧
+⟦name|Niko⟧: super. kartons liegen bei der Oma im Keller, Stiege 3
+⟦name|Ana⟧: sag der Oma, dass ich komme, sonst macht sie nicht auf
+⟦name|Niko⟧: sie heißt ⟦name|Zdenka Horvat⟧, ruf sie ruhig an: ⟦phone|+43 676 5544332⟧
+
+### inf_18_mail_schule_elternabend
+Hallo ihr Eltern der 3b,
+
+kurze Erinnerung: Elternabend an der ⟦org|Volksschule Ottakring⟧ ist am ⟦date|10. November 2026⟧, Beginn 18:30, Klasse 3b.
+
+Frau ⟦name|Gruber⟧ (die Klassenlehrerin) möchte über den Wandertag reden und über die neue Leseliste. Die Direktorin ⟦name|Hackl⟧ kommt kurz vorbei.
+
+Bitte bringt Kuchen oder Getränke, wir sind ca. 20 Leute. Wer nicht kann, bitte kurz absagen an mich: ⟦email|elternvertretung3b@example.invalid⟧.
+
+Wer fährt? Familie ⟦name|Berger⟧ nimmt die ⟦name|Hasanović⟧ mit, die wohnen ja im selben Haus in der ⟦street|Thaliastraße 70⟧.
+
+Danke euch!
+⟦name|Birgit Lehner⟧ (Mama von ⟦name|Emma⟧)
+
+### inf_19_notiz_telefon_krankenkasse
+Telefonat ⟦org|ÖGK⟧, ⟦date|04.11.2026⟧
+
+Hab bei der ⟦org|ÖGK⟧ angerufen wegen Rückerstattung. Gesprächspartnerin war die Frau ⟦name|Wimmer⟧, die ist in der Zweigstelle Steyr.
+
+- Belege einschicken per Post oder Mail
+- Wahlarzt war Dr. ⟦name|Kaltenegger⟧, Rechnung liegt bei
+- Rückerstattung auf Konto ⟦iban|AT61 1904 3002 3457 3201⟧ in ca. 6 Wochen
+- Meine Nummer bei der Kasse ist unter ⟦name|Heidemarie Staudinger⟧ gespeichert, nicht unter dem Mädchennamen ⟦name|Oberndorfer⟧
+
+TODO: Kopie für Mama machen, die braucht das auch.
+
+### inf_20_chat_it_support
+⟦name|Pascal⟧: hast du das Passwort vom Drucker?
+⟦name|Ines⟧: das ist an der Seite vom Gerät, Zimmer 3
+⟦name|Pascal⟧: ok danke. und wegen dem Laptop vom ⟦name|Schmid⟧?
+⟦name|Ines⟧: ⟦name|Schmid⟧ oder ⟦name|Schmidt⟧? wir haben zwei
+⟦name|Pascal⟧: den mit d und t. ⟦name|Thomas Schmidt⟧, vom Vertrieb
+⟦name|Ines⟧: der hat sich wieder ausgesperrt. Ticket 48213
+⟦name|Pascal⟧: ich setz das zurück. Der andere, ⟦name|Stefan Schmid⟧, braucht ne neue Maus
+⟦name|Ines⟧: die liegt bei der Frau ⟦name|Dvořák⟧ im Büro
+⟦name|Pascal⟧: sag ihr bitte die kommt zurück zu ⟦org|TechWorks Systemhaus GmbH⟧, gehört denen
+
+### inf_21_mail_vereinsvorstand
+Betreff: Vorstandssitzung
+
+Liebe Vorstandskollegen,
+
+die Sitzung vom ⟦org|Trachtenverein Edelweiß Mondsee⟧ findet am ⟦date|21. November 2026⟧ im Vereinsheim statt, ⟦street|Seestraße 8⟧, ⟦postal_city|5310 Mondsee⟧.
+
+Tagesordnung:
+1. Bericht der Obfrau ⟦name|Theresia Mühlbacher⟧
+2. Kassabericht vom ⟦name|Josef Schwaiger⟧
+3. Wahl Schriftführer: ⟦name|Kurt Hemetsberger⟧ will nicht mehr
+4. Fest im Sommer (Zuschuss von der Gemeinde, Kontakt Frau ⟦name|Pichler⟧)
+
+Der ⟦name|Hemetsberger⟧ meinte, sein Sohn ⟦name|Kurt⟧ jun. könnte übernehmen. Das müssen wir besprechen.
+
+Entschuldigt: ⟦name|Mühlbacher⟧ kommt später, ⟦name|Hubert Aschauer⟧ ist krank.
+
+Servus
+⟦name|Josef⟧
+(⟦email|schriftfuehrer@example.org⟧)
+
+### inf_22_chat_kollegen_krankmeldung
+⟦name|Alex⟧: hey, die ⟦name|Bettina⟧ ist krank, kannst du ihre termine übernehmen?
+⟦name|Christoph⟧: wann?
+⟦name|Alex⟧: morgen 9 Uhr Herr ⟦name|Lorenz⟧ und um 11 Uhr die Frau ⟦name|Sommer⟧
+⟦name|Christoph⟧: oh Mann, die Frau ⟦name|Sommer⟧ ist immer so anstrengend
+⟦name|Alex⟧: pst. und sag dem ⟦name|Lorenz⟧, dass wir die Unterlagen schon an ⟦org|Volksbank Innviertel eG⟧ geschickt haben
+⟦name|Christoph⟧: ok. wo wohnt die Frau ⟦name|Sommer⟧ überhaupt?
+⟦name|Alex⟧: ⟦street|Ringstraße 27⟧ in ⟦postal_city|4600 Wels⟧, glaub ich
+⟦name|Christoph⟧: danke, bis später
+
+### inf_23_mail_gemeindeverwaltung_weiterleitung
+Von: ⟦name|Doris Auer⟧
+An: Hausgemeinschaft
+Betreff: WG: Treppenhausreinigung
+
+Hallo,
+
+unten die Info von der Verwaltung. Bitte beachten: Es gibt neue Zeiten. Ich hab schon mit Herrn ⟦name|Fink⟧ gesprochen, der macht das weiterhin.
+
+> Von: ⟦org|Wohnbau Mühlviertel eGen⟧
+> An: alle Mieter ⟦street|Hauptplatz 4, Top 5⟧ bis Top 12
+> Datum: ⟦date|02.11.2026⟧
+>
+> Sehr geehrte Mieter,
+> die Reinigung des Stiegenhauses erfolgt künftig jeden Dienstag. Zuständig ist die Firma ⟦org|Glanz & Gloria Reinigung GmbH⟧. Bei Schäden wenden Sie sich an Frau Mag. ⟦name|Elisabeth Kröll⟧, ⟦phone|07262/12 99 0⟧.
+
+Und bitte: Fahrräder nicht im Gang abstellen. Das gilt auch für dich, ⟦name|Markus⟧.
+
+Grüße
+⟦name|Doris⟧
+
+### inf_24_chat_wg
+⟦name|Vicky⟧: wer hat den letzten joghurt gegessen?
+⟦name|Paul⟧: nicht ich
+⟦name|Vicky⟧: ⟦name|Jakob⟧!!
+⟦name|Jakob⟧: ich war's nicht, ⟦name|Mira⟧ vielleicht
+⟦name|Mira⟧: ich bin vegan, was soll ich mit joghurt
+⟦name|Vicky⟧: ok. wg-abend heute? ⟦name|Hannes⟧ kocht
+⟦name|Hannes⟧: ja, gibt Kässpätzle
+⟦name|Paul⟧: ich hab ⟦name|Clara⟧ eingeladen, ist das ok?
+⟦name|Vicky⟧: klar. ach, post für ⟦name|Jakob Reinhardt⟧ liegt da, von der ⟦org|Uni Innsbruck⟧
+⟦name|Jakob⟧: ich hol sie nachher. wir wohnen ja in der ⟦street|Innrain 52⟧ nicht in der Uni
+⟦name|Vicky⟧: haha
+
+### inf_25_mail_projektbesprechung
+Betreff: Protokoll Projektbesprechung vom ⟦date|30.10.2026⟧
+
+Hallo Team,
+
+hier das kurze Protokoll, bitte ergänzen wenn was fehlt:
+
+Teilnehmer: Dr. ⟦name|Sandra Reuter⟧, ⟦name|Nils Petersen⟧, ⟦name|Eva-Maria Stöger⟧, ⟦name|Rudi Moser⟧, ⟦name|Kim Nguyen⟧
+
+1. ⟦name|Reuter⟧ berichtet vom Gespräch mit dem Kunden ⟦org|Hansen Maschinenbau GmbH⟧. Der Zeitplan hält, aber ⟦name|Hansen⟧ möchte die Abnahme vorziehen.
+2. ⟦name|Petersen⟧ klärt mit der ⟦org|Prüfstelle Alpenland GmbH⟧ die Prüftermine. Ansprechpartner: Herr ⟦name|Brunner⟧, ⟦phone|+49 89 5755 0⟧.
+3. ⟦name|Nguyen⟧ übernimmt die Doku, Seite 12 bis 40.
+4. ⟦name|Stöger⟧ und ⟦name|Moser⟧ kümmern sich um die Lieferanten.
+
+Nächster Termin ist der ⟦date|13.11.2026⟧. Wer den Raum bucht: ⟦name|Rudi⟧.
+
+Bei Fragen schreibt mir: ⟦email|n.petersen@example.com⟧
+
+lg ⟦name|Nils⟧
+
+### inf_26_chat_gartenarbeit
+Opa ⟦name|Sepp⟧: Burschen, wer hilft mir morgen beim Hecke schneiden?
+⟦name|Florian⟧: ich kann ab zwei
+Opa ⟦name|Sepp⟧: guat. und der ⟦name|Matthias⟧?
+⟦name|Matthias⟧: ich muss zum Training, aber der ⟦name|Lukas⟧ kann
+⟦name|Lukas Grabner⟧: jo, passt. wo bist du? bei der Oma?
+Opa ⟦name|Sepp⟧: na, im Garten in ⟦street|Dorfstraße 31⟧, ⟦postal_city|9500 Villach⟧, ihr wisst's eh
+⟦name|Florian⟧: bringst die Heckenschere vom Nachbarn ⟦name|Egger⟧ mit?
+Opa ⟦name|Sepp⟧: der ⟦name|Egger⟧ hat sie nimmer, hat er an die ⟦org|Maschinenring Villach⟧ verliehen
+⟦name|Lukas Grabner⟧: dann nehm ich unsre mit
+
+### inf_27_mail_terminabsprache_berater
+hallo herr ⟦name|Baumgartner⟧,
+
+kurz wegen dem termin. Ich hab nächste woche leider nur am ⟦date|11.11.2026⟧ zeit, vormittags. Passt das? Falls nicht, schlagen Sie was vor.
+
+Ich bring dann mit: Belege, den Bescheid vom ⟦org|Finanzamt Graz-Stadt⟧ und die Unterlagen von meiner Frau ⟦name|Klara⟧. Die ⟦name|Klara⟧ hat auch noch die Rechnung vom ⟦org|Tischlerei Haidacher⟧.
+
+Beratungsstelle ist ja in der ⟦street|Herrengasse 17⟧ in ⟦postal_city|8010 Graz⟧, oder? Hab die Karte von der Beratungsstelle ⟦org|Baumgartner & Partner Beratung⟧ verlegt.
+
+Meine Nummer: ⟦phone|0664 3456789⟧
+
+danke und lg
+⟦name|Arnold Fellner⟧
+
+### inf_28_chat_klassentreffen
+⟦name|Susi⟧: wegen dem klassentreffen: wer kommt alles?
+⟦name|Gerda⟧: ich, und die ⟦name|Brigitte⟧
+⟦name|Susi⟧: die ⟦name|Brigitte Laimer⟧ kommt wirklich? die hat doch immer abgesagt
+⟦name|Gerda⟧: diesmal schon, sie wohnt jetzt wieder in ⟦postal_city|4020 Linz⟧
+⟦name|Susi⟧: super. ⟦name|Wolfgang⟧ und ⟦name|Hubsi⟧ haben auch zugesagt
+⟦name|Gerda⟧: welcher ⟦name|Hubsi⟧? ⟦name|Hubert Daxl⟧?
+⟦name|Susi⟧: ja genau. Termin ist der ⟦date|5. Dezember 2026⟧ im Gasthaus ⟦org|Gasthaus Schwarzer Adler⟧
+⟦name|Gerda⟧: die alte Lehrerin Frau ⟦name|Prammer⟧ laden wir auch ein
+⟦name|Susi⟧: ⟦name|Prammer⟧ lebt noch?! ok, ich frag in der ⟦org|HAK Perg⟧ nach der Adresse
+
+### inf_29_mail_dienstreise
+Betreff: Dienstreise München
+
+Hi ⟦name|Karin⟧,
+
+wegen der Reise am ⟦date|24.11.2026⟧: Hotel ist gebucht, ⟦org|Hotel Vier Jahreszeiten Garmisch⟧ war leider voll, deshalb jetzt ⟦org|Hotel Bayerischer Hof Garni⟧, ⟦street|Schillerstraße 12⟧, ⟦postal_city|D-80336 München⟧.
+
+Mit dabei sind Herr Doktor ⟦name|Winkler⟧ und ⟦name|Paula Seidl⟧ von der Entwicklung. Der Termin beim Kunden ⟦org|Isar Automation GmbH⟧ ist um 14 Uhr, Ansprechpartner ⟦name|Matthias Kaiser⟧. Seine Durchwahl: ⟦phone|+49 89 1234 567⟧.
+
+Zug haben wir 7:12 ab Salzburg. Ticket auf ⟦name|Seidl⟧ gebucht, die anderen haben Klimaticket.
+
+Bitte gib der ⟦name|Winkler⟧ Bescheid, dass sie den Laptop mitnimmt, nicht das Tablet.
+
+Danke
+⟦name|Georg⟧
+
+### inf_30_notiz_besprechung_elternsprechtag
+Notizen Elternsprechtag ⟦date|06.11.2026⟧
+
+Mittelschule ⟦org|Mittelschule Hallein-Neualm⟧, Klasse 2a
+
+Gespräch mit Frau ⟦name|Leitner⟧ (Mutter von ⟦name|Noah⟧):
+- ⟦name|Noah⟧ ist im Unterricht ruhig, in Mathe aber stark
+- zu Hause viel am Handy, sagt die Mutter
+- Vorschlag: Lernbuddy mit ⟦name|Elias Hofstätter⟧
+
+Gespräch mit Herrn ⟦name|Suljić⟧ (Vater von ⟦name|Amira⟧):
+- spricht noch wenig Deutsch, Tochter hat übersetzt
+- ⟦name|Amira⟧ möchte in den Chor
+- Chorleitung: Frau Mag. ⟦name|Resch⟧
+
+Rückruf an ⟦name|Leitner⟧ unter ⟦phone|0662 44 55 66⟧ bis Freitag.
+
+Mail an die Direktion, Direktor ⟦name|Schnell⟧: Raum 3 war doppelt gebucht.
+
+### inf_31_chat_gruppe_ausflug
+⟦name|Franzi⟧: wir treffen uns um 8 am Hauptbahnhof
+⟦name|Dani⟧: ich nehm die S-Bahn, ⟦name|Franzi⟧
+⟦name|Franzi⟧: ok. und die ⟦name|Müllers⟧ kommen auch?
+⟦name|Dani⟧: die ⟦name|Regina Müller⟧ ja, ihr Mann nicht
+⟦name|Franzi⟧: der ⟦name|Bernd Müller⟧ muss arbeiten, beim ⟦org|Klinikum Waldstadt⟧
+⟦name|Dani⟧: ach so, der ist Arzt, vergessen
+⟦name|Franzi⟧: ich bring Brotzeit mit. ⟦name|Dani⟧, gibst du ⟦name|Basti⟧ bescheid?
+⟦name|Dani⟧: der ⟦name|Basti⟧ ist schon im Zug von Rosenheim, ruft euch später an: ⟦phone|0151 23456789⟧
+⟦name|Franzi⟧: perfekt, Termin steht: ⟦date|15.11.2026⟧
+
+### inf_32_mail_uebergabe_projekt_lang
+Betreff: Übergabe Projekt Sanierung Schulgebäude
+
+Hallo ⟦name|Roland⟧,
+
+ich bin ab ⟦date|01.12.2026⟧ in Karenz und gebe dir hier alles, was du für das Projekt brauchst. Lies es bitte in Ruhe, auch wenn es lang ist.
+
+Worum geht es: Die Sanierung des Schulgebäudes in der ⟦street|Schulgasse 6⟧, ⟦postal_city|3100 St. Pölten⟧. Antragsteller ist die ⟦org|Stadtgemeinde St. Pölten⟧, vertreten durch Herrn Ing. ⟦name|Walter Hörmann⟧. Er ist nett, will aber alles schriftlich. Seine Mail: ⟦email|w.hoermann@example.org⟧, Telefon ⟦phone|02742/333 444⟧.
+
+Planung:
+- Architekt ist das Büro ⟦org|Architekturbüro Stiegler ZT GmbH⟧, Chef Dipl.-Ing. ⟦name|Norbert Stiegler⟧. Mit dem ⟦name|Stiegler⟧ kommst du gut aus, nur nicht vor 10 Uhr anrufen.
+- Statik macht die Frau Dr. ⟦name|Yasmin Haddad⟧ von ⟦org|Haddad Tragwerksplanung⟧. Sie hat noch eine offene Rechnung, Rechnungsnummer 2026-0188.
+- Bauleitung vor Ort: ⟦name|Christian Pfeifer⟧, den nennen alle nur ⟦name|Pfeifi⟧. Bitte immer in cc setzen.
+
+Bauablauf:
+Der Baubeginn war am ⟦date|14. September 2026⟧. Die Fenster kommen von ⟦org|Fensterbau Reisinger GmbH⟧, geliefert wird bis ⟦date|20.01.2027⟧. Wenn es sich verzögert, ruf direkt den ⟦name|Reisinger⟧ an, nicht das Büro. Die Nummer hat die Sekretärin, Frau ⟦name|Kovač⟧.
+
+Probleme bisher:
+1. Asbest im Keller, das hat ⟦name|Pfeifer⟧ gemeldet. Die Entsorgung macht ⟦org|Umwelttechnik Aigner GmbH⟧.
+2. Die Elektriker, ⟦org|Elektro Wallisch & Söhne GmbH⟧, haben falsch verkabelt. Ärgerlich, aber nicht dramatisch.
+3. Der Direktor, Herr ⟦name|Dobler⟧, ist genervt wegen dem Lärm. Besser sprichst du mit ihm persönlich. Er ist erreichbar im Sekretariat, Zimmer 3.
+
+Dokumente liegen im Ordner, die Pläne ab Seite 12 sind aktuell, die älteren nicht verwenden.
+
+Wenn du nicht weiterweißt, frag ⟦name|Sabine Hofmann⟧, die kennt das Projekt fast so gut wie ich. Ich bin per Handy erreichbar, aber bitte nur im Notfall: ⟦phone|+43 699 1122334⟧.
+
+Danke dir und alles Gute!
+⟦name|Anita Rainer⟧
+
+### inf_33_chat_lang_buero
+⟦name|Julian⟧: hat jemand ne ahnung, wer das Paket für die Frau ⟦name|Hartmann⟧ angenommen hat?
+⟦name|Sophie⟧: ich glaub der ⟦name|Marcel⟧, der war gestern am empfang
+⟦name|Marcel⟧: ja, ich. liegt im Büro vom Herrn ⟦name|Schuster⟧, weil die ⟦name|Hartmann⟧ im Urlaub war
+⟦name|Julian⟧: der ⟦name|Schuster⟧ ist aber auch bis ⟦date|16.11.2026⟧ weg
+⟦name|Marcel⟧: stimmt. dann holt's ⟦name|Sophie⟧
+⟦name|Sophie⟧: ich? warum ich? ich bin nur die Praktikantin, ⟦name|Sophie Bauer⟧, nicht die Büroleitung
+⟦name|Julian⟧: du hast den Schlüssel
+⟦name|Sophie⟧: ok, ok. aber wer bezahlt das Porto? die Absenderin ist ⟦org|Naturkosmetik Alpenrose GmbH⟧ aus ⟦postal_city|6020 Innsbruck⟧
+⟦name|Marcel⟧: das kommt auf die Kostenstelle. frag die Buchhaltung ⟦name|Gerlinde⟧
+⟦name|Sophie⟧: jaja. nächstes Mal bitte Zettel hinlegen!
+⟦name|Julian⟧: ⟦name|Hartmann⟧ freut sich bestimmt
+⟦name|Marcel⟧: Hauptsache, das ist nicht wieder die Lieferung vom letzten Mal, die ging an ⟦street|Gewerbepark 3⟧ statt zu uns
+⟦name|Sophie⟧: stimmt, da war ⟦name|Hartmann⟧ richtig sauer
+⟦name|Julian⟧: aber die Frau ⟦name|Hartmann⟧ ist ja meistens nett
+⟦name|Marcel⟧: ja, außer bei Kaffee
+
+### inf_34_mail_verein_spendenaktion
+Betreff: Spendenaktion Weihnachtsmarkt
+
+Hallo ihr Lieben,
+
+unsere Spendenaktion für den Weihnachtsmarkt läuft. Wir haben das Konto vom Verein ⟦org|Förderverein Kindergarten Sonnenschein e.V.⟧, bitte überweist auf ⟦iban|DE89 3704 0044 0532 0130 00⟧.
+
+Der Markt ist am ⟦date|28. November 2026⟧ auf dem Platz vor der Kirche, ⟦street|Kirchplatz 1⟧, ⟦postal_city|D-97070 Würzburg⟧.
+
+Wer hilft mit?
+- Aufbau: ⟦name|Thorsten Weiß⟧, ⟦name|Ralf⟧, ⟦name|Andrea Weiß⟧
+- Glühwein: ⟦name|Hakan Çelik⟧
+- Kinderpunsch: die ⟦name|Meier-Schulz⟧
+- Kassa: Frau ⟦name|Lindemann⟧
+
+Wichtig: Der ⟦name|Weiß⟧ (⟦name|Thorsten⟧) hat den Schlüssel, nicht die ⟦name|Weiß⟧ (⟦name|Andrea⟧). Bitte nicht verwechseln.
+
+Rückfragen an ⟦name|Heike Lindemann⟧: ⟦email|heike.l@example.com⟧ oder ⟦phone|0931 998877⟧.
+
+Danke!
+⟦name|Heike⟧
+
+### inf_35_notiz_gespraech_jobcenter
+Gesprächsnotiz AMS-Termin ⟦date|03.11.2026⟧
+
+Beraterin: Frau ⟦name|Pfandl⟧ vom ⟦org|AMS Linz⟧. Termin war ca. 30 Minuten.
+
+- Wir haben über die Weiterbildung gesprochen, zwei Optionen: Kurs bei ⟦org|BFI Oberösterreich⟧ oder bei ⟦org|WIFI Linz⟧
+- ⟦name|Pfandl⟧ meinte, der Kurs vom ⟦org|WIFI Linz⟧ ist besser, weil die Kursleiterin ⟦name|Aichinger⟧ gute Kontakte hat
+- Ich soll Lebenslauf schicken an ⟦email|ams.beratung@example.invalid⟧
+- Nächster Termin: ⟦date|01.12.2026⟧ um 10 Uhr, Zimmer 3
+- Mein Name im System: ⟦name|Tamara Kolar⟧, Kundennummer 5521-7
+
+Hausaufgabe: Mit Papa reden wegen dem Auto, wenn der Kurs weit weg ist. Papa ⟦name|Kolar⟧ fährt eh jeden Tag nach Enns.
+
+### inf_36_chat_pizzabestellung
+⟦name|Rene⟧: Bestellung für heute abend: 2x Margherita, 1x Salami
+⟦name|Ayse⟧: ich nehm die Tonno
+⟦name|Rene⟧: ok. wer holt?
+⟦name|Ayse⟧: der ⟦name|Fabian⟧ ist ja eh in der Nähe
+⟦name|Fabian⟧: stimmt, bei der ⟦org|Pizzeria Napoli da Salvatore⟧ bin ich eh gleich
+⟦name|Fabian⟧: ich bezahl, ihr schuldet mir 9 euro
+⟦name|Rene⟧: ja ja, schick mir deine Bankdaten, ich überweis auf ⟦iban|AT61 1904 3002 3457 3201⟧?
+⟦name|Fabian⟧: das ist meine, ⟦name|Fabian Ruprecht⟧ draufschreiben
+⟦name|Ayse⟧: geht auch Paypal?
+⟦name|Fabian⟧: ne
+⟦name|Rene⟧: fein. bis später
+
+### inf_37_mail_vereinbarung_baustelle
+hallo Herr ⟦name|Kovacs⟧,
+
+kurze Zusammenfassung unseres Telefonats von heute, damit wir beide dasselbe im Kopf haben:
+
+1. Die Baustelle in der ⟦street|Wiener Straße 118⟧, ⟦postal_city|2700 Wiener Neustadt⟧ wird ab ⟦date|23.11.2026⟧ weitergeführt, vorausgesetzt das Wetter hält.
+2. Die ⟦org|Dachdeckerei Gschwandtner OG⟧ kommt am Montag, der Chef ⟦name|Günther Gschwandtner⟧ bringt drei Leute mit. Seine Frau ⟦name|Maria Gschwandtner⟧ macht die Abrechnung, also nicht den Mann nach Rechnungen fragen.
+3. Strom und Wasser müssen angeschlossen sein. Zuständig: ⟦org|Energieversorgung Neustadt AG⟧. Bei Problemen: Hr. ⟦name|Pöltl⟧ anrufen, Nummer ⟦phone|02622/555 77⟧.
+4. Zahlung wie besprochen in zwei Raten.
+
+Falls ich was falsch verstanden hab, bitte kurz melden. Ansonsten sehen wir uns vor Ort.
+
+Mit besten Grüßen
+⟦name|Dominik Zach⟧
+
+### inf_38_chat_lange_gruppe_einkauf
+Mutti: Wer geht heute einkaufen? Brauchen Milch, Brot und was für den Geburtstag von Oma ⟦name|Gerti⟧
+⟦name|Katrin⟧: ich bin um 5 beim ⟦org|Supermarkt Hofmeister Eisenstadt⟧, kann ich mitnehmen
+Mutti: super, danke Schatz
+⟦name|Katrin⟧: wie viele kommen eigentlich am ⟦date|22. November 2026⟧?
+Mutti: also: Onkel ⟦name|Heinz⟧ mit Tante ⟦name|Resi⟧, die ⟦name|Gutmanns⟧ aus Neusiedl, ⟦name|Christine Gutmann⟧ und ihr Mann, und der ⟦name|Paul⟧ von nebenan
+⟦name|Katrin⟧: wohnt der ⟦name|Paul⟧ nicht in der ⟦street|Hauptstraße 56⟧?
+Mutti: ja, ⟦name|Paul Tschida⟧, mit der kleinen ⟦name|Mia⟧
+⟦name|Katrin⟧: okay, also 10 Leute plus wir
+Mutti: und der Dr. ⟦name|Bauer⟧ vom ersten Stock kommt vielleicht auch
+⟦name|Katrin⟧: den ⟦name|Bauer⟧ mag Oma nicht so
+Mutti: pssst, sie weiß das nicht!
+⟦name|Katrin⟧: haha. ich schreib die Einkaufsliste auf, schick ich dir gleich
+Mutti: und frag bitte nach dem Sekt von der ⟦org|Winzergenossenschaft Rust⟧
+⟦name|Katrin⟧: ok, wird gemacht

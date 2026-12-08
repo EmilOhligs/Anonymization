@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Anonymization: rules demo</title>
+<style>
+  :root { --ink: #1d1d1f; --muted: #5f6368; --line: #d9d9de; --bg: #fbfbfa; --mark: #fde68a; --maybe: #e0e7ff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  h2 { font-size: 1.05rem; margin: 28px 0 8px; }
+  p.note { color: var(--muted); margin: 0 0 20px; }
+  textarea { width: 100%; min-height: 150px; padding: 12px; font: 15px/1.5 ui-monospace, Menlo, monospace; border: 1px solid var(--line); border-radius: 8px; background: #fff; resize: vertical; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0 0; }
+  button { font: inherit; padding: 6px 14px; border: 1px solid var(--line); border-radius: 6px; background: #fff; cursor: pointer; }
+  button:hover { border-color: var(--ink); }
+  pre { white-space: pre-wrap; word-break: break-word; margin: 0; padding: 12px; border: 1px solid var(--line); border-radius: 8px; background: #fff; font: 15px/1.5 ui-monospace, Menlo, monospace; min-height: 3em; }
+  mark { background: var(--mark); border-radius: 3px; padding: 0 2px; }
+  mark.maybe { background: var(--maybe); }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  .legend { color: var(--muted); font-size: 0.9rem; margin-top: 6px; }
+  footer { margin-top: 40px; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Anonymization: rules demo</h1>
+  <p class="note">
+    Everything runs in your browser. Nothing you type is sent anywhere; the page loads no external files.
+    This demo runs the rules only, without GLiNER2: names without a salutation or signature context stay visible here.
+    All example texts are synthetic.
+  </p>
+
+  <label for="input"><h2>German text</h2></label>
+  <textarea id="input" spellcheck="false"></textarea>
+  <div class="row" id="examples"></div>
+
+  <h2>Findings</h2>
+  <pre id="marked"></pre>
+  <p class="legend"><mark>replaced</mark> certain finding &nbsp; <mark class="maybe">review</mark> uncertain finding, stays in the text for a person to check</p>
+
+  <h2>Outgoing text</h2>
+  <pre id="output"></pre>
+
+  <h2>Local mapping</h2>
+  <table>
+    <thead><tr><th>Placeholder</th><th>Value (stays on this device)</th></tr></thead>
+    <tbody id="mapping"></tbody>
+  </table>
+
+  <footer>
+    The browser rules are a port of the Python rules in this repository and are checked against them on synthetic cases
+    (<code>parity.json</code>, written by <code>scripts/demo_parity.py</code>).
+  </footer>
+</main>
+<script src="rules.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

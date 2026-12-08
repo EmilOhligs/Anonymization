@@ -1,0 +1,613 @@
+### all_01_arztbrief_hausarzt
+⟦org|Ordination Dr. Kainz⟧
+⟦street|Hauptstraße 14⟧, ⟦postal_city|3430 Tulln⟧
+Tel. ⟦phone|02272 / 61 82 40⟧
+
+Tulln, ⟦date|12.03.2026⟧
+
+Arztbrief
+
+Sehr geehrte Frau Kollegin Dr. ⟦name|Barbara Leitgeb⟧,
+
+danke für die Übernahme von Herrn ⟦name|Anton Wiesinger⟧, geboren am ⟦date|04.07.1958⟧, wohnhaft in der ⟦street|Schubertgasse 9/2⟧, ⟦postal_city|3430 Tulln⟧.
+
+Herr ⟦name|Wiesinger⟧ kam wegen anhaltender Schwindelanfälle. Blutdruck 165/95, Ruhe-EKG unauffällig. ⟦name|Wiesinger⟧ nimmt seit Jahren Metformin, die Werte beim Langzeitzucker waren zuletzt gut. Ich bitte um eine Abklärung im ⟦org|Landesklinikum Tulln⟧ und um Rückmeldung an die Ordination.
+
+Die Befunde der ⟦org|Radiologie Donaustadt GmbH⟧ liegen bei, Seite 3 enthält die Gefäßdarstellung. Bei Rückfragen erreichen Sie mich unter ⟦email|ordination@kainz-tulln.example.com⟧.
+
+Ergänzend zur Anamnese: Herr ⟦name|Wiesinger⟧ lebt mit seiner Frau ⟦name|Hildegard Wiesinger⟧ allein und wird von seinem Sohn ⟦name|Martin Wiesinger⟧ unterstützt. Der Sohn ist unter ⟦phone|+43 699 1042 887⟧ erreichbar. In der Familie gibt es Herzerkrankungen, der Vater starb früh. Herr ⟦name|Wiesinger⟧ raucht nicht mehr seit ⟦date|01.01.2020⟧ und trinkt wenig Alkohol. Die Medikation entnehmen Sie bitte der Beilage, die auch der ⟦org|Apotheke Zum Mohren⟧ in ⟦postal_city|3430 Tulln⟧ vorliegt. Eine weitere Kopie ging an Frau Dr. ⟦name|Ursula Brandl⟧, Fachärztin für Kardiologie in der ⟦street|Wiener Straße 15⟧. Sollte sich der Zustand verschlechtern, bitten wir um sofortige telefonische Rücksprache. Das Formular für die ⟦org|ÖGK⟧ ist bereits ausgefüllt, sodass keine weiteren Wege nötig sind. Wir wünschen Herrn ⟦name|Wiesinger⟧ einen guten Verlauf und danken für Ihre rasche Hilfe.
+
+Mit kollegialen Grüßen
+⟦name|Gerhard Kainz⟧
+
+### all_02_befund_krankenhaus_entlassung
+⟦org|Klinikum Nürnberg Süd⟧, Abteilung Innere Medizin
+⟦street|Breslauer Straße 201⟧
+⟦postal_city|D-90471 Nürnberg⟧
+
+Entlassungsbrief
+
+Patientin: Frau ⟦name|Svetlana Petrović⟧, geb. ⟦date|22.11.1971⟧
+Aufenthalt: ⟦date|02.02.2026⟧ bis ⟦date|09.02.2026⟧
+
+Sehr geehrter Herr Dr. ⟦name|Jonas Wirth⟧,
+
+wir berichten über Ihre Patientin ⟦name|Svetlana Petrović⟧, die mit Oberbauchschmerzen aufgenommen wurde. Die Sonografie zeigte Gallensteine, eine Operation wurde nach Rücksprache mit Frau ⟦name|Petrović⟧ zunächst nicht durchgeführt. Zimmer 3 auf Station 4B war während des gesamten Aufenthalts ihr Zimmer.
+
+Empfehlung: Kontrolle in vier Wochen bei Ihnen, Ernährungsberatung über die ⟦org|AOK Bayern⟧.
+
+Mit freundlichen Grüßen
+Dr. ⟦name|Ines Aydın⟧, Oberärztin
+
+### all_03_therapiebericht_logopaedie
+⟦org|Praxis für Logopädie Winter⟧
+⟦street|Lindenallee 5⟧
+⟦postal_city|A-5020 Salzburg⟧
+⟦phone|+43 662 84 21 90⟧
+
+Verlaufsbericht für den Kinderarzt
+
+Kind: ⟦name|Matteo Rossi⟧, geboren am ⟦date|15.05.2019⟧
+
+Liebe Frau Doktor ⟦name|Pichler⟧,
+
+⟦name|Matteo⟧ kommt seit September zu uns. Die Aussprache der Zischlaute hat sich deutlich verbessert, bei „sch“ gibt es noch Unsicherheiten. Seine Mutter, Frau ⟦name|Chiara Rossi⟧, übt zu Hause fleißig mit ihm. Der Vater, ⟦name|Luca Rossi⟧, holt ihn meist mittwochs ab.
+
+Wir empfehlen weitere zehn Einheiten. Die Kosten übernimmt zum Teil die ⟦org|ÖGK⟧.
+
+Herzliche Grüße
+⟦name|Mirjam Winter⟧
+
+### all_04_versicherung_schadensmeldung
+Schadensmeldung Hausrat
+
+Versicherungsnehmer: ⟦name|Dieter Bauer⟧
+Anschrift: ⟦street|Gartenweg 22⟧, ⟦postal_city|4020 Linz⟧
+Telefon: ⟦phone|0732 / 77 15 03⟧
+E-Mail: ⟦email|d.bauer@mail.example.com⟧
+Versicherung: ⟦org|Donau-Allianz Versicherung AG⟧, Polizzennummer 4471-8820
+
+Schadenstag: ⟦date|27.01.2026⟧
+
+Am Abend ist bei uns ein Wasserrohr in der Küche geplatzt. Der Boden und zwei Schränke sind beschädigt. Mein Nachbar Herr ⟦name|Franz Koch⟧ hat den Haupthahn abgedreht und die Gemeindeverwaltung, ⟦org|Immo Brandstetter GmbH⟧, verständigt. Der Installateur ⟦org|Wasser & Wärme Kovač OG⟧ war noch in der Nacht da.
+
+Die Auszahlung bitte auf das Konto ⟦iban|AT61 1904 3002 3457 3201⟧.
+
+Linz, ⟦date|30.01.2026⟧
+⟦name|D. Bauer⟧
+
+### all_05_versicherung_ablehnung
+⟦org|Nordwest Haftpflicht VVaG⟧
+⟦street|Postfach 112⟧
+⟦postal_city|D-26001 Oldenburg⟧
+
+Frau
+⟦name|Ayla Demir⟧
+⟦street|Kastanienstraße 8⟧
+⟦postal_city|D-28195 Bremen⟧
+
+Oldenburg, ⟦date|18.03.2026⟧
+
+Schaden Nr. 2026-33017: Ihre Meldung vom ⟦date|02.03.2026⟧
+
+Sehr geehrte Frau ⟦name|Demir⟧,
+
+wir haben Ihre Meldung geprüft. Der Schaden am Fahrrad von Herrn ⟦name|Jannik Voss⟧ entstand nach Ihren Angaben beim Ausparken. Nach Paragraph 5 unserer Bedingungen besteht in diesem Fall jedoch nur eingeschränkter Schutz. Wir bedauern, Ihnen keine bessere Nachricht geben zu können.
+
+Sie erreichen uns unter ⟦phone|0441 / 555 01 20⟧ oder ⟦email|schaden@nordwest-haftpflicht.example.com⟧.
+
+Freundliche Grüße
+⟦name|Katrin Albers⟧
+Sachbearbeitung
+
+### all_06_kfz_schaden_chat
+[14:02] ⟦name|jule⟧: hey, hast du schon mit der versicherung gesprochen?
+[14:03] ⟦name|marek⟧: ja, die ⟦org|Wiener Städtische Kasko⟧ hat mich an einen gutachter verwiesen, ⟦name|Bernd Haider⟧ vom ⟦org|Autohaus Gruber⟧
+[14:03] ⟦name|jule⟧: ok. und die adresse?
+[14:04] ⟦name|marek⟧: ⟦street|Triester Straße 120⟧, ⟦postal_city|1100 Wien⟧. ruf ihn an, ⟦phone|+43 1 604 33 21⟧
+[14:05] ⟦name|jule⟧: danke ⟦name|marek⟧, schick mir die rechnung bitte bis ⟦date|14.04.2026⟧
+[14:06] ⟦name|marek⟧: mach ich. ⟦name|jule⟧, grüß deine mama
+
+### all_07_schule_elternbrief
+⟦org|Volksschule Ottakring⟧
+⟦street|Kreitnergasse 7⟧
+⟦postal_city|1160 Wien⟧
+
+Wien, ⟦date|09.10.2026⟧
+
+Liebe Eltern der 3b,
+
+am ⟦date|23.10.2026⟧ findet unser Herbstausflug in den Lainzer Tiergarten statt. Treffpunkt ist um 8 Uhr vor dem Schultor. Bitte geben Sie Ihrem Kind Jause und feste Schuhe mit.
+
+Die Anmeldung geben Sie bitte bis ⟦date|16.10.2026⟧ bei Frau ⟦name|Hannelore Pfeiffer⟧ im Sekretariat ab. Für Fragen steht Ihnen auch die Klassenlehrerin ⟦name|Sandra Mayerhofer⟧ unter ⟦email|s.mayerhofer@vs-ottakring.example.com⟧ zur Verfügung.
+
+Die Elternvertreter ⟦name|Tamara Fink⟧ und ⟦name|Ömer Yıldız⟧ organisieren eine Fahrgemeinschaft. Parkplatz 7 hinter der Schule wird dafür freigehalten.
+
+Mit freundlichen Grüßen
+⟦name|Ewald Schrott⟧, Direktor
+
+### all_08_kindergarten_entschuldigung
+Liebe Frau ⟦name|Bergmann⟧,
+
+unsere Tochter ⟦name|Lotta⟧ ist diese Woche krank und kann nicht in den Kindergarten kommen. Der Arzt hat Bettruhe verordnet.
+
+Viele Grüße
+⟦name|Sabine Heller⟧
+⟦phone|0176 / 55 40 913⟧
+
+### all_09_kindergarten_gebuehren
+⟦org|Kinderhaus Sonnenschein e. V.⟧
+⟦street|Am Anger 3a⟧
+⟦postal_city|D-99084 Erfurt⟧
+
+Erfurt, ⟦date|01.06.2026⟧
+
+Herrn
+⟦name|Thomas Eichhorn⟧
+⟦street|Brühl 14⟧
+⟦postal_city|D-99084 Erfurt⟧
+
+Betreuungsbeitrag für Ihren Sohn ⟦name|Paul⟧
+
+Sehr geehrter Herr ⟦name|Eichhorn⟧,
+
+der Beitrag für Juli beträgt 214 Euro. Bitte überweisen Sie ihn bis zum Monatsende auf unser Konto ⟦iban|DE89 3704 0044 0532 0130 00⟧. Die Kundennummer 40-117 geben Sie bitte im Verwendungszweck an.
+
+Falls sich bei Ihnen etwas geändert hat, melden Sie sich bei unserer Leiterin ⟦name|Doris Lange⟧. Ihre Kollegin ⟦name|Meryem Kaya⟧ ist ab dem ⟦date|6. Juli 2026⟧ aus dem Urlaub zurück.
+
+Herzlichen Gruß
+Der Vorstand
+
+### all_10_verein_beitritt
+Beitrittserklärung
+
+Hiermit beantrage ich die Mitgliedschaft im ⟦org|Turnverein Allhartsberg 1921⟧.
+
+Name: ⟦name|Rosa Zechmeister⟧
+Geburtsdatum: ⟦date|08.09.1984⟧
+Adresse: ⟦street|Dorfplatz 2⟧, ⟦postal_city|3365 Allhartsberg⟧
+Telefon: ⟦phone|+43 676 3318 204⟧
+E-Mail: ⟦email|rosa.z@mail.example.org⟧
+
+Der Jahresbeitrag wird per Lastschrift von ⟦iban|AT61 1904 3002 3457 3201⟧ eingezogen.
+
+Allhartsberg, ⟦date|14.02.2026⟧
+⟦name|Rosa Zechmeister⟧
+
+### all_11_verein_protokoll
+Protokoll der Jahreshauptversammlung des ⟦org|Schachklub Ybbstal⟧
+Datum: ⟦date|21.03.2026⟧, Ort: Gasthof zur Post
+
+Anwesend: ⟦name|Helmut Fuchs⟧ (Obmann), ⟦name|Gabriele Moser⟧ (Kassierin), ⟦name|Peter Wolf⟧, ⟦name|Elfriede Wolf⟧, ⟦name|Ivan Horvat⟧ und weitere neun Mitglieder.
+
+1. Begrüßung durch ⟦name|Fuchs⟧.
+2. Kassabericht: ⟦name|Moser⟧ berichtet von einem kleinen Überschuss. ⟦name|Wolf⟧ P. fragt nach den Kosten für das Turnier in ⟦org|Schachverband Niederösterreich⟧-Regie.
+3. Neuwahl: ⟦name|H. Fuchs⟧ wird einstimmig wiedergewählt, zum Schriftführer wird ⟦name|Ivan Horvat⟧ bestimmt.
+4. Allfälliges: ⟦name|Elfriede Wolf⟧ bietet an, die Vereinschronik zu führen.
+
+5. Jugendarbeit: Die Jugendbetreuerin ⟦name|Nina Pfandl⟧ berichtet über das Training am Mittwoch, an dem zwölf Kinder teilnehmen. Ihr Vorschlag, gemeinsam mit der ⟦org|Mittelschule Waidhofen⟧ eine Schach-AG zu gründen, stößt auf Zustimmung. Direktor ⟦name|Roland Ebenhofer⟧ habe bereits Interesse signalisiert. Die Kosten für Spielmaterial, etwa 300 Euro, übernimmt zunächst der Verein. ⟦name|Ivan Horvat⟧ merkt an, dass Zimmer 3 im Gasthof für das Training zu klein sei, Wirt ⟦name|Karl Tazreiter⟧ biete den Saal an.
+
+6. Ehrungen: Für 25 Jahre Mitgliedschaft wird ⟦name|Elfriede Wolf⟧ geehrt, für 40 Jahre ⟦name|Ludwig Sonnleitner⟧. Die Urkunden überreicht ⟦name|Fuchs⟧ beim Sommerfest. Die Adresse für die Einladung der Ehrengäste lautet ⟦street|Ybbsitzer Straße 18⟧, ⟦postal_city|3340 Waidhofen an der Ybbs⟧, die Anmeldung läuft über ⟦email|schach@ybbstal-klub.example.org⟧.
+
+7. Kassa: Der Mitgliedsbeitrag bleibt gleich. Spenden gehen auf ⟦iban|AT61 1904 3002 3457 3201⟧. Ausgetreten sind ⟦name|Hans Tazreiter⟧ und ⟦name|Marlene Sonnleitner⟧; die Austritte werden zur Kenntnis genommen. Tel. für Rückfragen an die Kassierin: ⟦phone|07442 / 55 31 20⟧.
+
+8. Turnierplanung: Das Frühjahrsturnier soll am ⟦date|09.05.2026⟧ stattfinden. Den Aufbau der Tische übernehmen ⟦name|Peter Wolf⟧ und sein Neffe ⟦name|Jakob Wolf⟧, die Verpflegung organisiert die Bäckerei ⟦org|Bäckerei Sonnleitner OG⟧ zu einem Sonderpreis. Die Schiedsrichterin Dr. ⟦name|Aylin Kaya⟧ wird angefragt. Die Ausschreibung geht an alle Vereine der Region und an den Bezirksverband. Zum Abschluss bedankt sich der Obmann bei allen für die konstruktive Zusammenarbeit im vergangenen Jahr.
+
+Schluss der Sitzung um 21.15 Uhr.
+
+Protokoll: ⟦name|Ivan Horvat⟧
+
+### all_12_verein_einladung_sommerfest
+Liebe Mitglieder des ⟦org|Kleingartenvereins Am Stadtrand⟧,
+
+unser Sommerfest findet am ⟦date|18.07.2026⟧ statt. Die Anlage liegt an der ⟦street|Gärtnerstraße 31⟧ in ⟦postal_city|70469 Stuttgart⟧. Bitte bringt Salate und Kuchen mit, Getränke stellt der Verein.
+
+Anmeldungen bitte an ⟦name|Uwe Brandt⟧ per E-Mail ⟦email|brandt@kgv-stadtrand.example.org⟧ oder telefonisch unter ⟦phone|0711 / 98 76 54⟧. Unser Kassier ⟦name|Niklas Brandt⟧, der Sohn von ⟦name|Uwe⟧, kümmert sich um die Getränke.
+
+Wir freuen uns auf euch.
+⟦name|Heike⟧ und ⟦name|Uwe⟧
+
+### all_13_gemeindeverwaltung_betriebskosten
+⟦org|Immo Brandstetter GmbH⟧
+⟦street|Mariahilfer Straße 101/4⟧
+⟦postal_city|1060 Wien⟧
+Telefon ⟦phone|+43 1 585 02 12⟧
+
+Betriebskostenabrechnung 2025
+
+Frau
+⟦name|Julia Hauser⟧
+⟦street|Neubaugasse 33, Stiege 2, Top 14⟧
+⟦postal_city|1070 Wien⟧
+
+Wien, ⟦date|15.06.2026⟧
+
+Sehr geehrte Frau ⟦name|Hauser⟧,
+
+anbei erhalten Sie die Abrechnung für das vergangene Jahr. Es ergibt sich eine Nachzahlung von 187,40 Euro. Die Hausbetreuung durch die ⟦org|Reinigungsdienst Mirkovic GmbH⟧ und der Aufzugsservice der ⟦org|Schindler Lift KG⟧ sind darin enthalten.
+
+Einsicht in die Belege nehmen Sie bitte nach Voranmeldung bei ⟦name|Karl Brandstetter⟧ vor. Bitte überweisen Sie den Betrag auf ⟦iban|AT61 1904 3002 3457 3201⟧.
+
+Zur Erläuterung: Die Kosten für die Gartenpflege stiegen, weil die Firma ⟦org|Grünraum Steiner e. U.⟧ im Frühjahr zusätzlich die Hecke an der ⟦street|Zieglergasse 6⟧ geschnitten hat. Ihr Nachbar Herr ⟦name|Hasan Yilmaz⟧ hat gegen diese Position bereits schriftlich Einspruch erhoben; wir prüfen das und melden uns bis zum ⟦date|30.06.2026⟧. Die Versicherungsprämie der ⟦org|Wiener Städtische Versicherung⟧ blieb unverändert. Das Hausbesorgerehepaar ⟦name|Ana Popescu⟧ und ⟦name|Radu Popescu⟧ ist wie gewohnt täglich von 7 bis 9 Uhr für kleinere Anliegen erreichbar. Sollten Sie mit der Abrechnung nicht einverstanden sein, steht Ihnen der Weg zur ⟦org|Schlichtungsstelle für Wohnrechtsangelegenheiten⟧ offen. Für Rückfragen schreiben Sie an ⟦email|abrechnung@brandstetter-immo.example.com⟧; die Rechnung des Aufzugs finden Sie auf Seite 3.
+
+Mit freundlichen Grüßen
+⟦name|Oliver Ramsauer⟧
+Gemeindeverwaltung
+
+### all_14_nachbarschaft_laerm
+Lieber Herr ⟦name|Schreiber⟧,
+
+ich möchte Sie freundlich bitten, nach 22 Uhr die Musik leiser zu stellen. Ich wohne direkt unter Ihnen, in der ⟦street|Weinbergstraße 17, Top 5⟧, und höre jedes Wort. Meine Tochter ⟦name|Emilia⟧ hat morgen Schule.
+
+Ich bin sicher, dass wir das unter Nachbarn klären können.
+
+Beste Grüße
+⟦name|Christa Lindner⟧
+
+### all_15_nachbarschaft_whatsapp
+[19:20] ⟦name|Dani⟧: Hat jemand den Schlüssel für den Müllraum?
+[19:21] ⟦name|steffi⟧: ich glaub die Frau ⟦name|Gschwandtner⟧ hat ihn
+[19:21] ⟦name|Dani⟧: Welche, die aus dem 3. Stock?
+[19:22] ⟦name|steffi⟧: ja, ⟦name|Hilde Gschwandtner⟧. Sie ist aber erst am ⟦date|02.05.2026⟧ wieder da
+[19:23] ⟦name|Dani⟧: Dann frag ich die ⟦org|Gemeindeverwaltung Pichler & Partner⟧
+[19:24] ⟦name|steffi⟧: die haben zu. Schreib an ⟦email|office@pichler-partner.example.com⟧
+
+### all_16_bewerbung_anschreiben
+⟦name|Nadine Köhler⟧
+⟦street|Rosenstraße 12⟧
+⟦postal_city|D-04109 Leipzig⟧
+⟦phone|0341 / 22 90 71⟧
+⟦email|nadine.koehler@mail.example.com⟧
+
+⟦org|Stadtwerke Leipzig GmbH⟧
+Personalabteilung
+⟦street|Postfach 3040⟧
+⟦postal_city|D-04010 Leipzig⟧
+
+Leipzig, ⟦date|03.04.2026⟧
+
+Bewerbung als Sachbearbeiterin Kundenservice
+
+Sehr geehrter Herr ⟦name|Reinhardt⟧,
+
+mit großem Interesse habe ich Ihre Anzeige gelesen. Nach meiner Ausbildung bei der ⟦org|Sparkasse Leipzig⟧ arbeite ich seit fünf Jahren bei der ⟦org|Köhler & Weiß Reisen GmbH⟧, dem Familienbetrieb meines Onkels ⟦name|Rolf Weiß⟧. Dort betreue ich Kunden am Telefon und verfasse Angebote.
+
+Ich bin teamfähig, genau und freue mich darauf, mein Wissen bei Ihnen einzubringen. Einen Gesprächstermin vereinbare ich gerne telefonisch.
+
+Mit freundlichen Grüßen
+⟦name|Nadine Köhler⟧
+
+### all_17_arbeitszeugnis
+Arbeitszeugnis
+
+Herr ⟦name|Stefan Brunner⟧, geboren am ⟦date|11.12.1990⟧, war vom ⟦date|01.09.2019⟧ bis zum ⟦date|31.08.2025⟧ in unserem Unternehmen, der ⟦org|Bäckerei Steiner GmbH⟧, als Filialleiter in ⟦postal_city|4600 Wels⟧ beschäftigt.
+
+Herr ⟦name|Brunner⟧ führte die Filiale ⟦street|Pfarrgasse 4⟧ mit großem Einsatz. Er übernahm die Einteilung von neun Mitarbeitern und die Abrechnung mit der Zentrale. Seine Arbeit erledigte er stets zu unserer vollen Zufriedenheit. ⟦name|Brunner⟧ schied auf eigenen Wunsch aus. Wir danken ihm und wünschen ihm alles Gute.
+
+Wels, ⟦date|31.08.2025⟧
+
+⟦name|Margit Steiner⟧, Geschäftsführerin
+
+### all_18_arbeitszeugnis_zwischen
+Zwischenzeugnis
+
+Frau Dr. ⟦name|Lena Hofbauer⟧ ist seit dem ⟦date|01.03.2021⟧ bei der ⟦org|Beratungsstelle Pernthaler & Kollegen⟧ in ⟦postal_city|6020 Innsbruck⟧ tätig. Sie betreut Mandanten im Arbeitsrecht und vertritt die Beratungsstelle vor dem ⟦org|Landesgericht Innsbruck⟧.
+
+Frau ⟦name|Hofbauer⟧ überzeugt durch rasche Auffassungsgabe. Ihre Schriftsätze sind klar. Im Team gilt sie als verlässlich, Kollegen wie ⟦name|Paul Zangerl⟧ und ⟦name|Silvia Egger⟧ schätzen ihre Hilfsbereitschaft.
+
+Innsbruck, ⟦date|10.01.2026⟧
+Mag. ⟦name|Anselm Pernthaler⟧
+
+### all_19_arztbrief_ueberweisung_ch
+⟦org|Hausarztpraxis am See⟧
+⟦street|Seestrasse 48⟧
+⟦postal_city|CH-8002 Zürich⟧
+
+Zürich, ⟦date|05.05.2026⟧
+
+Überweisung
+
+Sehr geehrter Herr Dr. ⟦name|Beat Zürcher⟧,
+
+ich bitte um Abklärung von Frau ⟦name|Marlies Bachmann⟧ (geboren am ⟦date|17.02.1963⟧) wegen persistierender Knieschmerzen rechts. Röntgen vom ⟦date|28.04.2026⟧ zeigt eine mässige Arthrose. Frau ⟦name|Bachmann⟧ wünscht eine Beratung bei Ihnen im ⟦org|Universitätsspital Zürich⟧.
+
+Erreichbar ist sie unter ⟦phone|+41 44 261 70 55⟧.
+
+Freundliche Grüsse
+Dr. ⟦name|Ruth Gasser⟧
+
+### all_20_schule_zeugnis_beglaubigung
+⟦org|Gymnasium Bruckmühl⟧
+⟦street|Schulstraße 1⟧, ⟦postal_city|D-83052 Bruckmühl⟧
+
+Bestätigung
+
+Hiermit bestätigen wir, dass ⟦name|Lukas Eder⟧, geboren am ⟦date|30.06.2008⟧, die Klasse 9a besucht. Er nimmt am Wahlfach Informatik teil, das von Herrn Oberstudienrat ⟦name|Matthias Kreuzer⟧ geleitet wird.
+
+Die Bestätigung dient der Vorlage bei der ⟦org|Bundesagentur für Arbeit⟧.
+
+Bruckmühl, ⟦date|12.07.2026⟧
+i. A. ⟦name|Petra Sailer⟧, Sekretariat
+
+### all_21_arztbefund_labor
+⟦org|Labor Dr. Menzinger & Partner⟧
+⟦street|Garnisonstraße 21⟧, ⟦postal_city|4020 Linz⟧
+
+Befundbericht Nr. 88213
+
+Patient: ⟦name|Nikola Jovanović⟧
+Zuweiser: Dr. ⟦name|Eva Prammer⟧, Ordination Urfahr
+
+Eingang: ⟦date|13.02.2026⟧
+
+Hämoglobin 13,1 g/dl, Leukozyten 6,8, CRP unter 3. Die Schilddrüsenwerte sind im Normbereich. Eisen leicht erniedrigt, eine Kontrolle in drei Monaten ist empfohlen.
+
+Der Befund ging gleichzeitig an die ⟦org|Pensionsversicherungsanstalt⟧.
+
+Rückfragen: ⟦phone|0732 / 66 01 55⟧
+
+### all_22_therapie_psycho_terminbestaetigung
+Hallo Frau ⟦name|Reiter⟧,
+
+ich bestätige Ihren Termin am ⟦date|24.09.2026⟧ um 16 Uhr in meiner Praxis. Sie finden mich in der ⟦street|Neutorgasse 8⟧, ⟦postal_city|8010 Graz⟧, im zweiten Stock. Bitte sagen Sie 24 Stunden vorher ab, sonst muss ich die Stunde verrechnen.
+
+Die ⟦org|BVAEB⟧ erstattet Ihnen einen Teil der Kosten, das Formular schicke ich per Post.
+
+Bis bald
+⟦name|Alexandra Fürst⟧
+Psychotherapeutin
+⟦email|a.fuerst@praxis-fuerst.example.com⟧
+
+### all_23_schadensmeldung_haftpflicht_lang
+Schadensmeldung Haftpflicht
+
+Versicherungsnehmerin: ⟦name|Monika Pirker⟧, ⟦street|Kirchenweg 6⟧, ⟦postal_city|9020 Klagenfurt⟧
+Gesellschaft: ⟦org|Kärntner Landesversicherung⟧
+Telefon: ⟦phone|0463 / 51 44 82⟧
+
+Schadenstag: ⟦date|19.05.2026⟧
+
+Hergang: Mein Sohn ⟦name|Elias Pirker⟧ spielte am Nachmittag im Garten der Nachbarn, Familie ⟦name|Tschernig⟧, mit einem Ball. Der Ball traf die Glastür zur Terrasse, die zersplitterte. Frau ⟦name|Ilse Tschernig⟧ war zuhause, ihr Mann ⟦name|Rudolf⟧ kam erst später dazu. Verletzt wurde niemand. Die Nachbarn wohnen in der ⟦street|Kirchenweg 8⟧, direkt neben uns.
+
+Die Glaserei ⟦org|Glas Müller e. U.⟧ hat einen Kostenvoranschlag über 1.420 Euro gemacht, die Nummer der Rechnung lautet R-2026-0451. Herr ⟦name|Siegfried Müller⟧ hat die Tür provisorisch mit einer Platte gesichert, damit niemand hineingreift.
+
+Zeugen: Die Tochter der Nachbarn, ⟦name|Valentina Tschernig⟧, sowie unsere Freundin ⟦name|Gudrun Ploder⟧. Beide haben den Vorfall gesehen.
+
+Wir bitten, den Schaden direkt mit den Geschädigten abzurechnen. Die Familie ⟦name|Tschernig⟧ hat ihre Bankverbindung ⟦iban|AT611904300234573201⟧ angegeben. Rückfragen der Gesellschaft richten Sie bitte an mich oder an meinen Mann ⟦name|Karl-Heinz Pirker⟧, der unter ⟦phone|+43 664 2209 118⟧ erreichbar ist.
+
+Die Gesellschaft möge bitte auch beachten, dass die Familie ⟦name|Tschernig⟧ ihre Terrassentür vor zwei Jahren von der ⟦org|Tischlerei Ofner GmbH⟧ einbauen ließ, weshalb die Glasdicke den Normen entspricht. Mein Mann und ich sind gerne zu einem Gespräch bereit, falls ein Gutachter der Gesellschaft vorbeikommen möchte.
+
+Ich bestätige, dass die Angaben richtig sind. Eine Kopie der Polizzenbestätigung der ⟦org|Raiffeisenbank Klagenfurt⟧ liegt bei, Seite 2 zeigt die Versicherungssumme.
+
+Nachtrag zum Ablauf: Am Tag nach dem Vorfall hat sich Frau ⟦name|Tschernig⟧ bei uns gemeldet und sich nach dem Befinden von ⟦name|Elias⟧ erkundigt. Wir haben gemeinsam beschlossen, die Sache ohne Streit zu regeln. Ihre Schwester ⟦name|Helene Gruber⟧ aus ⟦postal_city|9500 Villach⟧ hat angeboten, bei Bedarf die Glaserei zu begleiten. Auch ihr Berater, Herr Mag. ⟦name|Tobias Rainer⟧ von der ⟦org|Beratungsstelle Rainer & Egger⟧, wurde informiert, hat aber bisher keinen Schritt gesetzt. Wir ersuchen die Gesellschaft um eine kurze Bestätigung des Eingangs per Post an ⟦street|Kirchenweg 6⟧ oder per Mail an ⟦email|pirker.familie@mail.example.com⟧. Die Frist laut Bedingungen beträgt nach unserer Information vier Wochen, wir bitten daher um Bearbeitung bis zum ⟦date|18.06.2026⟧. Danke für Ihre Mühe und Ihr Verständnis in dieser Sache, die uns allen unangenehm ist.
+
+Klagenfurt, ⟦date|21.05.2026⟧
+⟦name|M. Pirker⟧
+
+### all_24_gemeindeverwaltung_hausordnung_lang
+⟦org|Gemeindeverwaltung Seidl & Söhne OG⟧
+⟦street|Landstraßer Hauptstraße 55⟧, ⟦postal_city|1030 Wien⟧
+⟦phone|+43 1 712 88 40⟧
+
+Rundschreiben an alle Hausparteien der Anlage ⟦street|Kleingasse 19⟧
+
+Wien, ⟦date|02.11.2026⟧
+
+Sehr geehrte Damen und Herren,
+
+wir informieren Sie über Neuerungen in unserer Anlage und bitten um Beachtung.
+
+1. Winterdienst: Seit dem Wechsel der Betreuung übernimmt die Firma ⟦org|Schneeräumung Petkovic⟧ den Gehsteig. Ansprechpartner ist Herr ⟦name|Dragan Petkovic⟧. Bei Glätte melden Sie sich bitte direkt bei ihm, die Nummer lautet ⟦phone|+43 660 7121 456⟧.
+
+2. Müllraum: Der Schlüssel kann bei Frau ⟦name|Gertrude Haslinger⟧ im Erdgeschoss, Tür 2, abgeholt werden. Bitte werfen Sie Kartons nur zerkleinert ein. Der Container neben Parkplatz 7 ist für Altglas reserviert.
+
+3. Aufzug: Die Wartung durch die ⟦org|Otis Aufzüge GmbH⟧ findet am ⟦date|17.11.2026⟧ statt. Der Aufzug ist von 8 bis 12 Uhr nicht benutzbar. Menschen mit eingeschränkter Mobilität wenden sich bitte an ⟦name|Franziska Seidl⟧.
+
+4. Heizung: Die Therme im Keller wurde von der ⟦org|Wärmetechnik Kern GmbH⟧ überprüft. Herr ⟦name|Alois Kern⟧ hat keine Mängel festgestellt, empfiehlt aber den Tausch eines Ventils.
+
+5. Eigentümerversammlung: Sie findet am ⟦date|26.11.2026⟧ um 18 Uhr im Pfarrsaal der Gemeinde statt. Die Einladung erhalten Sie getrennt. Sollten Sie verhindert sein, können Sie Frau ⟦name|Marie-Luise Aschauer⟧ oder Herrn ⟦name|Wolfgang Ebner⟧ bevollmächtigen. Das Formular finden Sie auf Seite 12 der Beilage.
+
+6. Beschwerden und Anregungen richten Sie bitte schriftlich an ⟦email|verwaltung@seidl-soehne.example.com⟧. Ihre Anliegen werden von ⟦name|Josef Seidl⟧ persönlich beantwortet.
+
+7. Parkplätze: Die Zuteilung bleibt unverändert. Frau ⟦name|Beate Kolar⟧ hat Parkplatz 12 abgegeben, er wird neu vergeben. Interessenten melden sich bitte bis zum ⟦date|13.11.2026⟧. Der Besitzer des Autos mit dem Kennzeichen am Hofeingang, Herr ⟦name|Murat Çelik⟧, wird gebeten, den Wagen umzustellen, da die Zufahrt der Feuerwehr frei bleiben muss.
+
+8. Fahrräder: Der Abstellraum wird entrümpelt. Herrenlose Räder entfernt die Firma ⟦org|Entsorgung Mayr & Sohn GmbH⟧. Wer ein Rad vermisst, wendet sich an ⟦name|Gertrude Haslinger⟧.
+
+9. Schlüsseldienst: Bei Aussperrung wenden Sie sich an die ⟦org|Schlüsseldienst Lang KG⟧, ⟦phone|+43 1 523 90 11⟧. Die Kosten trägt der Bewohner, nur nachts und an Feiertagen gilt ein Zuschlag. Herr ⟦name|Emre Aksu⟧ aus Top 9 hat dort gute Erfahrungen gemacht. Wir erinnern außerdem daran, dass Seite 4 der Hausordnung das Rauchen im Stiegenhaus untersagt.
+
+Wir danken Ihnen für Ihr Verständnis und wünschen Ihnen einen ruhigen Winter.
+
+Freundliche Grüße
+⟦name|Josef Seidl⟧
+Geschäftsführer
+
+### all_25_bewerbung_lang
+⟦name|Tarek Mansour⟧
+⟦street|Eichenstraße 45⟧
+⟦postal_city|D-50667 Köln⟧
+Mobil: ⟦phone|0151 / 2345 6789⟧
+E-Mail: ⟦email|tarek.mansour@mail.example.com⟧
+
+⟦org|Rheinische Pflegedienste gGmbH⟧
+z. H. Frau ⟦name|Brigitte Kessler⟧
+⟦street|Hohenzollernring 70⟧
+⟦postal_city|D-50672 Köln⟧
+
+Köln, ⟦date|14.08.2026⟧
+
+Bewerbung als Pflegefachkraft
+
+Sehr geehrte Frau ⟦name|Kessler⟧,
+
+vielen Dank für das nette Telefonat am Montag. Wie besprochen sende ich Ihnen meine Unterlagen. Ich bin 29 Jahre alt, gelernter Gesundheits- und Krankenpfleger und arbeite seit 2020 im ⟦org|St. Elisabeth-Krankenhaus⟧, zuletzt auf der Station für Geriatrie.
+
+Meine Aufgaben dort umfassen die Pflege älterer Patienten, die Dokumentation und die Anleitung von Auszubildenden. Mein Stationsleiter, Herr ⟦name|Burkhard Neumann⟧, hat mir im letzten Jahr die Verantwortung für die Einarbeitung neuer Kollegen übertragen. Bei Bedarf gibt Ihnen auch die Pflegedienstleiterin, Frau ⟦name|Annette Roth⟧, gern Auskunft über mich.
+
+Zuvor war ich nach der Ausbildung bei der ⟦org|Caritas Köln⟧ im ambulanten Dienst tätig. Dort lernte ich, selbstständig zu arbeiten und mit Angehörigen zu sprechen. Sprachlich bringe ich neben Deutsch auch fließend Arabisch und Französisch mit, was bei Ihren Patienten von Vorteil sein könnte.
+
+Ein persönlicher Hinweis noch: Mein Mentor während der Ausbildung, Dr. ⟦name|Heinz Albrecht⟧, ist inzwischen Geschäftsführer bei der ⟦org|Pflegewerk Bonn GmbH⟧ und kennt meine Arbeitsweise sehr gut. Er hat mir angeboten, ein Empfehlungsschreiben zu verfassen, das ich nachreiche. Auch Ihre Kollegin ⟦name|Ursula Wegner⟧ kennt mich aus einer gemeinsamen Fortbildung im Jahr 2023.
+
+Ich suche eine neue Aufgabe, weil ich näher bei meiner Familie arbeiten möchte. Meine Frau ⟦name|Leyla Mansour⟧ und ich ziehen im Herbst in die ⟦street|Venloer Straße 210⟧, nur wenige Minuten von Ihrem Standort entfernt.
+
+Auch fachlich habe ich mich weitergebildet: Im Jahr 2024 absolvierte ich bei der ⟦org|Akademie für Gesundheitsberufe Köln⟧ eine Fortbildung zur Wundversorgung, die von Frau Dr. ⟦name|Sybille Frank⟧ geleitet wurde. Ein Praktikum bei der ⟦org|Diakonie Düsseldorf⟧ rundete meine Erfahrung in der Betreuung von Menschen mit Demenz ab. Meine ehemalige Kollegin ⟦name|Jelena Marković⟧ steht ebenfalls als Referenz zur Verfügung und ist unter ⟦phone|0221 / 49 18 33⟧ erreichbar.
+
+Meine Zeugnisse und die Bescheinigung der ⟦org|Pflegekammer⟧ lege ich bei. Über eine Einladung zum Gespräch freue ich mich sehr. Ich bin ab dem ⟦date|1. Oktober 2026⟧ verfügbar.
+
+Mit freundlichen Grüßen
+⟦name|Tarek Mansour⟧
+
+### all_26_protokoll_elternabend_lang
+Protokoll des Elternabends der Klasse 2a
+⟦org|Volksschule Pichling⟧, ⟦postal_city|4030 Linz⟧
+Datum: ⟦date|08.09.2026⟧
+
+Anwesend: Klassenlehrerin ⟦name|Birgit Aigner⟧, Direktorin ⟦name|Cornelia Baumgartner⟧, 19 Eltern. Entschuldigt: Familie ⟦name|Öztürk⟧.
+
+Top 1, Begrüßung. Frau ⟦name|Aigner⟧ stellt sich und das Jahresprogramm vor. Es gibt zwei Ausflüge, einen davon in den ⟦org|Tiergarten Schönbrunn⟧. Die Kosten betragen 12 Euro pro Kind.
+
+Top 2, Elternvertretung. Zur Elternvertreterin wird ⟦name|Natascha Reininger⟧ gewählt, Stellvertreter ist ⟦name|Marcel Grabner⟧. Beide nehmen die Wahl an. Frau ⟦name|Reininger⟧ bittet um Kontaktdaten zur Gründung einer Gruppe, wer nicht in die Liste möchte, meldet sich bei ihr per ⟦email|n.reininger@mail.example.org⟧.
+
+Top 3, Hort. Die Leiterin des Horts der ⟦org|Kinderfreunde Oberösterreich⟧, ⟦name|Sonja Leitner⟧, informiert, dass es noch fünf freie Plätze gibt. Die Anmeldung läuft über das Sekretariat. Herr ⟦name|Grabner⟧ fragt nach den Öffnungszeiten, Frau ⟦name|Leitner⟧ antwortet, dass ab 7 Uhr geöffnet ist.
+
+Top 4, Verkehr. Mehrere Eltern beklagen die Situation vor der Schule in der ⟦street|Pichlinger Straße 12⟧. ⟦name|Erwin Aigner⟧, ein Vater und nicht mit der Lehrerin verwandt, schlägt eine Elterntaxi-Zone vor. Direktorin ⟦name|Baumgartner⟧ will das mit der ⟦org|Stadt Linz⟧ besprechen und berichtet im Herbst.
+
+Top 5, Allfälliges. Der Förderverein ⟦org|Pichlinger Schulfreunde⟧ bittet um Spenden für Bücher; das Konto lautet ⟦iban|AT61 1904 3002 3457 3201⟧. Frau ⟦name|Lisbeth Moser⟧ erinnert an den Flohmarkt am ⟦date|10.10.2026⟧.
+
+Top 6, Sicherheit. Der Schulwart ⟦name|Ferdinand Aichberger⟧ berichtet, dass das Gartentor repariert wurde. Die Firma ⟦org|Schlosserei Wimmer GmbH⟧ hat die Arbeiten im Sommer erledigt. Die Eltern ⟦name|Jasmin Berger⟧ und ⟦name|Dominik Berger⟧ regen an, vor dem Eingang einen Zebrastreifen zu markieren; Direktorin ⟦name|Baumgartner⟧ nimmt das auf. Das Elternhaus der Familie ⟦name|Öztürk⟧, ⟦street|Lindengasse 3⟧, ⟦postal_city|4030 Linz⟧, bietet sich als Treffpunkt für die Gruppe an.
+
+Nach der Sitzung blieben ⟦name|Birgit Aigner⟧ und ⟦name|Cornelia Baumgartner⟧ noch bei einigen Eltern. Frau ⟦name|Ines Kaltenbrunner⟧ fragte nach Nachhilfe, die ⟦org|Lernhilfe Linz⟧ in der ⟦street|Landstraße 45⟧ als Angebot hat. Herr ⟦name|Gabor Szabó⟧ erkundigte sich nach dem Elternsprechtag am ⟦date|19.11.2026⟧.
+
+Die Sitzung endet um 20.30 Uhr.
+
+Protokoll: ⟦name|Natascha Reininger⟧
+
+### all_27_arztbrief_kinderarzt
+Liebe Eltern von ⟦name|Samira Hadžić⟧,
+
+bei der U8 am ⟦date|06.03.2026⟧ war alles in Ordnung. ⟦name|Samira⟧ wiegt 17,2 Kilo und ist 108 Zentimeter groß. Der Seh- und Hörtest war unauffällig. Bitte denken Sie an die Auffrischung der Impfung, den Termin bekommen Sie über unsere Ordination unter ⟦phone|0316 / 82 45 10⟧.
+
+Alles Gute
+Dr. ⟦name|Helga Zwanzger⟧
+⟦org|Kinderarztpraxis Zwanzger⟧
+⟦street|Sackstraße 20⟧, ⟦postal_city|8010 Graz⟧
+
+### all_28_verein_kassabericht
+Kassabericht des ⟦org|Sportverein Union Gmunden⟧ für das Jahr 2025
+
+Einnahmen: Mitgliedsbeiträge 8.400 Euro, Subvention der ⟦org|Stadtgemeinde Gmunden⟧ 2.000 Euro. Ausgaben: Hallenmiete, Trainerhonorare, Material.
+
+Der Kassier ⟦name|Reinhold Pesendorfer⟧ weist darauf hin, dass die Rechnung der Firma ⟦org|Sport Hinterleitner KG⟧ noch offen ist. Die Kassaprüfer ⟦name|Doris Hinterleitner⟧ und ⟦name|Franz Gaisbauer⟧ haben alles geprüft und keine Mängel gefunden.
+
+Gmunden, ⟦date|28.02.2026⟧
+
+### all_29_nachbar_baum
+Sehr geehrter Herr Dr. ⟦name|Andreas Lehmann⟧,
+
+der Ahornbaum an der Grenze zu meinem Grundstück ⟦street|Birkenweg 3⟧ ragt inzwischen weit in meinen Garten. Im Herbst fällt das Laub in meine Dachrinne. Ich bitte Sie, den Baum bis zum ⟦date|31.03.2027⟧ zurückzuschneiden.
+
+Eine Kopie dieses Schreibens habe ich an die ⟦org|Gemeinde Hallwang⟧ geschickt.
+
+Freundlich
+⟦name|Ulrike Stadler⟧
+⟦postal_city|5300 Hallwang⟧
+
+### all_30_versicherung_kuendigung
+Kündigung meiner Hausratversicherung
+
+Sehr geehrte Damen und Herren der ⟦org|Generali Versicherung AG⟧,
+
+hiermit kündige ich die Hausratversicherung, Polizze 7700-1234, zum nächstmöglichen Termin. Ich ziehe zu meinem Partner ⟦name|Florian Nagl⟧ und benötige die Versicherung nicht mehr.
+
+Meine neue Adresse: ⟦street|Wiesenstraße 9⟧, ⟦postal_city|2700 Wiener Neustadt⟧.
+
+Bitte bestätigen Sie mir die Kündigung per E-Mail an ⟦email|anna.polz@mail.example.com⟧.
+
+Mit freundlichen Grüßen
+⟦name|Anna Polz⟧
+⟦date|20.04.2026⟧
+
+### all_31_schule_krankmeldung_chat
+[07:41] Mama von Ben: guten morgen, der ⟦name|ben⟧ hat fieber und bleibt zuhause
+[07:42] Frau ⟦name|Wagner⟧: Gute Besserung! Ich gebe das an Herrn ⟦name|Auer⟧ weiter.
+[07:42] Mama von Ben: danke. liebe grüße ⟦name|Petra Gruber⟧
+[07:50] Frau ⟦name|Wagner⟧: Die Hausübung schicke ich Ihnen per Mail, die Adresse ist ⟦email|klasse4b@ms-freistadt.example.com⟧
+[07:51] Mama von Ben: super, Frau ⟦name|Wagner⟧, vielen dank
+
+### all_32_praxis_rechnung
+⟦org|Physiotherapie Zentrum Rheintal⟧
+⟦street|Marktplatz 5⟧
+⟦postal_city|CH-9435 Heerbrugg⟧
+
+Rechnung Nr. 2026-0078
+
+Herr ⟦name|Marco Bianchi⟧
+⟦street|Bahnhofstrasse 12⟧
+⟦postal_city|CH-9000 St. Gallen⟧
+
+Behandlungen am ⟦date|03.03.2026⟧, ⟦date|10.03.2026⟧ und ⟦date|17.03.2026⟧: je 95 Franken. Gesamt: 285 Franken. Die Behandlung führte ⟦name|Sabrina Looser⟧ durch.
+
+Zahlbar innert 30 Tagen. Fragen an ⟦phone|+41 71 722 14 33⟧.
+
+### all_33_gemeindeverwaltung_wasserschaden
+⟦org|WohnService Rhein-Main GmbH⟧
+⟦street|Frankfurter Landstraße 88⟧
+⟦postal_city|D-60389 Frankfurt⟧
+
+Frankfurt, ⟦date|23.02.2026⟧
+
+Herrn
+⟦name|Ibrahim Kaplan⟧
+⟦street|Berger Straße 150⟧
+⟦postal_city|D-60385 Frankfurt⟧
+
+Wasserschaden in Ihrer Wohnung
+
+Sehr geehrter Herr ⟦name|Kaplan⟧,
+
+der Installateur ⟦name|Uwe Schmidt⟧ kommt am ⟦date|26.02.2026⟧ zwischen 8 und 12 Uhr. Bitte sorgen Sie dafür, dass jemand die Wohnung öffnet. Falls Sie nicht da sind, hinterlegt Ihre Nachbarin Frau ⟦name|Petersen⟧ den Schlüssel.
+
+Mit freundlichen Grüßen
+⟦name|Claudia Ritter⟧
+
+### all_34_kindergarten_notfallkontakte
+Notfallkontakte für das Kind ⟦name|Anna Winter⟧
+
+Mutter: ⟦name|Katharina Winter⟧, ⟦phone|+43 664 5512 301⟧
+Vater: ⟦name|Tobias Winter⟧, ⟦phone|+43 650 8812 004⟧
+Oma: ⟦name|Gisela Prinz⟧, ⟦phone|07252 / 41 03 77⟧
+
+Hausarzt: Dr. ⟦name|Walter Zorn⟧, ⟦org|Gemeinschaftspraxis Steyr-Mitte⟧
+Adresse des Kindes: ⟦street|Sierninger Straße 24⟧, ⟦postal_city|4400 Steyr⟧
+
+Wenn niemand erreichbar ist, bitte Herrn ⟦name|Kemal Aksoy⟧, Nachbar, verständigen.
+
+Ausgefüllt am ⟦date|01.09.2026⟧
+⟦org|Kindergarten St. Josef⟧
+
+### all_35_verein_mitgliederliste_mail
+Betreff: Mitgliederliste
+
+Hallo ⟦name|Georg⟧,
+
+anbei die aktualisierte Liste der ⟦org|Freiwilligen Feuerwehr Hinterstoder⟧. Neu dabei sind ⟦name|Lukas Hackl⟧ und ⟦name|Simon Hackl⟧, die beiden Brüder von der ⟦street|Dorfstraße 11⟧. Ausgetreten ist ⟦name|Michael Steinkogler⟧ zum ⟦date|31.12.2025⟧.
+
+Schick sie bitte an Kommandant ⟦name|Raab⟧ weiter. Er erreicht dich unter ⟦phone|0664 / 120 99 87⟧, falls etwas fehlt. Die Mitgliedsbeiträge laufen über ⟦org|Raiffeisenbank Hinterstoder⟧.
+
+LG
+⟦name|Evi Resch⟧
+
+### all_36_arztbrief_reha
+⟦org|Rehabilitationszentrum Bad Hall⟧
+⟦street|Kurhausstraße 2⟧
+⟦postal_city|4540 Bad Hall⟧
+
+Bad Hall, ⟦date|14.12.2026⟧
+
+Entlassungsbericht
+
+Herr ⟦name|Josef Aichinger⟧, ⟦date|03.01.1952⟧, wurde vom ⟦date|23.11.2026⟧ bis ⟦date|14.12.2026⟧ nach einer Hüftoperation betreut. Die Beweglichkeit hat sich gebessert, er geht ohne Stützen. Herr ⟦name|Aichinger⟧ wird in sein Haus in der ⟦street|Bachgasse 7⟧ entlassen, wo seine Tochter ⟦name|Ulli Aichinger⟧ ihn versorgt.
+
+Weiterbehandlung: Physiotherapie bei ⟦org|Physio Kremsmünster⟧, Termin in der Woche nach Weihnachten. Der Hausarzt, Dr. ⟦name|Rainer Ofner⟧, bekommt eine Kopie.
+
+Mit freundlichen Grüßen
+Dr. ⟦name|Hannes Gstöttner⟧, Ärztlicher Leiter

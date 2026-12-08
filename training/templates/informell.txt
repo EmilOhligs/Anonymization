@@ -1,0 +1,438 @@
+### ti_01
+Hallo ⟦name#1.first⟧,
+
+kurze Info vorab: Der Termin mit ⟦org#1⟧ ist auf Donnerstag 14:30 verschoben. Frau ⟦name#2.last⟧ hat mir gerade geschrieben, dass sie früher nicht kann. Treffpunkt wäre bei uns im Büro, ⟦street#1⟧, ⟦postal_city#1⟧. Kannst du bitte noch den Beamer organisieren? Ich bin heute nur bis Mittag da.
+
+Liebe Grüße
+⟦name#3.first⟧
+
+### ti_02
+[09:12] ⟦name#1.first⟧: guten morgen, hast du die Unterlagen von ⟦org#1⟧ schon bekommen?
+[09:13] ⟦name#2.first⟧: ja, liegen seit gestern bei mir auf dem Tisch
+[09:13] ⟦name#1.first⟧: super, dann gib sie bitte an Kollegin ⟦name#3.last⟧ weiter, sie braucht sie für den Antrag
+[09:15] ⟦name#2.first⟧: mach ich nachher, sie sitzt ja gleich nebenan
+[09:16] ⟦name#1.first⟧: danke dir! Und wir sehen uns um 11 bei ⟦org#2⟧, oder?
+[09:16] ⟦name#2.first⟧: genau, bis dann
+
+### ti_03
+Betreff: WG: Rückfrage Lieferung
+
+Hi ⟦name#1.first⟧,
+
+leite dir die Mail vom Kunden weiter, schau bitte mal drüber. Ich weiß nicht, ob wir das so zusagen können.
+
+Gruß
+⟦name#2.first⟧
+
+> Von: ⟦name#3⟧ <kunde@example.com>
+> Gesendet: Montag, 3. November 2026
+> Guten Tag Herr ⟦name#2.last⟧, die Lieferung an ⟦street#1⟧ in ⟦postal_city#1⟧ ist leider nicht angekommen. Können Sie das bitte prüfen?
+> Beste Grüße, ⟦name#3⟧
+
+### ti_04
+Notiz zum Anruf heute
+
+Habe mit ⟦name#1⟧ von ⟦org#1⟧ telefoniert. Sie meint, die Unterlagen kommen erst nächste Woche. Ihr Kollege Herr ⟦name#2.last⟧ ist noch im Urlaub und kann erst danach unterschreiben. Wir haben vereinbart, dass ich am Dienstag nochmal anrufe. Rückrufnummer: 0664 555 01 23.
+
+Offen: Frage an ⟦name#3.first⟧, ob wir die Frist bei ⟦org#2⟧ verlängern können.
+
+### ti_05
+Hey ⟦name#1.first⟧,
+
+wegen der Übergabe: Ich bin ab Montag im Urlaub. Die Akte ⟦name#2.last⟧ liegt im grünen Ordner, alles Wichtige steht im Protokoll. Falls ⟦org#1⟧ anruft, bitte an ⟦name#3⟧ verweisen, die kennt den Fall. Die Post geht weiter an ⟦street#1⟧, ⟦postal_city#1⟧.
+
+Danke dir und bis in zwei Wochen!
+⟦name#4.first⟧
+
+### ti_06
+[14:02] ⟦name#1.first⟧: sag mal, wann ist eigentlich der Termin bei ⟦org#1⟧?
+[14:03] ⟦name#2.first⟧: Mittwoch 10 Uhr, aber ⟦name#3.last⟧ meinte, er kommt vielleicht später
+[14:03] ⟦name#1.first⟧: ok, ich nehm das Auto, wer will mit?
+[14:04] ⟦name#2.first⟧: ich, hol mich bitte in ⟦street#1⟧ ab
+[14:05] ⟦name#1.first⟧: klar, dann bis Mittwoch
+
+### ti_07
+Gesprächsprotokoll, kurz
+
+Anwesend: ⟦name#1⟧, ⟦name#2⟧, Kollegin Dr. ⟦name#3.last⟧
+
+⟦name#1.first⟧ berichtet vom Stand bei ⟦org#1⟧. Das Angebot sei fast fertig. ⟦name#2.last⟧ fragt nach den Kosten, ⟦name#3.last⟧ will das mit der Buchhaltung klären. Nächstes Treffen in zwei Wochen bei ⟦org#2⟧, ⟦street#1⟧.
+
+Protokoll: ⟦name#2.initial⟧
+
+### ti_08
+Servus ⟦name#1.first⟧,
+
+können wir den Termin am Freitag auf 9 Uhr schieben? ⟦name#2.first⟧ hat vorher noch ein Gespräch mit ⟦org#1⟧ und braucht danach etwas Zeit. Ort bleibt gleich: ⟦street#1⟧, ⟦postal_city#1⟧, zweiter Stock, Zimmer 3.
+
+Sag kurz Bescheid, ob das passt.
+LG ⟦name#3.first⟧
+
+### ti_09
+Betreff: Re: Re: Fahrgemeinschaft
+
+> > Ich fahre um 7:30 los, ⟦name#1.first⟧ nehme ich mit.
+> Super, dann hol ich ⟦name#2.first⟧ noch ab, die wohnt ja in ⟦street#1⟧.
+
+Passt für mich. Ich muss aber vorher noch bei ⟦org#1⟧ vorbei, das dauert zehn Minuten. Wenn ⟦name#3.last⟧ noch mitfahren will, sollte er sich bis morgen melden.
+
+Bis dann
+⟦name#4.first⟧
+
+### ti_10
+[10:40] ⟦name#1.first⟧: hast du gesehen, was ⟦org#1⟧ geschickt hat?
+[10:41] ⟦name#2.first⟧: ja, total unübersichtlich. Seite 12 ist komplett leer
+[10:41] ⟦name#1.first⟧: ich ruf ⟦name#3⟧ an, die hat da einen Kontakt
+[10:42] ⟦name#2.first⟧: gute Idee, sag ihr aber, dass es bis Freitag fertig sein muss
+[10:43] ⟦name#1.first⟧: mach ich, melde mich gleich
+
+### ti_11
+Hi zusammen,
+
+kurzer Stand zur Baustelle: Bauleiter ⟦name#1.last⟧ sagt, dass die Lieferung von ⟦org#1⟧ am Dienstag kommt. Polier ⟦name#2.last⟧ ist ab dann vor Ort. Bitte schickt keine Rechnungen mehr an ⟦street#1⟧, sondern an die neue Adresse ⟦street#2⟧, ⟦postal_city#1⟧.
+
+Danke und Gruß
+⟦name#3.first⟧
+
+### ti_12
+Notizen vom Mittagessen
+
+Mit ⟦name#1.first⟧ und ⟦name#2.first⟧ gesprochen. Beide finden, dass die Zusammenarbeit mit ⟦org#1⟧ gut läuft. ⟦name#2.last⟧ will aber, dass wir den Vertrag noch einmal ansehen. ⟦name#1⟧ kümmert sich um die Unterlagen und schickt sie bis Montag.
+
+Todo für mich: ⟦name#3.first⟧ wegen des Termins fragen.
+
+### ti_13
+Betreff: Übergabe Projekt
+
+Liebe ⟦name#1.first⟧,
+
+ab nächster Woche übernimmst du das Projekt mit ⟦org#1⟧. Ansprechpartner dort ist Herr ⟦name#2.last⟧, Telefon 0316 555 77 11. Die Rechnungsadresse ist ⟦street#1⟧, ⟦postal_city#1⟧. Alles Weitere steht in der Übergabemappe, ich bin aber erreichbar.
+
+Alles Gute und liebe Grüße
+⟦name#3.first⟧
+
+### ti_14
+[16:20] ⟦name#1.first⟧: bist du morgen im Büro?
+[16:21] ⟦name#2.first⟧: nein, Homeoffice. Wieso?
+[16:21] ⟦name#1.first⟧: ⟦name#3⟧ wollte ihre Unterlagen abholen
+[16:22] ⟦name#2.first⟧: dann soll sie sie bei ⟦org#1⟧ am Empfang abgeben, ich sag dort Bescheid
+[16:23] ⟦name#1.first⟧: perfekt, ich schreib ihr
+
+### ti_15
+Hallo ⟦name#1.first⟧,
+
+wie besprochen die Eckdaten zum Treffen: Wir sehen uns am 12. November um 16 Uhr in ⟦street#1⟧, ⟦postal_city#1⟧. Mit dabei sind ⟦name#2⟧ von ⟦org#1⟧ und Frau ⟦name#3.last⟧. Bring bitte die Entwürfe mit.
+
+Bis bald
+⟦name#4.first⟧
+
+### ti_16
+Gesprächsnotiz
+
+Telefonat mit Herrn ⟦name#1.last⟧ (⟦org#1⟧), 11:15 Uhr. Er fragt nach dem Stand der Lieferung. Ich habe gesagt, dass ⟦name#2.first⟧ sich heute noch meldet. Außerdem will er wissen, ob die Rechnung an ⟦street#1⟧ gehen soll oder an die Zentrale in ⟦postal_city#1⟧.
+
+Rückruf bitte durch ⟦name#2.initial⟧.
+
+### ti_17
+Von: ⟦name#1⟧
+An: Team
+Betreff: WG: Einladung Sommerfest
+
+Hallo ihr,
+
+schaut euch bitte die Einladung unten an. ⟦name#2.first⟧ organisiert das heuer mit ⟦org#1⟧. Anmeldung bis Ende des Monats bei ihr.
+
+LG ⟦name#1.first⟧
+
+-----
+Liebe Kolleginnen und Kollegen, das Fest findet in ⟦street#1⟧ statt. Wir freuen uns auf euch! ⟦name#2.first⟧
+
+### ti_18
+[08:55] ⟦name#1.first⟧: morgen, kurze Frage zur Schicht
+[08:56] ⟦name#2.first⟧: schieß los
+[08:56] ⟦name#1.first⟧: kannst du am Samstag für ⟦name#3.first⟧ einspringen? Sie hat einen Termin bei ⟦org#1⟧
+[08:58] ⟦name#2.first⟧: Samstag geht, aber nur bis 14 Uhr
+[08:58] ⟦name#1.first⟧: reicht völlig, danke dir!
+
+### ti_19
+Hi ⟦name#1.first⟧,
+
+hier die Kontaktdaten, die du wolltest:
+
+⟦name#2⟧
+⟦org#1⟧
+Abteilung Wohnbauförderung
+⟦street#1⟧
+⟦postal_city#1⟧
+
+Sie ist meistens vormittags erreichbar. Sag ihr einen schönen Gruß von mir und frag, ob sie die Unterlagen schon hat. Wenn nicht, schicke ich sie dir gern nochmal per Mail.
+
+Danke dir
+⟦name#3.first⟧
+
+### ti_20
+Protokoll Teamrunde
+
+Anwesend: ⟦name#1.first⟧, ⟦name#2.first⟧, ⟦name#3.first⟧
+
+1. ⟦name#1.last⟧ berichtet über die Gespräche mit ⟦org#1⟧. Einigung steht noch aus.
+2. ⟦name#2.last⟧ übernimmt die Akte von ⟦name#4⟧.
+3. Nächster Termin im Büro ⟦street#1⟧, Zimmer 3.
+
+Offen: Wer schreibt an ⟦org#2⟧?
+
+### ti_21
+Betreff: Re: Urlaubsvertretung
+
+Hallo ⟦name#1.first⟧,
+
+passt, ich übernehme deine Termine in der ersten Woche. Wegen ⟦org#1⟧: Herr ⟦name#2.last⟧ ruft üblicherweise Dienstag an, den kenne ich schon. Post bitte an ⟦street#1⟧, ⟦postal_city#1⟧ umleiten lassen.
+
+Erhol dich gut!
+⟦name#3.first⟧
+
+### ti_22
+[12:30] ⟦name#1.first⟧: wer holt heute das Essen?
+[12:31] ⟦name#2.first⟧: ich war gestern dran, frag ⟦name#3.first⟧
+[12:31] ⟦name#3.first⟧: ich kann nicht, bin bis eins bei ⟦org#1⟧
+[12:32] ⟦name#1.first⟧: ok, dann ich. Bestellung bitte an mich, am besten gleich
+[12:33] ⟦name#2.first⟧: für mich das Übliche, danke ⟦name#1.first⟧
+
+### ti_23
+Weiterleitung
+
+Hi ⟦name#1.first⟧,
+
+das hier kam von ⟦org#1⟧ rein. Ich glaube, es betrifft dein Projekt. Bitte kümmere dich drum und antworte ⟦name#2.last⟧ direkt.
+
+Gruß ⟦name#3.first⟧
+
+> Sehr geehrte Damen und Herren, anbei die Unterlagen zu ⟦street#1⟧, ⟦postal_city#1⟧. Bitte um kurze Bestätigung.
+> Freundliche Grüße
+> i. A. ⟦name#2.initial⟧
+
+### ti_24
+Kurze Notiz für mich selbst
+
+Montag: ⟦name#1⟧ wegen der Unterlagen anrufen. Dienstag: Treffen mit ⟦org#1⟧, Frau ⟦name#2.last⟧ will vorher die Zahlen sehen. Mittwoch: Kollege ⟦name#3.last⟧ ist weg, Vertretung klären. Außerdem ⟦name#1.first⟧ fragen, ob die Adresse ⟦street#1⟧ stimmt. Freitag Pause machen!
+
+### ti_25
+Hallo ⟦name#1.first⟧,
+
+danke für die schnelle Antwort! Ich habe das mit Herrn ⟦name#2.last⟧ besprochen und er ist einverstanden. Der Termin bei ⟦org#1⟧ steht, die Einladung geht an dich und ⟦name#3.first⟧. Treffpunkt ist ⟦street#1⟧, ⟦postal_city#1⟧.
+
+Bis nächste Woche
+⟦name#4.first⟧
+
+### ti_26
+[17:45] ⟦name#1.first⟧: schon gehört, ⟦name#2⟧ wechselt zu ⟦org#1⟧
+[17:46] ⟦name#3.first⟧: echt? Dachte, sie bleibt bis zum Sommer
+[17:46] ⟦name#1.first⟧: ihr Nachfolger ist wohl ⟦name#4.last⟧ aus der Buchhaltung
+[17:47] ⟦name#3.first⟧: na dann, sagen wir ⟦name#2.first⟧ Danke beim Abschiedsessen
+[17:48] ⟦name#1.first⟧: gute Idee, ich frag nach einem Termin
+
+### ti_27
+Betreff: Termin Kundengespräch
+
+Liebe ⟦name#1.first⟧, lieber ⟦name#2.first⟧,
+
+das Gespräch mit ⟦org#1⟧ findet nun am Montag um 9:30 statt. Wir treffen uns davor kurz im Café gegenüber von ⟦street#1⟧. Herr ⟦name#3.last⟧ bringt die Verträge mit.
+
+Bis dann
+⟦name#4.first⟧
+
+### ti_28
+Gesprächsprotokoll Telefon
+
+Anrufer: ⟦name#1⟧
+Firma: ⟦org#1⟧
+Thema: Rückfrage zur Rechnung
+
+Er sagt, die Rechnung sei an die falsche Adresse gegangen. Richtig sei ⟦street#1⟧, ⟦postal_city#1⟧. Kollegin ⟦name#2.last⟧ soll das ändern. Ich habe zugesagt, dass ⟦name#2.first⟧ sich meldet.
+
+Aufgenommen von ⟦name#3.initial⟧
+
+### ti_29
+Hi ⟦name#1.first⟧,
+
+bevor ich es vergesse: Der Schlüssel liegt bei ⟦name#2.first⟧. Falls du in die Wohnung ⟦street#1⟧ willst, ruf sie vorher an. Der Hausmeister, Herr ⟦name#3.last⟧, kommt am Donnerstag vorbei, er wird von ⟦org#1⟧ geschickt.
+
+Mehr weiß ich auch nicht.
+Lg ⟦name#4.first⟧
+
+### ti_30
+[11:05] ⟦name#1.first⟧: hast du kurz Zeit für einen Anruf?
+[11:06] ⟦name#2.first⟧: in 10 Minuten, ich bin noch mit ⟦name#3⟧ im Gespräch
+[11:06] ⟦name#1.first⟧: kein Stress, es geht um den Vertrag mit ⟦org#1⟧
+[11:07] ⟦name#2.first⟧: ah, ok, dann sag ich ⟦name#3.first⟧, dass es länger dauert
+[11:17] ⟦name#2.first⟧: so, jetzt bin ich frei
+
+### ti_31
+Betreff: Re: Wegbeschreibung
+
+Hallo ⟦name#1.first⟧,
+
+du findest uns in ⟦street#1⟧, ⟦postal_city#1⟧. Vom Bahnhof gehst du zehn Minuten, dann links. Frag am Empfang nach ⟦name#2⟧, sie holt dich ab. Falls niemand da ist, ruf ⟦name#3.first⟧ an.
+
+Bis morgen und schönen Abend!
+⟦name#4.first⟧
+
+### ti_32
+Notizen Übergabe Schicht
+
+Heute war ruhig. ⟦name#1.first⟧ hat die Lieferung von ⟦org#1⟧ angenommen und kontrolliert, alles in Ordnung. Frau ⟦name#2.last⟧ kommt morgen früh vorbei und holt die Unterlagen. Bitte nichts herausgeben, bevor ⟦name#3.last⟧ unterschrieben hat.
+
+Schönen Feierabend
+⟦name#1.first⟧
+
+### ti_33
+Hallo ⟦name#1.first⟧ und ⟦name#2.first⟧,
+
+hier der Plan für nächste Woche. Montag: Besuch bei ⟦org#1⟧ in ⟦postal_city#1⟧. Dienstag: Vorbereitung im Büro. Mittwoch: Termin mit Direktor ⟦name#3.last⟧. Donnerstag: Nachbesprechung. Alles Weitere schicke ich später, sobald ich die Rückmeldung habe. Bitte plant für Mittwoch genug Zeit ein, es wird sicher länger dauern.
+
+Euer ⟦name#4.first⟧
+
+### ti_34
+[19:10] ⟦name#1.first⟧: hab ich dir schon die neue Adresse von ⟦name#2.first⟧ geschickt?
+[19:11] ⟦name#3.first⟧: nein, noch nicht
+[19:11] ⟦name#1.first⟧: ⟦street#1⟧, ⟦postal_city#1⟧, zweite Tür links
+[19:12] ⟦name#3.first⟧: danke! Und wann ist der Umzug?
+[19:12] ⟦name#1.first⟧: Samstag, ⟦org#1⟧ liefert die Kartons
+
+### ti_35
+Betreff: WG: Feedback zum Angebot
+
+Hi ⟦name#1.first⟧,
+
+siehe unten, ⟦name#2⟧ von ⟦org#1⟧ hat sich gemeldet. Kurz gesagt: Preis passt, Termin nicht. Magst du ihr antworten?
+
+Danke
+⟦name#3.first⟧
+
+> Hallo ⟦name#3.first⟧, der Preis ist in Ordnung, aber vor Dezember schaffen wir es nicht. Gruß ⟦name#2⟧
+
+### ti_36
+Besprechungsnotiz
+
+Thema: Umzug des Büros nach ⟦street#1⟧, ⟦postal_city#1⟧
+
+⟦name#1.last⟧ meint, die Miete ist zu hoch. ⟦name#2.last⟧ ist dafür, weil ⟦org#1⟧ im selben Haus sitzt. ⟦name#3.first⟧ klärt bis Freitag, ob es Alternativen gibt. Entscheidung am Montag.
+
+### ti_37
+Hallo ⟦name#1.first⟧,
+
+ich bin gerade nicht am Platz. Bitte wende dich an Kollegin ⟦name#2.last⟧ oder an ⟦name#3⟧, wenn es dringend ist. Für Fragen zu ⟦org#1⟧ ist ⟦name#3.first⟧ zuständig.
+
+Ich melde mich spätestens am Dienstag, versprochen. Danke für dein Verständnis, die Woche ist leider sehr voll.
+Gruß ⟦name#4.first⟧
+
+### ti_38
+[13:20] ⟦name#1.first⟧: ⟦name#2.last⟧ hat angerufen, du sollst dich bei ihm melden
+[13:21] ⟦name#3.first⟧: worum ging's?
+[13:21] ⟦name#1.first⟧: irgendwas mit ⟦org#1⟧ und der Lieferadresse ⟦street#1⟧
+[13:22] ⟦name#3.first⟧: ah, ok, das ist wegen der Umstellung
+[13:23] ⟦name#3.first⟧: ich ruf gleich zurück
+
+### ti_39
+Betreff: Wochenende?
+
+Servus ⟦name#1.first⟧,
+
+wir fahren Samstag nach ⟦postal_city#1⟧ zu ⟦name#2⟧ und ihrer Familie. Magst du mitkommen? ⟦name#3.first⟧ und ⟦name#4.first⟧ sind auch dabei. Abfahrt wäre um 10 bei mir, ⟦street#1⟧.
+
+Sag Bescheid! Wir sind gegen Abend wieder zurück und bringen dir gern etwas mit, falls du nicht kannst.
+⟦name#5.first⟧
+
+### ti_40
+Gesprächsprotokoll Elterngespräch, informell
+
+Dabei: Mutter ⟦name#1⟧, Klassenvorstand ⟦name#2.last⟧, ich.
+
+Frau ⟦name#1.last⟧ sorgt sich wegen der Noten ihrer Tochter ⟦name#3.first⟧. ⟦name#2.last⟧ schlägt Nachhilfe vor, vielleicht über ⟦org#1⟧. Beide finden einen neuen Termin nach den Ferien.
+
+Notiert: ⟦name#4.initial⟧
+
+### ti_41
+Hi ⟦name#1.first⟧,
+
+ich hab mit ⟦org#1⟧ gesprochen, die wollen die Unterlagen bis Freitag. ⟦name#2.first⟧ hat gesagt, sie schickt sie dir heute noch. Falls nicht, frag direkt Frau ⟦name#3.last⟧.
+
+Kurz noch: Meine neue Adresse ist ⟦street#1⟧, ⟦postal_city#1⟧.
+
+Danke!
+⟦name#4.first⟧
+
+### ti_42
+[15:30] ⟦name#1.first⟧: schaust du dir den Entwurf von ⟦name#2⟧ an?
+[15:31] ⟦name#3.first⟧: hab ich schon, ist ok, aber Seite 3 braucht Überarbeitung
+[15:31] ⟦name#1.first⟧: sag das bitte ⟦name#2.first⟧ direkt
+[15:32] ⟦name#3.first⟧: mach ich, schick ihr gleich eine Mail
+[15:33] ⟦name#1.first⟧: super, ⟦org#1⟧ will es bis Montag
+
+### ti_43
+Notiz vom Rückruf
+
+⟦name#1.first⟧ von ⟦org#1⟧ hat zurückgerufen. Es geht um die Lieferung an ⟦street#1⟧. Er sagt, sein Vorgesetzter Herr ⟦name#2.last⟧ muss noch zustimmen. Wir warten bis Mittwoch. Danach rufe ich bei ⟦name#2.initial⟧ direkt an und frage nach, woran es hängt. Ergebnis kommt hier in die Notiz.
+
+### ti_44
+Hallo ⟦name#1.first⟧,
+
+habe die Mail an ⟦name#2⟧ weitergeleitet, sie kümmert sich. Falls ⟦org#1⟧ nochmal nachfragt, bitte sofort an Kollege ⟦name#3.last⟧ geben. Er sitzt in ⟦postal_city#1⟧, aber ist telefonisch gut erreichbar.
+
+Schönen Tag noch und danke, dass du das so schnell übernimmst. Wir sprechen am Freitag kurz darüber.
+⟦name#4.first⟧
+
+### ti_45
+Betreff: Re: Termin Übergabe Schlüssel
+
+> Am Freitag um 16 Uhr bei ⟦street#1⟧?
+
+Ja, passt. ⟦name#1.first⟧ bringt den Zweitschlüssel mit. Herr ⟦name#2.last⟧ von ⟦org#1⟧ will beim Termin dabei sein, er prüft den Zustand der Wohnung. Wenn ihr noch etwas braucht, schreibt mir kurz.
+
+Grüße
+⟦name#3.first⟧
+
+### ti_46
+[09:40] ⟦name#1.first⟧: ich schicke dir gleich die Daten von ⟦name#2⟧
+[09:41] ⟦name#3.first⟧: gerne. Brauchen wir auch die von ⟦name#4.last⟧?
+[09:41] ⟦name#1.first⟧: nein, die hat ⟦org#1⟧ schon
+[09:42] ⟦name#3.first⟧: gut, dann reicht ⟦street#1⟧, ⟦postal_city#1⟧ als Adresse
+[09:43] ⟦name#1.first⟧: genau, danke dir
+
+### ti_47
+Kurzprotokoll Stammtisch
+
+Dabei: ⟦name#1.first⟧, ⟦name#2.first⟧, ⟦name#3⟧, Obmann ⟦name#4.last⟧
+
+Der ⟦org#1⟧ trifft sich ab sofort im Gasthaus ⟦street#1⟧. ⟦name#3.last⟧ übernimmt die Kasse. ⟦name#2.first⟧ kümmert sich um die Einladungen. Nächster Termin Anfang Dezember, dann gibt es auch wieder Kuchen. Wer ein Thema für die Runde hat, schreibt es vorher in die Gruppe.
+
+### ti_48
+Hallo ⟦name#1.first⟧,
+
+hier noch die Übergabe zu den offenen Punkten:
+
+- Mail an ⟦name#2.last⟧ schreiben, Frist bei ⟦org#1⟧ läuft Freitag ab
+- Rechnung von ⟦name#3⟧ prüfen
+- Paket zu ⟦street#1⟧, ⟦postal_city#1⟧ schicken
+
+Wenn du Fragen hast, ruf mich an.
+Liebe Grüße
+⟦name#4.first⟧
+
+### ti_49
+Betreff: Spontan Kaffee?
+
+Hi ⟦name#1.first⟧,
+
+hast du morgen Zeit für einen Kaffee? ⟦name#2.first⟧ kommt auch, und vielleicht ⟦name#3⟧ von ⟦org#1⟧. Wir wären gegen 15 Uhr in der Nähe von ⟦street#1⟧, ⟦postal_city#1⟧.
+
+Gib kurz Bescheid.
+Bis dann
+⟦name#4.first⟧
+
+### ti_50
+[18:00] ⟦name#1.first⟧: Übergabe ist erledigt, alles bei ⟦name#2.last⟧ gelandet
+[18:01] ⟦name#3.first⟧: super, danke. Hat ⟦org#1⟧ auch bestätigt?
+[18:01] ⟦name#1.first⟧: ja, Mail kam vorhin von ⟦name#4⟧
+[18:02] ⟦name#3.first⟧: prima, dann schick ich die Unterlagen morgen an ⟦street#1⟧
+[18:03] ⟦name#1.first⟧: schönen Abend!

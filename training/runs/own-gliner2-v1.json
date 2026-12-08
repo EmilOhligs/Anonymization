@@ -1,0 +1,26 @@
+{
+  "run": "own-gliner2-v1",
+  "started": "2026-11-05 13:10",
+  "base": "models/fastino-gliner2-multi-v1 (Revision ce747d79a8e362d3dee0b0b26d1201f7f1a8615a)",
+  "generator": "python scripts/generate_training.py training/templates scripts/training_values.json datasets/train_gen.json --variants 10 --seed 0",
+  "training": "python scripts/train_gliner.py models/fastino-gliner2-multi-v1 datasets/train_gen.json models/own-gliner2-v1 --epochs 3 --batch-size 8 --seed 0 --eval-share 0.1",
+  "git_head": "9503a476ee5bfe907c6115d351c05bf28bbf90f9",
+  "working_tree_dirty": true,
+  "device": "cpu (Sandbox, no MPS)",
+  "python": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "sha256": {
+    "datasets/train_gen.json": "3ce5c85d3441c403cfb51ee88c46fed37af8995534c5f85666b19eeef8071cff",
+    "datasets/train_gen.jsonl": "f01a83aecb95a6b7cb1ab6a61f55a9f308e56ee55968b8765964b146c1e2f3ec",
+    "scripts/training_values.json": "427ef8c3cebc97f24347597d2a068d4e8045a019a2489d0ec779c9886e5c49c5",
+    "scripts/generate_training.py": "39c3cf9b32572f5506613e9914870502895b37dc30fa604c5281b08aca61636d",
+    "scripts/to_training.py": "a9c9630d61cddbefa545f0536e57ff640f186491f34f8a3f6f100cdf1b5f14b2",
+    "scripts/train_gliner.py": "c92f772508e663e1ed5bb34109455799bce09b1dc6e128670bbdda8455a2d7ea",
+    "scripts/training_guard.py": "394b6610f76241a031f716822859f4981c8562e38e72043c7533d7c5234372c6",
+    "scripts/build_testset.py": "1b665146bcdd1b721831e26563fef24e4a0c0fd8656dc49427a01c6dfb17259c",
+    "training/templates/alltag.txt": "16a7005405e6099f9d1208459642d1bc11b9b36631c31b24bdac07fe3c1bd7a7",
+    "training/templates/behoerden.txt": "a0e5b67e919c6fa9b80fe2018f9b02f8c661e32b2ff9ffe0528111f8979e00ed",
+    "training/templates/geschaeft.txt": "eb9c69b8e39b8b0f1504852937fee40da186b27b393a8d64b0598ac1d870cad4",
+    "training/templates/informell.txt": "d2505f6790bc3fff2b1b9c3db489d4fc19fa0c7c18086f306c9ea3a5d965f202"
+  }
+}

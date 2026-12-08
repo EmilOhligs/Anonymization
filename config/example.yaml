@@ -1,0 +1,17 @@
+# Example configuration (placeholders only, no real values).
+# Put your own values in config/local.yaml (gitignored).
+# API keys never go into this file; keep them in config/local.yaml or the macOS keychain.
+
+folders:
+  documents: "~/placeholder-bridge/documents"  # watched folder with the source documents
+  data: "data/"                                # knowledge store and local data
+  logs: "logs/"                                # local approval log (no content)
+
+local_model:
+  name: "PLACEHOLDER-MODEL-NAME"               # not chosen yet
+  runtime: "ollama"                            # ollama or mlx
+
+gateway:                                       # only for the optional API path, unused by default
+  allowlist:                                   # only these targets are allowed
+    - "api.example-eu.invalid"
+  monthly_cost_limit_eur: 0                    # placeholder: monthly API spending cap

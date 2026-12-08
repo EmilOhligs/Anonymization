@@ -1,0 +1,33 @@
+{
+  "run": "own-gliner2-v2",
+  "started": "2026-11-05 16:24",
+  "base": "models/fastino-gliner2-multi-v1 (Revision ce747d79a8e362d3dee0b0b26d1201f7f1a8615a)",
+  "generator": "python scripts/generate_training.py training/templates scripts/training_values.json datasets/train_gen_v2.json --variants 10 --seed 0",
+  "training": "python scripts/train_gliner.py models/fastino-gliner2-multi-v1 datasets/train_gen_v2.json models/own-gliner2-v2 --epochs 2 --batch-size 8 --seed 0 --eval-share 0.1",
+  "changes_from_v1": [
+    "first and last name as one slot",
+    "descriptive word before organizations removed",
+    "26 templates without personal data (ohne_angaben.txt)",
+    "12 invented acronyms as organizations",
+    "2 instead of 3 epochs"
+  ],
+  "git_head": "5e035df535bc88501ba46e73b5a00ef4e29eeef5",
+  "working_tree_dirty": true,
+  "device": "cpu (Sandbox, no MPS)",
+  "python": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "sha256": {
+    "datasets/train_gen_v2.json": "a7d9914e4be84c59a4911ff1639a0381cdd1e0929411f93eaee2cfe7dee77c82",
+    "scripts/training_values.json": "261b6c7681bb780e819c8300495dc381928b72cfd044c33c5dd9835bcdac01e6",
+    "scripts/generate_training.py": "39c3cf9b32572f5506613e9914870502895b37dc30fa604c5281b08aca61636d",
+    "scripts/to_training.py": "a9c9630d61cddbefa545f0536e57ff640f186491f34f8a3f6f100cdf1b5f14b2",
+    "scripts/train_gliner.py": "c92f772508e663e1ed5bb34109455799bce09b1dc6e128670bbdda8455a2d7ea",
+    "scripts/training_guard.py": "394b6610f76241a031f716822859f4981c8562e38e72043c7533d7c5234372c6",
+    "scripts/build_testset.py": "1b665146bcdd1b721831e26563fef24e4a0c0fd8656dc49427a01c6dfb17259c",
+    "training/templates/alltag.txt": "090b553a7f8bb94792c0a75166b7ee9aeb4b199971329b20e7e2e899545f26ca",
+    "training/templates/behoerden.txt": "49bfe652cd3175e08fa900ebdf5a644289a55d0c6ba812334cd7f9e26261208f",
+    "training/templates/geschaeft.txt": "d617a755aa6d656323d59e5792364e710f2826fcdd6cffe33fe8cc15ede3ff85",
+    "training/templates/informell.txt": "e138c2fe3c8842d0f7ad7fdc2914255bb5b34cf5f4bb854d75847a28fa8698a8",
+    "training/templates/ohne_angaben.txt": "a4ef7b61cf2f1d5c4ce32c6fca016cf0f92e1516e92d111268daeafcd0f731e6"
+  }
+}

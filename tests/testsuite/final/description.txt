@@ -1,0 +1,1 @@
+Final test set: invented documents written independently of everything else. Sealed: open, measure and look at errors only once, for the final measurement (phase E in 0010). Never tune, build rules or train on it. Built from tests/testsuite/final/ with scripts/build_testset.py.

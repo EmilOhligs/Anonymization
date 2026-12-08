@@ -1,0 +1,13 @@
+Von: lena.beispiel@test.invalid
+An: personal@musterfirma.invalid
+Betreff: Unterlagen Anmeldung
+
+Hallo Frau Muster,
+
+anbei meine Daten für die Anmeldung zum 1. November 2026:
+Sozialversicherungsnummer: 7329051163
+Konto: AT59 2011 1000 0012 3456
+Mobil: +43 699 11223344
+
+Danke!
+Lena Beispiel

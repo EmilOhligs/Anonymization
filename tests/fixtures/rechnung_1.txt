@@ -1,0 +1,14 @@
+RECHNUNG RE-2026-0042
+
+Musterfirma GmbH, Hauptplatz 1, 4020 Linz
+Rechnungsdatum: 02.10.2026
+Leistungszeitraum: September 2026
+
+Pos. 1  Beratung, 6 Stunden à 95,00 EUR      570,00 EUR
+Pos. 2  Fahrtkosten                           42,50 EUR
+Summe netto                                  612,50 EUR
+USt. 20 %                                    122,50 EUR
+Gesamtbetrag                                 735,00 EUR
+
+Zahlbar bis 16.10.2026 auf AT31 1200 0000 1234 5678.
+Fragen zur Rechnung: buchhaltung@musterfirma.invalid

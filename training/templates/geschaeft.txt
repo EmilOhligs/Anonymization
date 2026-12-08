@@ -1,0 +1,650 @@
+### tg_rechnung_01
+⟦org#1⟧
+Abteilung Buchhaltung
+⟦street#1⟧
+⟦postal_city#1⟧
+
+Rechnung Nr. 2026-0417
+Rechnungsempfänger: Herr ⟦name#2⟧
+
+Sehr geehrter Herr ⟦name#2.last⟧,
+
+für die Wartung Ihrer Heizungsanlage erlauben wir uns, 385,00 Euro zu verrechnen. Bitte überweisen Sie den Betrag innerhalb von 14 Tagen auf das Konto AT61 1904 3002 3457 3201.
+
+Mit freundlichen Grüßen
+i. A. ⟦name#3.initial⟧
+### tg_angebot_01
+Angebot 118/26
+
+⟦org#1⟧
+Vertrieb Innenausbau
+⟦street#1⟧, ⟦postal_city#1⟧
+
+Sehr geehrte Frau Dr. ⟦name#2⟧,
+
+vielen Dank für Ihre Anfrage. Gerne bieten wir Ihnen die Sanierung des Badezimmers in der ⟦street#2⟧ zum Pauschalpreis von 8.450 Euro an. Das Angebot gilt bis 30. November. Bei Rückfragen erreichen Sie Herrn ⟦name#3.last⟧ unter 0664 5550123.
+
+Freundliche Grüße
+⟦name#3⟧
+### tg_mahnung_01
+Zahlungserinnerung
+
+An
+Frau ⟦name#1⟧
+⟦street#1⟧
+⟦postal_city#1⟧
+
+Sehr geehrte Frau ⟦name#1.last⟧,
+
+leider konnten wir zu unserer Rechnung vom 3. September keinen Zahlungseingang feststellen. Wir bitten Sie, den offenen Betrag von 212,40 Euro bis zum 20. Oktober an ⟦org#1⟧ zu überweisen.
+
+Hochachtungsvoll
+Buchhaltung
+⟦name#2.initial⟧
+### tg_mahnung_02
+Letzte Mahnung vor Inkasso
+
+⟦org#1⟧
+Abteilung Forderungsmanagement
+Postfach 77, ⟦postal_city#1⟧
+
+Betreff: Kundin ⟦name#2⟧
+
+Sehr geehrte Frau ⟦name#2.last⟧,
+
+trotz zweier Erinnerungen ist die Forderung über 640,00 Euro noch offen. Zahlen Sie bitte bis Freitag, sonst übergeben wir die Angelegenheit an die ⟦org#2⟧.
+
+Ihr Sachbearbeiter
+⟦name#3⟧
+### tg_vertrag_01
+Dienstleistungsvertrag
+
+zwischen
+
+⟦org#1⟧, ⟦street#1⟧, ⟦postal_city#1⟧
+(im Folgenden „Auftragnehmer“)
+
+und
+
+⟦org#2⟧, ⟦street#2⟧, ⟦postal_city#2⟧
+(im Folgenden „Auftraggeber“)
+
+vertreten durch Geschäftsführer ⟦name#3⟧.
+
+Der Auftragnehmer verpflichtet sich zur monatlichen Reinigung der Büroräume. Ansprechperson beim Auftragnehmer ist Frau ⟦name#4.last⟧.
+Die Vertragsdauer beträgt zwölf Monate und verlängert sich automatisch, wenn nicht drei Monate vor Ablauf gekündigt wird.
+### tg_kuendigung_01
+⟦name#1⟧
+⟦street#1⟧
+⟦postal_city#1⟧
+
+⟦org#1⟧
+Kundenservice, Abteilung Verträge
+⟦postal_city#2⟧
+
+Kündigung meines Vertrags
+
+Sehr geehrte Damen und Herren,
+
+hiermit kündige ich meinen Vertrag mit der Kundennummer 40817 fristgerecht zum nächstmöglichen Termin. Bitte bestätigen Sie mir die Kündigung schriftlich.
+
+Mit freundlichen Grüßen
+⟦name#1⟧
+### tg_kuendigung_02
+Einschreiben
+
+Sehr geehrter Herr ⟦name#1.last⟧,
+
+wir kündigen den Mietvertrag über das Büro in der ⟦street#1⟧ zum 31. März. Die Schlüsselübergabe erfolgt mit Vereinsobfrau ⟦name#2.last⟧ von ⟦org#1⟧.
+
+Bitte teilen Sie uns mit, ob Sie die Rückzahlung der Kaution auf das bekannte Konto wünschen.
+
+Beste Grüße
+⟦name#3⟧
+Geschäftsleitung ⟦org#2⟧
+### tg_lieferschein_01
+Lieferschein 5521
+
+Lieferant: ⟦org#1⟧
+Versand, Halle 3
+⟦street#1⟧, ⟦postal_city#1⟧
+
+Lieferadresse:
+⟦org#2⟧
+Wareneingang
+⟦street#2⟧
+⟦postal_city#2⟧
+
+Übernommen von: ⟦name#3.initial⟧
+Fahrer: Herr ⟦name#4.last⟧
+
+12 Paletten Bürokopierpapier, Seite 1 von 1
+Bitte prüfen Sie die Ware bei Übernahme auf Vollständigkeit und Transportschäden und vermerken Sie Mängel direkt auf diesem Lieferschein.
+### tg_brief_01
+⟦org#1⟧ · ⟦street#1⟧ · ⟦postal_city#1⟧
+
+⟦name#2⟧
+⟦street#2⟧
+⟦postal_city#2⟧
+
+Wien, 12. Oktober 2026
+
+Betreff: Ihr Termin am Donnerstag
+
+Liebe Frau ⟦name#2.last⟧,
+
+wir bestätigen Ihren Termin mit Kollegin ⟦name#3.last⟧. Bitte bringen Sie die Unterlagen mit.
+
+Liebe Grüße
+⟦name#3.first⟧
+Falls Sie den Termin nicht wahrnehmen können, sagen Sie bitte spätestens zwei Werktage vorher ab, damit wir die Zeit neu vergeben können.
+### tg_brief_02
+Absender:
+⟦org#1⟧
+Abteilung Einkauf
+⟦street#1⟧
+⟦postal_city#1⟧
+
+Empfänger:
+Herr Prof. ⟦name#2⟧
+⟦org#2⟧
+Institut für Chemie
+⟦postal_city#2⟧
+
+Sehr geehrter Herr Professor ⟦name#2.last⟧,
+
+wir danken für Ihre Bestellung und liefern die Geräte bis Ende des Monats. Ihr Ansprechpartner bleibt ⟦name#3⟧.
+
+Mit besten Empfehlungen
+⟦name#3.initial⟧
+### tg_handwerker_01
+Servicebericht
+
+Kunde: ⟦name#1⟧, ⟦street#1⟧, ⟦postal_city#1⟧
+Monteur: ⟦name#2.initial⟧
+Auftraggeber: ⟦org#1⟧
+
+Heute wurde die Wasserleitung im Keller repariert. Herr ⟦name#1.last⟧ war bei der Abnahme anwesend und hat unterschrieben. Material: 2 Meter Kupferrohr, 3 Dichtungen. Arbeitszeit 2,5 Stunden.
+
+Für Rückfragen: Meister ⟦name#3.last⟧, Tel. 0316 555 0199
+### tg_handwerker_02
+Hallo Frau ⟦name#1.last⟧,
+
+der Dachdecker kommt am Montag um 8 Uhr zu Ihnen in die ⟦street#1⟧. Die Firma ⟦org#1⟧ hat das Gerüst schon bestellt. Falls niemand zu Hause ist, geben Sie den Schlüssel bei Ihrer Nachbarin Frau ⟦name#2⟧ ab.
+
+Viele Grüße
+⟦name#3.first⟧ von ⟦org#2⟧
+### tg_steuer_01
+⟦org#1⟧
+Beratung und Wirtschaftsprüfung
+⟦street#1⟧
+⟦postal_city#1⟧
+
+Mandant: ⟦name#2⟧
+
+Sehr geehrter Herr ⟦name#2.last⟧,
+
+anbei erhalten Sie Ihre Einkommensteuererklärung für 2025 zur Unterschrift. Die Erstattung beträgt voraussichtlich 1.240 Euro. Bitte senden Sie uns die Belege bis Mitte Dezember.
+
+Mit freundlichen Grüßen
+Beraterin ⟦name#3.last⟧
+### tg_steuer_02
+Betreff: Unterlagen für die Buchhaltung
+
+Liebe Frau ⟦name#1.last⟧,
+
+für den Jahresabschluss von ⟦org#1⟧ fehlen uns noch drei Kontoauszüge und die Fahrtenbücher. Herr ⟦name#2⟧ aus Ihrem Büro hat sie zugesagt.
+
+Schicken Sie alles bitte an ⟦name#3.initial⟧, ⟦org#2⟧, ⟦street#1⟧, ⟦postal_city#1⟧.
+
+Danke und lg
+⟦name#3.first⟧
+### tg_verein_01
+Exposé
+
+Objekt: 3-Zimmer-Wohnung, 78 m², ⟦street#1⟧, ⟦postal_city#1⟧
+Kaufpreis: 349.000 Euro
+
+Ihr Ansprechpartner bei ⟦org#1⟧:
+Kassier ⟦name#2⟧
+Tel. 0699 1234 5678
+
+Besichtigungstermine vereinbart Frau ⟦name#3.last⟧ aus dem Sekretariat. Die Wohnung wird derzeit von Herrn ⟦name#4.last⟧ bewohnt und ist ab Januar frei.
+### tg_verein_02
+Sehr geehrte Frau ⟦name#1.last⟧,
+
+danke für Ihr Interesse an dem Reihenhaus in der ⟦street#1⟧. Leider ist es bereits reserviert. Unsere Kassierin Frau Mag. ⟦name#2⟧ hat aber ein ähnliches Objekt in ⟦postal_city#1⟧ für Sie gefunden.
+
+Gerne rufe ich Sie an.
+
+Herzlich
+⟦name#3⟧
+⟦org#1⟧
+Mitgliederabteilung
+### tg_gemeindeverwaltung_01
+⟦org#1⟧
+⟦street#1⟧, ⟦postal_city#1⟧
+
+An alle Mieterinnen und Mieter der ⟦street#2⟧
+
+Betreff: Wasserabsperrung
+
+Am Mittwoch wird das Wasser von 9 bis 13 Uhr abgestellt. Bitte wenden Sie sich bei Fragen an Verwalter ⟦name#3.last⟧. Hausbesorger ⟦name#4⟧ hält die Stiege sauber.
+
+Freundliche Grüße
+⟦name#3⟧
+### tg_gemeindeverwaltung_02
+Betriebskostenabrechnung 2025
+
+Mieter: ⟦name#1⟧
+Objekt: ⟦street#1⟧, ⟦postal_city#1⟧
+Eigentümerin: ⟦name#2⟧
+
+Sehr geehrter Herr ⟦name#1.last⟧,
+
+Ihre Nachzahlung beträgt 183,60 Euro. Die ⟦org#1⟧ bittet um Überweisung bis 15. Dezember. Einsicht in die Belege gewährt Frau ⟦name#3.initial⟧ nach Vereinbarung.
+Das Guthaben aus der Heizkostenabrechnung wird mit der nächsten Vorschreibung verrechnet. Einwände sind innerhalb von vier Wochen schriftlich zu melden.
+### tg_rechnung_02
+RECHNUNG
+
+⟦org#1⟧
+⟦street#1⟧
+⟦postal_city#1⟧
+
+Kundin: ⟦name#2⟧
+Lieferanschrift: ⟦street#2⟧, ⟦postal_city#2⟧
+
+Pos. 1: Beratung, 4 Stunden
+Pos. 2: Fahrtkosten
+Summe: 760,00 Euro
+
+Zahlbar innerhalb von 10 Tagen.
+
+Ihre Ansprechpartnerin ist Frau ⟦name#3.last⟧.
+Bei Zahlung nach Fälligkeit verrechnen wir Verzugszinsen. Alle Preise verstehen sich inklusive Umsatzsteuer. Vielen Dank für Ihren Auftrag.
+### tg_rechnung_03
+Hallo ⟦name#1.first⟧,
+
+die Rechnung für den Umzug hängt an. Ich habe ⟦org#1⟧ gebeten, sie direkt auf ⟦name#2⟧ auszustellen, wie besprochen. Wenn Herr ⟦name#2.last⟧ nicht zahlt, melde dich bitte.
+
+Danke dir!
+Gruß
+⟦name#3.first⟧
+Ich schicke dir zur Sicherheit auch noch den Kostenvoranschlag mit, damit du die Summe vergleichen kannst. Die Zahlungsfrist endet in zehn Tagen.
+### tg_angebot_02
+⟦org#1⟧
+Abteilung Gartenbau
+⟦postal_city#1⟧
+
+Kostenvoranschlag für Herrn ⟦name#2⟧
+
+Anlage eines Gartenteichs in ⟦street#2⟧:
+- Aushub und Folie: 1.900 Euro
+- Pflanzen: 420 Euro
+
+Sehr geehrter Herr ⟦name#2.last⟧, dieses Angebot gilt vier Wochen. Bei Zusage kommt Gärtnermeister ⟦name#3.last⟧ mit seinem Team.
+
+Mit freundlichen Grüßen
+⟦name#4.initial⟧
+### tg_vertrag_02
+Mietvertrag für Gewerberäume
+
+Vermieter: ⟦org#1⟧, vertreten durch Herrn ⟦name#1⟧
+Mieter: ⟦name#2⟧, wohnhaft in ⟦street#1⟧, ⟦postal_city#1⟧
+
+Das Mietobjekt befindet sich in der ⟦street#2⟧. Die monatliche Miete beträgt 1.150 Euro. Mietbeginn ist der 1. Februar.
+
+Wien, am 4. November 2026
+
+____________________
+⟦name#1.initial⟧
+
+____________________
+⟦name#2.initial⟧
+### tg_vertrag_03
+Kaufvertrag
+
+Verkäufer: ⟦name#1⟧, ⟦street#1⟧, ⟦postal_city#1⟧
+Käufer: ⟦org#1⟧
+Abteilung Fuhrpark, ⟦street#2⟧, ⟦postal_city#2⟧
+
+Verkauft wird ein Transporter. Der Kaufpreis von 14.500 Euro ist bei Übergabe fällig. Herr ⟦name#1.last⟧ bestätigt, dass das Fahrzeug frei von Rechten Dritter ist. Für den Käufer unterschreibt Prokurist ⟦name#2.last⟧.
+### tg_kuendigung_03
+Betreff: Kündigung Abo
+
+Sehr geehrte Damen und Herren von ⟦org#1⟧,
+
+ich, ⟦name#1⟧, wohnhaft ⟦street#1⟧ in ⟦postal_city#1⟧, kündige mein Zeitungsabo zum Jahresende. Meine Mutter ⟦name#2⟧ liest Ihre Zeitung ebenfalls und kündigt separat.
+
+Freundlicher Gruß
+⟦name#1.last⟧
+Bitte bestätigen Sie mir den Eingang dieser Kündigung kurz per E-Mail an abo.kuendigung@example.com und stellen Sie die Abbuchungen rechtzeitig ein.
+### tg_lieferschein_02
+LIEFERSCHEIN
+
+Von: ⟦org#1⟧
+Lager Nord
+
+An: ⟦org#2⟧
+z. H. Frau ⟦name#1⟧
+⟦street#1⟧
+⟦postal_city#1⟧
+
+Inhalt: 4 Kartons Ersatzteile
+Gewicht: 61 kg
+Übernahme bestätigt: ⟦name#2.initial⟧
+Zustellung durch Fahrer ⟦name#3.last⟧
+Die Sendung wurde ordnungsgemäß verpackt und gesichert. Reklamationen bitte innerhalb von drei Werktagen schriftlich an unser Lager melden.
+### tg_brief_03
+⟦name#1⟧
+Geschäftsführerin
+⟦org#1⟧
+⟦street#1⟧
+⟦postal_city#1⟧
+
+Sehr geehrter Herr Kollege ⟦name#2.last⟧,
+
+ich schreibe Ihnen im Auftrag von ⟦org#2⟧ wegen der Verlängerung unserer Zusammenarbeit. Frau ⟦name#1.last⟧ wird Ihnen nächste Woche den Entwurf schicken.
+
+Mit besten Grüßen
+⟦name#3.initial⟧
+Wir hoffen, dass wir die Verhandlungen noch vor Jahresende abschließen können, und schlagen dafür einen Termin in der ersten Dezemberwoche vor.
+### tg_brief_04
+Betreff: Beschwerde Lieferung
+
+Sehr geehrte Frau ⟦name#1.last⟧,
+
+am 8. Oktober habe ich bei ⟦org#1⟧ ein Sofa bestellt. Geliefert wurde ein falsches Modell. Der Fahrer, ein Herr ⟦name#2.last⟧, konnte mir nicht helfen.
+
+Bitte rufen Sie mich zurück.
+
+Freundliche Grüße
+⟦name#3⟧
+⟦street#1⟧
+⟦postal_city#1⟧
+### tg_handwerker_03
+Auftragsbestätigung
+
+⟦org#1⟧
+Elektro und Haustechnik
+⟦street#1⟧, ⟦postal_city#1⟧
+
+Auftraggeberin: Frau ⟦name#2⟧
+Baustelle: ⟦street#2⟧
+
+Wir installieren drei neue Steckdosen und eine Unterverteilung. Beginn ist der 17. November. Bauleiter ist Herr ⟦name#3⟧, vertreten durch ⟦name#4.last⟧.
+
+Servus aus der Werkstatt
+⟦name#3.first⟧
+Die Kosten verstehen sich inklusive Anfahrt und Material. Änderungen am Umfang besprechen wir vorab telefonisch, damit es keine Überraschungen gibt.
+### tg_handwerker_04
+Kollegin ⟦name#1.last⟧ von ⟦org#1⟧ hat die Heizung in der ⟦street#1⟧ geprüft. Der Boiler muss getauscht werden. Kosten: ca. 2.300 Euro.
+
+Der Eigentümer, Herr ⟦name#2⟧, wurde informiert. Er will vorher mit seiner Frau ⟦name#3⟧ sprechen und meldet sich bis Freitag.
+
+Schöne Grüße
+⟦name#4.first⟧
+### tg_steuer_03
+⟦org#1⟧
+Abteilung Lohnverrechnung
+⟦street#1⟧
+⟦postal_city#1⟧
+
+Honorarnote Nr. 77
+
+Mandantin: ⟦name#1⟧ (Inhaberin ⟦org#2⟧)
+
+Leistungen: Lohnverrechnung für drei Mitarbeiter, Jahresabschluss.
+Honorar: 1.680,00 Euro.
+
+Mit freundlichen Grüßen
+Mag. ⟦name#2⟧
+Berater
+Die Honorarnote ist binnen 14 Tagen ohne Abzug zahlbar. Die zugrunde liegenden Leistungsnachweise stellen wir auf Wunsch gerne zur Verfügung.
+### tg_steuer_04
+Lieber Herr ⟦name#1.last⟧,
+
+danke für die Unterlagen. Die Frist beim ⟦org#1⟧ läuft Ende des Monats, ich reiche die Erklärung rechtzeitig ein. Ihr Bruder ⟦name#2⟧ hat die Belege für das Haus in ⟦street#1⟧ auch schon geschickt.
+
+Bis bald
+⟦name#3.first⟧
+Sollte das Finanzamt noch Rückfragen stellen, melde ich mich sofort bei Ihnen und kläre alles direkt.
+### tg_verein_03
+Mitgliedsvertrag
+
+Auftraggeber: ⟦name#1⟧, ⟦street#1⟧, ⟦postal_city#1⟧
+Kassier: ⟦org#1⟧, Geschäftsstelle ⟦postal_city#2⟧
+
+Der Kassier soll die Wohnung in der ⟦street#2⟧ vermitteln. Die Provision beträgt drei Monatsmieten. Zuständig ist Herr ⟦name#2.last⟧; bei Abwesenheit vertritt ihn Frau ⟦name#3.last⟧.
+
+____________________
+⟦name#1.initial⟧
+Der Alleinvermittlungsauftrag gilt für sechs Monate und kann danach von beiden Seiten mit einer Frist von einem Monat beendet werden.
+### tg_verein_04
+Betreff: Besichtigung Samstag
+
+Hallo Herr ⟦name#1.last⟧,
+
+die Besichtigung der Villa in ⟦street#1⟧ ist am Samstag um 11 Uhr. Treffpunkt vor dem Tor. Der Eigentümer ⟦name#2⟧ ist selbst dabei.
+
+Bringen Sie bitte einen Ausweis mit.
+
+LG
+⟦name#3.first⟧
+⟦org#1⟧
+Parkplätze finden Sie direkt an der Straße. Wenn es regnet, findet die Besichtigung trotzdem statt, denn das Haus ist komplett begehbar.
+### tg_gemeindeverwaltung_03
+⟦org#1⟧
+Abteilung Mietverwaltung
+⟦street#1⟧
+⟦postal_city#1⟧
+
+Sehr geehrte Frau ⟦name#1.last⟧,
+
+wir bestätigen den Eingang Ihrer Schadensmeldung (Wasserfleck im Schlafzimmer, Wohnung Top 5). Installateur ⟦name#2⟧ schaut sich das am Dienstag an.
+
+Mit freundlichen Grüßen
+Vereinsobmann ⟦name#3.last⟧
+Bitte sorgen Sie dafür, dass die Wohnung zugänglich ist, und räumen Sie den Bereich unter dem Fenster frei, damit gearbeitet werden kann.
+### tg_gemeindeverwaltung_04
+Protokoll der Eigentümerversammlung
+
+Ort: ⟦street#1⟧, ⟦postal_city#1⟧
+Vorsitz: ⟦name#1⟧ für ⟦org#1⟧
+
+Anwesend: Frau ⟦name#2.last⟧, Herr ⟦name#3.last⟧ und Frau ⟦name#4⟧.
+
+Beschlossen wurde die Erneuerung des Dachs für 48.000 Euro. Schriftführerin ⟦name#4.initial⟧.
+Die nächste Versammlung findet im Frühjahr statt. Die Einladung samt Tagesordnung erhalten alle Eigentümer vierzehn Tage vorher per Post.
+### tg_rechnung_04
+⟦org#1⟧
+Rechnungswesen
+⟦street#1⟧
+⟦postal_city#1⟧
+
+an ⟦org#2⟧
+Zentraleinkauf
+⟦postal_city#2⟧
+
+Betreff: Rechnung 889
+
+Sehr geehrter Herr ⟦name#1⟧,
+
+siehe Anlage. Rückfragen bitte an Frau ⟦name#2.last⟧ oder an mich.
+
+Freundliche Grüße
+⟦name#3⟧
+Die Zahlungsbedingungen entnehmen Sie bitte unseren Allgemeinen Geschäftsbedingungen. Bei Fragen zur Lieferung steht Ihnen unser Kundendienst jederzeit zur Verfügung.
+### tg_rechnung_05
+Gutschrift zu Rechnung 2026-115
+
+Empfänger: Frau ⟦name#1⟧
+⟦street#1⟧
+⟦postal_city#1⟧
+
+Wegen der Rücksendung schreiben wir Ihnen 59,90 Euro gut. Der Betrag geht bis Monatsende an das Konto bei der Bank zurück.
+
+Ihr Team von ⟦org#1⟧
+i. V. ⟦name#2.initial⟧
+Falls Sie stattdessen einen Gutschein bevorzugen, geben Sie uns kurz Bescheid. Wir stellen ihn dann sofort aus.
+### tg_mahnung_03
+Hallo Herr ⟦name#1.last⟧,
+
+nur eine kleine Erinnerung: Die Rechnung von ⟦org#1⟧ über 98 Euro ist noch offen. Vielleicht ist sie untergegangen. Frau ⟦name#2⟧ aus der Buchhaltung hat sie Ihnen am 5. Oktober gesendet.
+
+Danke und schöne Woche
+⟦name#3⟧
+Sollte sich das mit deiner Überweisung gerade überschnitten haben, betrachte diese Nachricht bitte einfach als gegenstandslos.
+### tg_mahnung_04
+2. Mahnung
+
+⟦name#1⟧
+⟦street#1⟧, ⟦postal_city#1⟧
+
+Sehr geehrter Herr ⟦name#1.last⟧,
+
+wir haben Sie am 1. September erinnert. Die Forderung von ⟦org#1⟧ (Abteilung Debitoren) beträgt jetzt 330 Euro inklusive Mahnspesen. Zahlen Sie bitte sofort.
+
+Mit freundlichen Grüßen
+Frau ⟦name#2.last⟧
+Andernfalls müssen wir weitere Schritte einleiten, die für Sie zusätzliche Kosten verursachen würden.
+### tg_angebot_03
+Betreff: Angebot Cateringservice
+
+Sehr geehrte Frau Direktorin ⟦name#1.last⟧,
+
+für die Jubiläumsfeier von ⟦org#1⟧ am 12. Dezember bieten wir ein Buffet für 80 Personen an. Preis pro Person: 38 Euro.
+
+Die Planung übernimmt Küchenchef ⟦name#2⟧. Rückmeldung an ⟦name#3.initial⟧.
+
+Herzliche Grüße
+⟦org#2⟧
+Eventabteilung
+### tg_angebot_04
+⟦org#1⟧ · ⟦street#1⟧ · ⟦postal_city#1⟧
+
+Angebot für ⟦name#2⟧
+
+Sehr geehrter Herr ⟦name#2.last⟧,
+
+wie telefonisch besprochen, senden wir Ihnen unser Angebot für die Büromöbel. Frau ⟦name#3⟧ aus Ihrem Haus soll die Farben auswählen.
+
+Wir freuen uns auf Ihre Antwort.
+
+Mit freundlichen Grüßen
+⟦name#4.initial⟧
+### tg_kuendigung_04
+Kündigung des Arbeitsvertrags
+
+⟦org#1⟧
+Personalabteilung
+⟦street#1⟧
+⟦postal_city#1⟧
+
+Sehr geehrte Frau ⟦name#1.last⟧,
+
+hiermit kündige ich mein Dienstverhältnis zum 31. Dezember.
+
+Danke für die gute Zusammenarbeit mit Kollegin ⟦name#2.last⟧ und dem ganzen Team.
+
+Mit freundlichen Grüßen
+⟦name#3⟧
+Offene Urlaubstage möchte ich bis dahin konsumieren. Bitte senden Sie mir das Dienstzeugnis an meine private Adresse.
+### tg_kuendigung_05
+Kündigung Versicherungsvertrag
+
+⟦name#1⟧
+⟦street#1⟧
+⟦postal_city#1⟧
+
+an ⟦org#1⟧
+Abteilung Bestandsverwaltung
+
+Polizzennummer 8841-22
+
+Ich kündige meine Haushaltsversicherung. Bitte schicken Sie die Bestätigung an meinen Mann ⟦name#2⟧, Adresse wie oben.
+
+Mit freundlichen Grüßen
+⟦name#1.initial⟧
+Eine Kopie dieses Schreibens liegt dem Vermittler vor. Bitte stellen Sie die Prämienvorschreibung ab dem Ende der Laufzeit ein.
+### tg_lieferschein_03
+Hallo ⟦name#1.first⟧,
+
+die Ware von ⟦org#1⟧ ist heute früh angekommen. Auf dem Lieferschein steht als Empfänger noch ⟦name#2⟧, aber der arbeitet seit Juli nicht mehr bei uns. Bitte korrigiere das.
+
+Lieferadresse bleibt ⟦street#1⟧, ⟦postal_city#1⟧.
+
+Danke, ⟦name#3.first⟧
+Zwei Kartons waren leicht beschädigt, der Inhalt scheint aber in Ordnung zu sein. Ich mache Fotos und hänge sie an.
+### tg_brief_05
+⟦org#1⟧
+Geschäftsleitung
+⟦street#1⟧
+⟦postal_city#1⟧
+
+Einladung zur Kundenveranstaltung
+
+Sehr geehrte Frau ⟦name#1.last⟧, sehr geehrter Herr ⟦name#2.last⟧,
+
+wir laden Sie herzlich zu unserem Herbstempfang ein. Gastgeber sind ⟦name#3⟧ und ⟦name#4⟧.
+
+Wir freuen uns auf Sie
+⟦name#3.first⟧ und ⟦name#4.first⟧
+Der Empfang beginnt um 18 Uhr, für Speisen und Getränke ist gesorgt. Um Anmeldung bis Ende der Woche wird gebeten.
+### tg_brief_06
+Sehr geehrter Herr ⟦name#1.last⟧,
+
+Ihre Bewerbung bei ⟦org#1⟧ ist eingegangen. Die Personalleiterin, Frau ⟦name#2⟧, meldet sich in zwei Wochen.
+
+Adresse laut Unterlagen: ⟦name#1⟧, ⟦street#1⟧, ⟦postal_city#1⟧. Bitte teilen Sie Änderungen mit.
+
+Freundliche Grüße
+Sekretariat
+⟦name#3.initial⟧
+Bitte haben Sie Verständnis, dass die Bearbeitung einige Zeit dauern kann, da uns derzeit sehr viele Bewerbungen erreichen.
+### tg_brief_07
+Betreff: Zusammenarbeit
+
+Sehr geehrte Damen und Herren,
+
+⟦org#1⟧ und ⟦org#2⟧ planen eine gemeinsame Messe. Federführend ist Herr ⟦name#1⟧ von der Abteilung Marketing. Seine Vertretung ist Frau Mag. ⟦name#2.last⟧.
+
+Messeort: ⟦postal_city#1⟧
+
+Mit besten Grüßen
+⟦name#3.first⟧
+Die Kosten teilen wir uns zur Hälfte. Einen Entwurf des Standkonzepts schicken wir Ihnen in den nächsten Tagen zur Durchsicht.
+### tg_handwerker_05
+Rechnung Tischlerei
+
+⟦org#1⟧
+Werkstatt
+⟦street#1⟧
+⟦postal_city#1⟧
+
+Kunde: Herr ⟦name#2⟧, ⟦street#2⟧
+
+Einbau einer Küche, 3 Tage, 2 Mann. Die Montage leitete Geselle ⟦name#3.last⟧. Gesamt: 5.940 Euro.
+
+Mit freundlichen Grüßen
+Tischlermeister ⟦name#4⟧
+Die Zahlung erfolgt innerhalb von acht Tagen netto. Auf die Arbeiten geben wir zwei Jahre Gewährleistung laut Gesetz.
+### tg_gemeindeverwaltung_05
+Liebe Nachbarn,
+
+im Namen der ⟦org#1⟧ möchte ich mitteilen: Die Heizung in der ⟦street#1⟧ wird ab Montag gewartet. Herr ⟦name#1⟧ und Frau ⟦name#2⟧ aus dem 2. Stock sind die Ansprechpersonen im Haus.
+
+Herzlichen Dank
+⟦name#3.first⟧
+Bitte räumen Sie am Montag den Kellerabgang frei, damit die Techniker ungehindert arbeiten können. Danke für Ihr Verständnis.
+### tg_steuer_05
+Betreff: Frage zur Umsatzsteuer
+
+Sehr geehrte Frau Mag. ⟦name#1.last⟧,
+
+meine Firma ⟦org#1⟧ hat im dritten Quartal mehr Umsatz gemacht als erwartet. Mein Partner ⟦name#2⟧ meint, wir müssen jetzt vorauszahlen.
+
+Mein Berater Herr ⟦name#3.last⟧ ist im Urlaub.
+
+Danke für Ihre Hilfe
+⟦name#4.initial⟧

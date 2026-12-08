@@ -1,0 +1,1 @@
+Development set: invented documents written independently of the marking rules and models, for tuning (labels, thresholds, post-processing). Built from the marked sources in tests/testsuite/devset/ with scripts/build_testset.py; edit the sources, not the JSON. Conventions as in pii_testset.json, plus "org" as in pii_holdout.json. Not for training.
